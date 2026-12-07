@@ -44,3 +44,7 @@ Repository URL: https://github.com/bilalrafiq/railway-report-classification
 Official guidance on licensing: https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository
 
 Official guidance on software citations: https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-citation-files
+
+## Experiment publication, 7 December 2026
+
+The [new experiment record](../experiments/applied_intelligence_20261207/README.md) publishes nine complete supplied result exports and available preliminary-check source. Original payloads retain their bytes; archive identities and the publication manifest record provenance. See that record for exact counts, the separate cap-20 sensitivity role, all independent-test comparisons and CPU verification. Original historical results are unchanged. Later railway studies are post-test development; the independent clothing test has now been examined. No general vector-gating superiority is established. Weights/raw text and internal manuscript material are excluded from this addition; full preliminary server output directories were not supplied.

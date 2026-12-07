@@ -1,0 +1,22 @@
+{
+  "first_scoring_started_at_utc": "2026-12-07T07:19:02.115386+00:00",
+  "frozen_model_count": 32,
+  "no_training_or_reselection": true,
+  "pretest_validation": {
+    "path": "pretest_validation/completion.json",
+    "sha256": "5a7861106dead7b7acffc82c777fe9fb639c1cb3b60ada6e97fe3d653f214608"
+  },
+  "registry_path": "/home/lab2439/Work/bilal/railway_revision/results/independent_clothing_holdout_3f6f4c85a37801ec5a82fdaedc466e0e9196c8c72e55f0f68b394a107bae9f00.json",
+  "registry_record": {
+    "evaluation_protocol_sha256": "668cb6a802e5ab5ee67a7db47537823c0222f2968c9e391f4d9a7d02c99172bc",
+    "format_version": 1,
+    "output_folder": "/home/lab2439/Work/bilal/railway_revision/results/independent_test_ai_20261207_151232_652092027",
+    "started_at_utc": "2026-12-07T07:19:02.115386+00:00",
+    "status": "FROZEN_TEST_EXPOSURE_REGISTERED",
+    "test_artifact_sha256": "3f6f4c85a37801ec5a82fdaedc466e0e9196c8c72e55f0f68b394a107bae9f00",
+    "training_protocol_sha256": "d4a1ab2b37d2ace89888469f1ae8645758a071eeec371358a04efaafb6ab05d5"
+  },
+  "registry_sha256": "4d8b3a01ec70ed40c1fc7e3a441c878c6e063e36ec01f14ddba49b2f7d3b1f76",
+  "run_protocol_sha256": "668cb6a802e5ab5ee67a7db47537823c0222f2968c9e391f4d9a7d02c99172bc",
+  "status": "TEST_SCORING_STARTED"
+}

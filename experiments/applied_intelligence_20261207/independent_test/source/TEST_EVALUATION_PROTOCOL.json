@@ -1,0 +1,99 @@
+{
+  "study_version": "independent_clothing_frozen_test_v1_20261207",
+  "recorded_date_china": "2026-12-07",
+  "stage": "One fixed held-out evaluation of all prespecified selected models; no training or model selection",
+  "accepted_training_protocol_sha256": "d4a1ab2b37d2ace89888469f1ae8645758a071eeec371358a04efaafb6ab05d5",
+  "accepted_training_export_sha256": "1cc355e4fe0bd6bfe00644192ae6e14b357cc57b912ebeaddf31e6cfadd10ee8",
+  "accepted_training_completion_sha256": "b6cbecdd74717e5229e9c95ce83b4ea465cb570ea16641861e43d9c889e98a97",
+  "accepted_validation_summary_sha256": "573f3e79b9d45b38bcffcfe3a72ed563a086cb2d339fe4a76e233de88ff6785b",
+  "frozen_training_plan": {
+    "no_test_driven_selection": "Do not choose an architecture, seed, split, epoch budget or new hyperparameters from independent test outcomes",
+    "planned_uncertainty": "Paired component bootstrap20000replicates,seed20261207; summarize mean macro-F1 over five fitted seeds; nominal99% percentile intervals for five primary contrasts (Bonferroni nominalfamilywise95% framing), descriptive seed-level variation separately; conditional on this split and these fitted seeds",
+    "primary_contrasts": [
+      "gated_minus_ungated",
+      "gated_minus_scalar",
+      "gated_minus_concat",
+      "gated_minus_text",
+      "gated_minus_published_attention"
+    ],
+    "primary_metric": "macro-F1",
+    "resampling_unit": "Frozen connected component, not individual review; preserve paired predictions across models/seeds",
+    "stage": "Separate recorded package after all30neural fits,baselinefits,validation selection,checkpoint replay and integrity checks complete; evaluate every prespecified model/checkpoint together once"
+  },
+  "seeds": [
+    65,
+    66,
+    67,
+    68,
+    69
+  ],
+  "modes": [
+    "text",
+    "concat",
+    "gated",
+    "ungated",
+    "scalar",
+    "published_attention"
+  ],
+  "neural_checkpoints": 30,
+  "classical_baselines": [
+    "majority",
+    "structured_logistic"
+  ],
+  "test_records": 3396,
+  "test_class_support": [
+    615,
+    2781
+  ],
+  "test_connected_components": 176,
+  "test_artifact_sha256": "3f6f4c85a37801ec5a82fdaedc466e0e9196c8c72e55f0f68b394a107bae9f00",
+  "validation_records": 3396,
+  "validation_connected_components": 175,
+  "batch_size": 8,
+  "maximum_tokens": 256,
+  "inference": "eval mode, torch.no_grad, exact trained encoders/binary heads and train-fitted processor; no optimizer construction or updates; dynamic padding as training validation",
+  "pretest_barrier": "Authenticate completed training, full source and selected weights, reconstruct frozen split, and replay all thirty selected checkpoints on archived validation predictions before any test model prediction; replay both fixed CPU baselines on archived validation probabilities using the same transformation as test",
+  "validation_private_generator_seed_offset": 5000000,
+  "test_private_generator_seed_offset": 6000000,
+  "replay_atol": 1e-06,
+  "replay_rtol": 1e-05,
+  "changed_classes_allowed": 0,
+  "resources": {
+    "fresh_free_disk_gib": 5,
+    "reserve_free_disk_gib": 1,
+    "free_gpu_gib": 3
+  },
+  "exposure_policy": "Commit immutable selections/analysis/input/code/environment protocol before first test inference and STARTED exposure receipt before loading test model records. Record prior railway historical test access. Resume may repeat only incomplete inference of these identical frozen models, and reuses verified complete predictions. No resplitting, training, epoch extension, seed/architecture selection or hyperparameter decisions from test results.",
+  "analysis": {
+    "primary_metric": "mean macro-F1 across five fixed fitted seeds per neural method; singleton metric for each CPU baseline",
+    "binary_classes": [
+      0,
+      1
+    ],
+    "zero_division": 0,
+    "resampling_unit": "frozen connected component, paired across all32predictors",
+    "bootstrap_replicates": 20000,
+    "bootstrap_seed": 20261207,
+    "numpy_generator": "np.random.default_rng(20261207), PCG64",
+    "component_order": "lexicographic frozen group_id",
+    "components_per_replicate": 176,
+    "component_sampling": "uniform with replacement; retain every review of each selected component with its multiplicity",
+    "seed_aggregation": "compute binary macro-F1 separately for each fitted seed on resampled rows, then average five scores within method; never pool repeated case predictions as independent rows",
+    "primary_contrasts": [
+      "gated_minus_ungated",
+      "gated_minus_scalar",
+      "gated_minus_concat",
+      "gated_minus_text",
+      "gated_minus_published_attention"
+    ],
+    "percentile_quantiles": [
+      0.005,
+      0.995
+    ],
+    "quantile_method": "linear",
+    "interval_interpretation": "Nominal99% paired component-bootstrap intervals for five primary contrasts, Bonferroni nominalfamilywise95% framing, conditional on this split and these five fitted seeds; approximate, no exact population coverage guarantee",
+    "secondary_descriptives": "accuracy, confusion matrix and per-class precision/recall/F1 for every selected model; sample SD across five fitted seeds separately; no new significance tests or threshold tuning"
+  },
+  "claims": "No interpretation or favorable model choice is built into evaluation. Retain unfavorable results. Independent product-grouped review classification has no timestamps and does not establish prospective railway performance or methodological novelty.",
+  "require_baseline_validation_replays": true
+}

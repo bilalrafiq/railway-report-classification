@@ -1,0 +1,55 @@
+{
+  "architecture_superiority_established": false,
+  "completed_at_utc": "2026-12-06T22:22:09.512550+00:00",
+  "fit_receipts": {
+    "65": {
+      "published_attention": {
+        "path": "seed_65/published_attention/completion.json",
+        "sha256": "0ce0d87509bf570965af4d186a5f39029fc64a0b2ba931e3750b4025c5390089"
+      }
+    },
+    "66": {
+      "published_attention": {
+        "path": "seed_66/published_attention/completion.json",
+        "sha256": "b7fd242df190c9b4f89191f59f82edb32003d029dd0dc26e1952b640c0b0e949"
+      }
+    },
+    "67": {
+      "published_attention": {
+        "path": "seed_67/published_attention/completion.json",
+        "sha256": "aeb8d1046908bc0992a6e47e0003ae8cdf54524bc848fbf2ad362c6f32719168"
+      }
+    },
+    "68": {
+      "published_attention": {
+        "path": "seed_68/published_attention/completion.json",
+        "sha256": "500552e867d015dd96634b41cdfb7846c9f81002036a9da563ca73aca74e7435"
+      }
+    },
+    "69": {
+      "published_attention": {
+        "path": "seed_69/published_attention/completion.json",
+        "sha256": "ff830d0b2628f8725a476a7004d800d7cf72ca08129ac862567eeb3a04f9ae29"
+      }
+    }
+  },
+  "fits_completed": 5,
+  "modes": [
+    "published_attention"
+  ],
+  "prior_historical_test_access": true,
+  "run_protocol_sha256": "aa73bad1734bfabd5bb5235e6696ef38fa0fa564c35769e0e2128b8ba2774c98",
+  "seeds": [
+    65,
+    66,
+    67,
+    68,
+    69
+  ],
+  "status": "PUBLISHED_COMPARATOR_COMPLETE",
+  "test_evaluated": false,
+  "validation_summary": {
+    "path": "validation_summary.json",
+    "sha256": "5b9bcb4e10d1b3671142ece12df172dd384c916228c7d6b5807757f6ce537f6a"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "atol": 1e-06,
+  "changed_classes": 0,
+  "checkpoint": {
+    "path": "seed_68/text/checkpoints/epoch_001_dda1bb4fcd33.pt",
+    "sha256": "bbba6b371c2ab8fd2b69849da8187356efd959ad6607e96093c83b8fbea38b15"
+  },
+  "completed_at_utc": "2026-12-07T07:17:41.876513+00:00",
+  "frozen_model": {
+    "path": "seed_68/text/checkpoints/epoch_001_dda1bb4fcd33.pt",
+    "sha256": "bbba6b371c2ab8fd2b69849da8187356efd959ad6607e96093c83b8fbea38b15"
+  },
+  "inference_seconds": 3.6744944879901595,
+  "maximum_probability_absolute_error": 0.0,
+  "metrics": {
+    "accuracy": 0.9272673733804476,
+    "classwise": [
+      {
+        "f1": 0.8022417934347478,
+        "label": 0,
+        "precision": 0.7902208201892744,
+        "recall": 0.8146341463414634,
+        "support": 615
+      },
+      {
+        "f1": 0.9554392928017319,
+        "label": 1,
+        "precision": 0.9587255611875453,
+        "recall": 0.9521754764473211,
+        "support": 2781
+      }
+    ],
+    "confusion_matrix": [
+      [
+        501,
+        114
+      ],
+      [
+        133,
+        2648
+      ]
+    ],
+    "macro_f1": 0.8788405431182398
+  },
+  "metrics_artifact": {
+    "path": "pretest_validation/seed_68/text/generation_f00aca7cd454_metrics.json",
+    "sha256": "ddba0cad63f9d79195f50be5f73575c7cf085d129261b4a2d0c5da125cf35d84"
+  },
+  "model_key": "seed_68/text",
+  "predictions": {
+    "path": "pretest_validation/seed_68/text/generation_f00aca7cd454_predictions.csv",
+    "sha256": "96707c435c13f93a4ee36ee92072e36457a100c59f36f1b3c658eb65d7ea13b2"
+  },
+  "rtol": 1e-05,
+  "run_protocol_sha256": "668cb6a802e5ab5ee67a7db47537823c0222f2968c9e391f4d9a7d02c99172bc",
+  "saved_validation_predictions": {
+    "path": "seed_68/text/epochs/epoch_001_798c9c6806bb_predictions.csv",
+    "sha256": "96707c435c13f93a4ee36ee92072e36457a100c59f36f1b3c658eb65d7ea13b2"
+  },
+  "status": "PRETEST_VALIDATION_REPLAY_PASSED",
+  "test_evaluated": false
+}

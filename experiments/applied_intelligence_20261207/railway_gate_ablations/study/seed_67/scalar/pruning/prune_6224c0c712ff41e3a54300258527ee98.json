@@ -1,0 +1,61 @@
+{
+  "keep": [
+    "seed_67/scalar/checkpoints/epoch_009_0f92bda7192a.pt",
+    "seed_67/scalar/checkpoints/epoch_011_8ee55b9d9472.pt",
+    "seed_67/scalar/checkpoints/epoch_012_b1558f91e925.pt"
+  ],
+  "run_protocol_sha256": "caefa55c45444331e54c06d6c4b9ad8f63c4e26c34ebd5b5855c8657950fdd35",
+  "status": "COMPLETE",
+  "targets": [
+    {
+      "path": "seed_67/scalar/checkpoints/epoch_000_e53d9785479a.pt",
+      "sha256": "212000fb61850b640e265328c2b87a4124e903868be1d793900e07c3cfb96d25",
+      "size_bytes": 501475623
+    },
+    {
+      "path": "seed_67/scalar/checkpoints/epoch_001_51880ad6a8b2.pt",
+      "sha256": "7c5dd17a51f33b3f6f3c6114f99a6d34b4714c7cd9e8ecf1a327002c156e1c46",
+      "size_bytes": 619968499
+    },
+    {
+      "path": "seed_67/scalar/checkpoints/epoch_002_019215be2a3f.pt",
+      "sha256": "993a022db0acb57860a6b899830cb84aa22f4654d32a6f0a38677b2937658afa",
+      "size_bytes": 619968947
+    },
+    {
+      "path": "seed_67/scalar/checkpoints/epoch_003_9181afc03895.pt",
+      "sha256": "00d4b6800bc403959dd6c567822362207b2ac9acc0385949a6a0847824d1b40b",
+      "size_bytes": 619969395
+    },
+    {
+      "path": "seed_67/scalar/checkpoints/epoch_004_d39ed21e6ee6.pt",
+      "sha256": "1fbdb57cc1b486232da920c2e15020b78bceb1cf77ae615c7f4cc499339078d6",
+      "size_bytes": 619969843
+    },
+    {
+      "path": "seed_67/scalar/checkpoints/epoch_005_df79c094c13c.pt",
+      "sha256": "8f595ee59cdaad062c7e76b4558fca8ec3745e66076fde2e0bd55eccdd68cdb5",
+      "size_bytes": 619970291
+    },
+    {
+      "path": "seed_67/scalar/checkpoints/epoch_006_b87dcd9688c6.pt",
+      "sha256": "929e539607ac4804bee272ef3ac36742b051259cc71408ec4bb41dc22adf5405",
+      "size_bytes": 619970739
+    },
+    {
+      "path": "seed_67/scalar/checkpoints/epoch_007_49905fb9a3f6.pt",
+      "sha256": "e23bb4cf804d2068f4c4787e09c49945972a7a160817e638aa91b2e8339a40ea",
+      "size_bytes": 619971187
+    },
+    {
+      "path": "seed_67/scalar/checkpoints/epoch_008_224fddcb7f4e.pt",
+      "sha256": "0ca19bed677c387ecb70f5bb7d1d2fc0043caaae2d2b60022f55fa646cb70d6c",
+      "size_bytes": 619971635
+    },
+    {
+      "path": "seed_67/scalar/checkpoints/epoch_010_7334a81a676e.pt",
+      "sha256": "26a38f0eecfd597e02b14680bd804e32d7632b11d3588b96653f2b828871d467",
+      "size_bytes": 619972531
+    }
+  ]
+}

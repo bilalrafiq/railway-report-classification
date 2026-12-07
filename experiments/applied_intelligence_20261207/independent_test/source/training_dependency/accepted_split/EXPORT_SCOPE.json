@@ -1,0 +1,25 @@
+{
+  "example_or_product_identifiers_included": false,
+  "metadata": {
+    "completion.json": {
+      "sha256": "c10b42987731bdb921e4a30663a43786f770ab6a3f1da3bed3b34493cc0b1ff7",
+      "size_bytes": 1214
+    },
+    "run_protocol.json": {
+      "sha256": "c0b3b3afb4823f54f184094e52f4bb9af1c563348d32f794729d993a00e1f407",
+      "size_bytes": 7666
+    },
+    "split_summary.json": {
+      "sha256": "7d45a96f704165b5828144909ef82f54266c33180f55627f34dc485597e9df66",
+      "size_bytes": 3731
+    }
+  },
+  "model_performance_metrics_included": false,
+  "private_file_hashes_only": true,
+  "processor_vocabularies_included": false,
+  "raw_csv_included": false,
+  "raw_text_included": false,
+  "source_manifest_sha256": "1a93b12ed17ec718cb71979da753c52449c992fe41c6b3e0448ab407d33e9087",
+  "split_manifest_rows_included": false,
+  "status": "INDEPENDENT_SPLIT_REVIEW_EXPORTED"
+}

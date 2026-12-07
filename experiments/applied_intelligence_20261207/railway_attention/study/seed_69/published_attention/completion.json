@@ -1,0 +1,83 @@
+{
+  "best_checkpoint": {
+    "path": "seed_69/published_attention/checkpoints/epoch_010_97f83dda66c1.pt",
+    "sha256": "ef2e7b898682ab1bed02f6536e3856e6c89f0bb7e6e15fc41a804c36e62a0050"
+  },
+  "best_checkpoint_replay": {
+    "path": "seed_69/published_attention/verification/best_replay_b3b7958d18ce.json",
+    "sha256": "a77b132f9f04d25460655bd9251fdd0ed4087806db3bb744593c525a9a6db2fd"
+  },
+  "best_epoch": 10,
+  "best_validation_accuracy": 0.8264382676147382,
+  "best_validation_macro_f1": 0.8287513716936781,
+  "best_validation_predictions": {
+    "path": "seed_69/published_attention/epochs/epoch_010_0ecfcdcebbb3_predictions.csv",
+    "sha256": "08056e4870a7678038503b680721163e55501c8e775f9bd88e5da5d214018ed0"
+  },
+  "classwise": [
+    {
+      "f1": 0.8471253534401508,
+      "label": 0,
+      "precision": 0.8173881411422336,
+      "recall": 0.8791079812206573,
+      "support": 2556
+    },
+    {
+      "f1": 0.7978142076502732,
+      "label": 1,
+      "precision": 0.8111111111111111,
+      "recall": 0.7849462365591398,
+      "support": 2511
+    },
+    {
+      "f1": 0.8413145539906103,
+      "label": 2,
+      "precision": 0.88800792864222,
+      "recall": 0.7992863514719001,
+      "support": 1121
+    }
+  ],
+  "completed_at_utc": "2026-12-06T22:21:53.693497+00:00",
+  "confusion_matrix": [
+    [
+      2247,
+      281,
+      28
+    ],
+    [
+      455,
+      1971,
+      85
+    ],
+    [
+      47,
+      178,
+      896
+    ]
+  ],
+  "history": {
+    "path": "seed_69/published_attention/history.json",
+    "sha256": "919c3b526cc6b9d4b220ad390b91e376e04300f0ccce7578cb5948e54ad0f574"
+  },
+  "initialization": {
+    "path": "seed_69/published_attention/initialization.json",
+    "sha256": "9394a9841067e245f8b4be5d42ff631e825cda23ba58a235c9b8ee5127518b37"
+  },
+  "last_checkpoint": {
+    "path": "seed_69/published_attention/checkpoints/epoch_013_ac0009f676d9.pt",
+    "sha256": "4d32ad9c76930a2829b2ed4608a9220f9e8186c7c37008614bcc7a13bbea10e5"
+  },
+  "last_epoch": 13,
+  "mode": "published_attention",
+  "parameter_audit": {
+    "path": "seed_69/published_attention/parameter_audit.json",
+    "sha256": "7185f1c9d38c89089bfb806179ea0cc255ed7f3a236853e669f930e13c8b33d3"
+  },
+  "run_protocol_sha256": "aa73bad1734bfabd5bb5235e6696ef38fa0fa564c35769e0e2128b8ba2774c98",
+  "seed": 69,
+  "status": "CORE_FIT_COMPLETE",
+  "stop_reason": "EARLY_STOPPED",
+  "test_evaluated": false,
+  "training_seconds": 3122.412090787053,
+  "validation_seconds": 113.24208826993708
+}

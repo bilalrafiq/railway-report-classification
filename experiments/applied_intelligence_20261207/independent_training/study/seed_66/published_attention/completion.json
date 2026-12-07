@@ -1,0 +1,71 @@
+{
+  "best_checkpoint": {
+    "path": "seed_66/published_attention/checkpoints/epoch_003_c03b0670e634.pt",
+    "sha256": "d779f1860ee404c4db343a5724a3ab2372add69d738ffaae577534265a9c3a09"
+  },
+  "best_checkpoint_replay": {
+    "path": "seed_66/published_attention/verification/best_replay_cc3dc694064f.json",
+    "sha256": "dc649405798a86a565ef464325d901b7870b23eb9734be8c13d6b80d9c548a9c"
+  },
+  "best_epoch": 3,
+  "best_validation_accuracy": 0.932567726737338,
+  "best_validation_macro_f1": 0.8884975477415091,
+  "best_validation_predictions": {
+    "path": "seed_66/published_attention/epochs/epoch_003_883f63dc4dd6_predictions.csv",
+    "sha256": "ae07c3caa049be5df367dfe17807e538c98db5060bec01b2851bdcb26d530f8f"
+  },
+  "classwise": [
+    {
+      "f1": 0.8183980967486122,
+      "label": 0,
+      "precision": 0.7987616099071208,
+      "recall": 0.8390243902439024,
+      "support": 615
+    },
+    {
+      "f1": 0.9585969987344061,
+      "label": 1,
+      "precision": 0.964,
+      "recall": 0.9532542250988852,
+      "support": 2781
+    }
+  ],
+  "clothing_test_evaluated": false,
+  "completed_at_utc": "2026-12-07T04:15:12.244930+00:00",
+  "confusion_matrix": [
+    [
+      516,
+      99
+    ],
+    [
+      130,
+      2651
+    ]
+  ],
+  "history": {
+    "path": "seed_66/published_attention/history.json",
+    "sha256": "8b1552f8aca662139bee25efd85ca588a1851bb6251bbb3954f7789297b8f575"
+  },
+  "initialization": {
+    "path": "seed_66/published_attention/initialization.json",
+    "sha256": "7c4f7dd74e35ab6dfeb304c3b40cf87cf41f6963706405ff6b1543574f25d6fe"
+  },
+  "last_checkpoint": {
+    "path": "seed_66/published_attention/checkpoints/epoch_006_b714710d788f.pt",
+    "sha256": "471b34dc304231d54396fb74c7f91a767afbc9b5eb538bf5b11520fe5ddd8f89"
+  },
+  "last_epoch": 6,
+  "mode": "published_attention",
+  "parameter_audit": {
+    "path": "seed_66/published_attention/parameter_audit.json",
+    "sha256": "27a0026dfc7b39e40e10473f791323fb523d71f327defe1d6af60da83e479c76"
+  },
+  "prior_historical_railway_test_access": true,
+  "run_protocol_sha256": "d4a1ab2b37d2ace89888469f1ae8645758a071eeec371358a04efaafb6ab05d5",
+  "seed": 66,
+  "status": "CLOTHING_FIT_COMPLETE",
+  "stop_reason": "EARLY_STOPPED",
+  "test_evaluated": false,
+  "training_seconds": 225.52596761798486,
+  "validation_seconds": 22.741561258997535
+}

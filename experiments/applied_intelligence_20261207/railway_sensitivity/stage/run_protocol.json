@@ -1,0 +1,158 @@
+{
+  "accepted_core_sha256": "e8519fa5346f718c7adb14a2708dc618583f6b0566ef250d19e0ac438f928e20",
+  "backend": {
+    "cuda_device_count": 1,
+    "cuda_matmul_allow_tf32": false,
+    "cudnn_allow_tf32": true,
+    "cudnn_benchmark": false,
+    "cudnn_deterministic": false,
+    "device_name": "NVIDIA GeForce RTX 4090"
+  },
+  "code_sha256": {
+    "budget_sensitivity.py": "6f3c9d256e556e7508af2bd3ce9781623ce4cc977931a4dcb104aa7f3e728678",
+    "gate_audit.py": "578b5eacace99cc00c776f96f24936aa962243c87dc61e247ebb4bfad6ed59a4",
+    "next_common.py": "f7d6b802ffe91ffdd47ed4e31c9747dfe596fb6bd505dacb4e3e1a4beff59486",
+    "next_support.py": "269d39524afe371b9b4f4040c20a3e2af43ede1aaea05213fb21b76d0925bb83",
+    "railway_next_stage_20261205.py": "009855bf65f71729f85c50c7cd155e5a2ac7cc445879bf36ef2b1e23676a096e"
+  },
+  "core_bundle_folder": "/home/lab2439/Work/bilal/railway_revision/Railway_Core_Comparison_20261204",
+  "design": {
+    "budget_sensitivity": {
+      "additional_extension_after_20": false,
+      "carry_forward": "All parent EARLY_STOPPED fits remain terminal under the same patience rule",
+      "common_maximum_epochs": 20,
+      "eligibility": "Every parent CAP_REACHED fit at epoch 15; no condition or score filtering",
+      "eligible_fits": [
+        {
+          "mode": "gated",
+          "seed": 68
+        }
+      ],
+      "improvement": "strict validation macro-F1 maximum; earliest tie retained",
+      "maximum_additional_epochs_per_eligible_fit": 5,
+      "minimum_epochs": 5,
+      "optimizer_and_data": "Exactly the verified v1 settings; constant learning rate; no changes",
+      "patience": 3,
+      "reporting": "Retain primary v1; report v2 separately; do not pool as independent seeds",
+      "resume_from": "Last epoch-15 full model/optimizer/RNG/data-loader state, not best epoch"
+    },
+    "gate_audit": {
+      "also_audit_changed_v2_selection": true,
+      "interpretation": "Fitted-model diagnostics only; correction-disabled predictions are not a retrained concatenation baseline. No causal explanation or architecture-superiority claim.",
+      "norm_ratio_epsilon": 1e-12,
+      "quantiles": [
+        0.01,
+        0.05,
+        0.25,
+        0.5,
+        0.75,
+        0.95,
+        0.99
+      ],
+      "required_selected_checkpoint_replay": {
+        "changed_classes": 0,
+        "probability_atol": 1e-06,
+        "probability_rtol": 1e-05
+      },
+      "split": "2018-2020 validation only",
+      "statistics": [
+        "Gate values and per-dimension mean/SD",
+        "Anchor, raw correction, and gated correction L2 norms",
+        "L2(g*delta)/(L2(anchor)+1e-12)",
+        "Prediction and metric change when the fitted correction is disabled"
+      ],
+      "training": false,
+      "v1_selected_gated_seeds": [
+        65,
+        66,
+        67,
+        68,
+        69
+      ]
+    },
+    "inputs": "Hash-verified original v1 data, processor, model sources, backbone, environment and backend; no test inputs or labels",
+    "parent_primary_results_preserved": true,
+    "parent_study": "core_comparison_ai_20261204_092720_008870733",
+    "prior_historical_test_access": true,
+    "recorded_date_china": "2026-12-05",
+    "resources": {
+      "checkpoint_write_reserve_gib": 8,
+      "fresh_launch_free_gib": 16,
+      "retain_new_full_states": "Keep the new boundary and up to five committed continuation epochs. Failed attempts can leave preserved unreferenced generations. No checkpoint pruning in this stage."
+    },
+    "study_version": "railway_budget_sensitivity_and_gate_audit_20261205_v1",
+    "test_data_access": false
+  },
+  "design_sha256": "14ac4da5a83c21439bc852f2a4f5710998a3e97bb9b0281503d834a9ddf53cc8",
+  "eligible_fits": [
+    {
+      "mode": "gated",
+      "seed": 68
+    }
+  ],
+  "input_sha256": {
+    "/home/lab2439/Work/bilal/railway_revision/pretrained_models/roberta-base-v10/SHA256SUMS.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/home/lab2439/Work/bilal/railway_revision/pretrained_models/roberta-base-v10/config.json": "ef0185e2aae6e06c5f105a285006952c340e20c7dbf43c86ec82601b13fc45e9",
+    "/home/lab2439/Work/bilal/railway_revision/pretrained_models/roberta-base-v10/download_provenance.json": "108dfbffcfba7f057e3739b5488b27d39f7018126dcc0801ca4715eb917d4975",
+    "/home/lab2439/Work/bilal/railway_revision/pretrained_models/roberta-base-v10/merges.txt": "1ce1664773c50f3e0cc8842619a93edc4624525b728b188a9e0be33b7726adc5",
+    "/home/lab2439/Work/bilal/railway_revision/pretrained_models/roberta-base-v10/model.safetensors": "5bde1d28afb363d0103324efeb5afc8b2b397fe5e04beabb9b1ef355255ade81",
+    "/home/lab2439/Work/bilal/railway_revision/pretrained_models/roberta-base-v10/tokenizer.json": "847bbeab6174d66a88898f729d52fa8d355fafe1bea101cf960dd404581df70e",
+    "/home/lab2439/Work/bilal/railway_revision/pretrained_models/roberta-base-v10/tokenizer_config.json": "994f46754c5bf4014f1aa92d34b1374319c3a6b3f702105cd5b742beaecd18ce",
+    "/home/lab2439/Work/bilal/railway_revision/pretrained_models/roberta-base-v10/vocab.json": "9e7f63c2d15d666b52e21d250d2e513b87c9b713cfa6987a82ed89e5e6e50655",
+    "/home/lab2439/Work/bilal/railway_revision/results/development_v10_20261115_132741_435856/protocol.json": "b304cdaa631a66317968d81beca44d779a3607301eb148f7b95bd16ce562df71",
+    "/home/lab2439/Work/bilal/railway_revision/results/development_v10_20261115_132741_435856/split_manifest.csv": "85a49bafbbbc80d7cab3b78a4752bfe14cca103d1a029086a9e4b69a694e853d",
+    "/home/lab2439/Work/bilal/railway_revision/results/development_v10_20261115_132741_435856/train.jsonl": "3801f441b28fc6495668ed0f531ff8305b8bbea461388508907b4b3a9f08f4ad",
+    "/home/lab2439/Work/bilal/railway_revision/results/development_v10_20261115_132741_435856/validation.jsonl": "92fbdefb6083e61975f0ac3c4c6ec9a230fad78db17fa95441cba85e65b06f20",
+    "/home/lab2439/Work/bilal/railway_revision/results/neural_development_v10_seed62_20261115_143518/completion.json": "5fbc77ac3783264e2dab83386628baeba6b11d0170585453ee185e62e4cdd38d",
+    "/home/lab2439/Work/bilal/railway_revision/results/neural_development_v10_seed62_20261115_143518/processor.json": "0029154bf50c12e0b6b218b548a35a09f8b7eeabe70dbfd1d5d48a5b87509a51",
+    "/home/lab2439/Work/bilal/railway_revision/results/neural_development_v10_seed62_20261115_143518/protocol.json": "62597537e14b00d01305f205ee22a4574133b050cb21feab3e591add265d9ddb",
+    "/home/lab2439/railway-upload-VOJogJ/results/neural_seed62/completion.json": "5fbc77ac3783264e2dab83386628baeba6b11d0170585453ee185e62e4cdd38d",
+    "/home/lab2439/railway-upload-VOJogJ/results/neural_seed62/processor.json": "0029154bf50c12e0b6b218b548a35a09f8b7eeabe70dbfd1d5d48a5b87509a51",
+    "/home/lab2439/railway-upload-VOJogJ/results/neural_seed62/protocol.json": "62597537e14b00d01305f205ee22a4574133b050cb21feab3e591add265d9ddb",
+    "/home/lab2439/railway-upload-VOJogJ/src/neural_run.py": "cc6a32385c3be0099bd062c5b6dbc1c0387da8882ffca56c9117040f671ca027",
+    "/home/lab2439/railway-upload-VOJogJ/src/original_model/model.py": "b894b25efdcde3df7367be18298f3da4b90103d767273fdc08ddb62bf8f4ce98",
+    "/home/lab2439/railway-upload-VOJogJ/src/original_model/model_zoo.py": "f808d521d08d5b2919b2bdff2f5141598ad23b3049a70f22880b180ee9ccdcba"
+  },
+  "packages": {
+    "numpy": "1.24.4",
+    "scikit-learn": "1.3.2",
+    "tokenizers": "0.20.3",
+    "torch": "2.0.0+cu118",
+    "transformers": "4.46.3"
+  },
+  "parent_core_folder": "/home/lab2439/Work/bilal/railway_revision/results/core_comparison_ai_20261204_092720_008870733",
+  "parent_run_protocol_sha256": "14bc43f482e3e23cd92f1b3be49001711d9c93bd6259b009ce83c8f91803da14",
+  "parent_summary_sha256": "e1644c17b156a1c79bb42b35ce64cfcb666e9e748f48f9568f348b31f67db3a0",
+  "primary_v1_results_preserved": true,
+  "prior_historical_test_access": true,
+  "python": "3.8.20 (default, Oct  3 2024, 15:24:27) \n[GCC 11.2.0]",
+  "study_version": "railway_budget_sensitivity_and_gate_audit_20261205_v1",
+  "test_read_by_this_stage": false,
+  "torch_threads": 2,
+  "used_parent_checkpoint_refs": {
+    "seed_65/gated/checkpoints/epoch_006_718d0d56b7e1.pt": {
+      "path": "seed_65/gated/checkpoints/epoch_006_718d0d56b7e1.pt",
+      "sha256": "1b4b1ffc55fe54502fd142f81cb12be1b0a86307b624527b400366b96141fc67"
+    },
+    "seed_66/gated/checkpoints/epoch_006_b7bbd6503e64.pt": {
+      "path": "seed_66/gated/checkpoints/epoch_006_b7bbd6503e64.pt",
+      "sha256": "0db58c5642c443e7bcb09ee9ee36299a3cbb762be0fde306728552de6cfc112e"
+    },
+    "seed_67/gated/checkpoints/epoch_004_9ea55eda4f9e.pt": {
+      "path": "seed_67/gated/checkpoints/epoch_004_9ea55eda4f9e.pt",
+      "sha256": "e1ce7fc0bbcaf27e558fd3860a882a65a74871351f229e0b5da785af49f4178d"
+    },
+    "seed_68/gated/checkpoints/epoch_014_6b731aff891e.pt": {
+      "path": "seed_68/gated/checkpoints/epoch_014_6b731aff891e.pt",
+      "sha256": "a095982c72471cb749d0f128921f47da7b86661778aae99a7a242e375d9d6307"
+    },
+    "seed_68/gated/checkpoints/epoch_015_1f2dc4ca5a41.pt": {
+      "path": "seed_68/gated/checkpoints/epoch_015_1f2dc4ca5a41.pt",
+      "sha256": "402ba6f04d63ccdfe7331af729b17b70049c011390b051359e9be2b952d96cad"
+    },
+    "seed_69/gated/checkpoints/epoch_004_8a22e52c09c2.pt": {
+      "path": "seed_69/gated/checkpoints/epoch_004_8a22e52c09c2.pt",
+      "sha256": "0a1ccde33e56fe6d13b4f05809538674ac738d3c3595e75caab6cd3d29aadb1e"
+    }
+  }
+}

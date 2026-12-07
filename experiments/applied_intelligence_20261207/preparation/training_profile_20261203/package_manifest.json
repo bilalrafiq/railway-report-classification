@@ -1,0 +1,12 @@
+{
+  "railway_training_profile_20261203_v2.py": "e08691bc2cc13813d32a9f911b4069cdfeaf5f00d0a1db8eebab76a40598aeb3",
+  "Railway_Next_Stage_Guide_20261203.md": "e85c3150e4191e13f7db80a19c3b630de4d3b9df0237e4a7a44b0330519c99db",
+  "learning_curve_review_20261203.json": "84f5b411b07a5ce985c507d27cccc5144caf241da2bd44fbb4b9f1d0f41e9882",
+  "IMPLEMENTATION_NOTES.md": "a256f50c31974d8ece09ed8d11cea0b8b1bf97c33ef5cd8fe2c4bf9db08366f2",
+  "EXTERNAL_BENCHMARK_CANDIDATES.md": "d3f13330a47bbfd989024d6cc3bf66a444b1184c2c094339e9e0836d2eb27914",
+  "repair/REPAIR_NOTES.md": "7b0807dd7c65920741706a4aa438acd57dc42e5c98cbe84c1533b136bd1430f7",
+  "repair/source_equivalence_checks.json": "3708ebe095085f3c8bc7937f95ef64102ccf0580b52f30dd19873b0724ca43f2",
+  "repair/repair_test_results.json": "64d34dc4b25825637e58f99703c6d2ed175f27cd35ef88c28a91af58328425a2",
+  "profiler_revision": "v2",
+  "gpu_execution_tested_here": false
+}

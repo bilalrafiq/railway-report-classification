@@ -1,0 +1,75 @@
+{
+  "additional_training_epochs": 4,
+  "best_checkpoint": {
+    "path": "seed_68/gated/checkpoints/epoch_016_ba61f167bc3e.pt",
+    "scope": "stage",
+    "sha256": "741df1c3127b77668b0cb653e813c685d2b0c3526b42f1ab712e66cef51aeb3e"
+  },
+  "best_checkpoint_replay": {
+    "path": "seed_68/gated/selected_replay.json",
+    "sha256": "9068acb8b7b4c9de655a8408de3babc2daa75f6b09ba6450a43cb702d4c40891"
+  },
+  "best_epoch": 16,
+  "best_validation_accuracy": 0.8346800258564965,
+  "best_validation_macro_f1": 0.8366818943369864,
+  "best_validation_predictions": {
+    "path": "seed_68/gated/epochs/epoch_016_980993ef0663_predictions.csv",
+    "sha256": "0f2862a8de5ec7e7c1c6aa183cd95caa080e2e6e21ee719767c699a408063110"
+  },
+  "classwise": [
+    {
+      "f1": 0.8559243463749304,
+      "label": 0,
+      "precision": 0.8135354247444484,
+      "recall": 0.9029733959311425,
+      "support": 2556
+    },
+    {
+      "f1": 0.8039825762289982,
+      "label": 1,
+      "precision": 0.8389610389610389,
+      "recall": 0.7718040621266428,
+      "support": 2511
+    },
+    {
+      "f1": 0.8501387604070305,
+      "label": 2,
+      "precision": 0.882804995196926,
+      "recall": 0.8198037466547725,
+      "support": 1121
+    }
+  ],
+  "confusion_matrix": [
+    [
+      2308,
+      225,
+      23
+    ],
+    [
+      474,
+      1938,
+      99
+    ],
+    [
+      55,
+      147,
+      919
+    ]
+  ],
+  "history": {
+    "path": "seed_68/gated/history.json",
+    "sha256": "e3262eb8d399be5e1b393187bcffdf93cf7807fa082b626f950ade1e804e24c1"
+  },
+  "last_checkpoint": {
+    "path": "seed_68/gated/checkpoints/epoch_019_4d4c72f87b30.pt",
+    "scope": "stage",
+    "sha256": "05e68851c9af9cc574119f5c27eb4a55995e267cfe11e697a661270555283010"
+  },
+  "last_epoch": 19,
+  "mode": "gated",
+  "run_protocol_sha256": "8946772695ca8fe5c68ec24172b144620871f045887db7609826b662b2392fc4",
+  "seed": 68,
+  "status": "BUDGET_SENSITIVITY_FIT_COMPLETE",
+  "stop_reason": "EARLY_STOPPED",
+  "test_evaluated": false
+}

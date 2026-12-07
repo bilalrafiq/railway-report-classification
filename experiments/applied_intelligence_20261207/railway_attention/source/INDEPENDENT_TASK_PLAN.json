@@ -1,0 +1,31 @@
+{
+  "status": "INDEPENDENT_DATA_FEASIBILITY_AUDIT_ONLY",
+  "recorded_date_china": "2026-12-06",
+  "candidate": "Women E-Commerce Clothing Reviews",
+  "target": "Recommended IND, binary review recommendation classification",
+  "text": [
+    "Title",
+    "Review Text"
+  ],
+  "numeric": [
+    "Age"
+  ],
+  "categorical": [
+    "Division Name",
+    "Department Name",
+    "Class Name"
+  ],
+  "excluded_predictors": {
+    "Rating": "Concurrent outcome/proxy for recommendation",
+    "Positive Feedback Count": "Post-review response field",
+    "Clothing ID": "Use only for product grouping",
+    "Unnamed: 0": "Row index only"
+  },
+  "preparation": "No training, inference, split creation or model selection until snapshot hashes, missingness and component feasibility are reviewed.",
+  "next_protocol": "Separate binary-task architecture/output head and train-only preprocessing; fixed split and model plan to be recorded after feasibility. No chronological claim without timestamps.",
+  "independent_task_limit": "Independent domain/task evidence, not future railway temporal validation or guarantee of methodology novelty.",
+  "grouping_candidates": [
+    "Product ID plus normalized combined Title and Review Text duplicates",
+    "Product ID plus normalized nonblank Review Text duplicates; detects changed titles"
+  ]
+}

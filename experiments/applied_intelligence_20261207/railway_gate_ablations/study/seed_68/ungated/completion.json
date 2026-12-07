@@ -1,0 +1,83 @@
+{
+  "best_checkpoint": {
+    "path": "seed_68/ungated/checkpoints/epoch_009_76c6df91f45c.pt",
+    "sha256": "5a9cd215e31340a0de6f0b97dc8e1d0de5fdd9cba705783121a72cf5092da603"
+  },
+  "best_checkpoint_replay": {
+    "path": "seed_68/ungated/verification/best_replay_2cdd4c65041f.json",
+    "sha256": "8aa5e226e38e4394ffd7e6c1b3aa6a79198e16ba42c59450129bf76d7a8356fa"
+  },
+  "best_epoch": 9,
+  "best_validation_accuracy": 0.826115061409179,
+  "best_validation_macro_f1": 0.8286649982981231,
+  "best_validation_predictions": {
+    "path": "seed_68/ungated/epochs/epoch_009_3d31d0a2b37d_predictions.csv",
+    "sha256": "cdd5b691b5978f33180e7555a6bd343fa60bbe1537fd9a759c3cdd5f02b8636d"
+  },
+  "classwise": [
+    {
+      "f1": 0.8436904308044224,
+      "label": 0,
+      "precision": 0.8226765799256506,
+      "recall": 0.8658059467918623,
+      "support": 2556
+    },
+    {
+      "f1": 0.8014382740711147,
+      "label": 1,
+      "precision": 0.8040080160320642,
+      "recall": 0.7988849064117881,
+      "support": 2511
+    },
+    {
+      "f1": 0.8408662900188324,
+      "label": 2,
+      "precision": 0.8903290129611167,
+      "recall": 0.7966101694915254,
+      "support": 1121
+    }
+  ],
+  "completed_at_utc": "2026-12-06T09:39:10.868382+00:00",
+  "confusion_matrix": [
+    [
+      2213,
+      310,
+      33
+    ],
+    [
+      428,
+      2006,
+      77
+    ],
+    [
+      49,
+      179,
+      893
+    ]
+  ],
+  "history": {
+    "path": "seed_68/ungated/history.json",
+    "sha256": "7b8b72f8bb11fbaba0ce4aad6597df092a6ee70d6d821255b894fe1319c8c650"
+  },
+  "initialization": {
+    "path": "seed_68/ungated/initialization.json",
+    "sha256": "bcb04725e9e9cd6ff74242d7d4bc366e152c38287c2ca854c3147a2218d2d2ac"
+  },
+  "last_checkpoint": {
+    "path": "seed_68/ungated/checkpoints/epoch_012_e20e9743b190.pt",
+    "sha256": "33b39a6a35f721da1f8e3693f52ad0bce40a5d7d0ba93f9af474027c16936743"
+  },
+  "last_epoch": 12,
+  "mode": "ungated",
+  "parameter_audit": {
+    "path": "seed_68/ungated/parameter_audit.json",
+    "sha256": "5421a73e82ccdc30c13dbcf66eaece069418b9ee1b2d9a8a0743cf9ed3a2bd48"
+  },
+  "run_protocol_sha256": "caefa55c45444331e54c06d6c4b9ad8f63c4e26c34ebd5b5855c8657950fdd35",
+  "seed": 68,
+  "status": "CORE_FIT_COMPLETE",
+  "stop_reason": "EARLY_STOPPED",
+  "test_evaluated": false,
+  "training_seconds": 3238.625067909001,
+  "validation_seconds": 108.91214472302818
+}

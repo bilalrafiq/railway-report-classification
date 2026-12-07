@@ -1,0 +1,58 @@
+{
+  "atol": 1e-06,
+  "changed_classes": 0,
+  "completed_at_utc": "2026-12-07T07:18:59.971074+00:00",
+  "frozen_model": {
+    "path": "classical_baselines/generation_9af4d0072c4a/structured_logistic_bundle.joblib",
+    "sha256": "7d47bdd233e69db3d968436fa0940988c44f44152d5a4c2536cd48136793eed3"
+  },
+  "inference_seconds": 0.005367295001633465,
+  "maximum_probability_absolute_error": 0.0,
+  "metrics": {
+    "accuracy": 0.818904593639576,
+    "classwise": [
+      {
+        "f1": 0.0,
+        "label": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "support": 615
+      },
+      {
+        "f1": 0.9004371053909664,
+        "label": 1,
+        "precision": 0.818904593639576,
+        "recall": 1.0,
+        "support": 2781
+      }
+    ],
+    "confusion_matrix": [
+      [
+        0,
+        615
+      ],
+      [
+        0,
+        2781
+      ]
+    ],
+    "macro_f1": 0.4502185526954832
+  },
+  "metrics_artifact": {
+    "path": "pretest_validation/baseline/structured_logistic/generation_c014c50ef991_metrics.json",
+    "sha256": "02c3f8f4642c77fc20210d841e1b585cb1bc4e2e5b2dd00f8c9348fcc404ff5f"
+  },
+  "model_key": "baseline/structured_logistic",
+  "predictions": {
+    "path": "pretest_validation/baseline/structured_logistic/generation_c014c50ef991_predictions.csv",
+    "sha256": "480b06ec8ec438be9a8945e83bf7dbb076790768355f4405cd0b4f072c60f37c"
+  },
+  "rtol": 1e-05,
+  "run_protocol_sha256": "668cb6a802e5ab5ee67a7db47537823c0222f2968c9e391f4d9a7d02c99172bc",
+  "saved_validation_predictions": {
+    "path": "classical_baselines/generation_9af4d0072c4a/structured_logistic_predictions.csv",
+    "sha256": "480b06ec8ec438be9a8945e83bf7dbb076790768355f4405cd0b4f072c60f37c"
+  },
+  "status": "PRETEST_VALIDATION_REPLAY_PASSED",
+  "test_evaluated": false
+}

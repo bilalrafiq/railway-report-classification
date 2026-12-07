@@ -1,0 +1,12 @@
+{
+  "checkpoint_sha256": "e656a0e3d4f1770fdf70d61c08e6f5272a38818710d3e27fa5c03d88f69643df",
+  "checks": {
+    "loss_and_random_trace": true,
+    "model": true,
+    "optimizer": true,
+    "rng": true,
+    "sample_order": true
+  },
+  "passed": true,
+  "scope": "Small serialization/restart self-test; not full-training reproducibility."
+}

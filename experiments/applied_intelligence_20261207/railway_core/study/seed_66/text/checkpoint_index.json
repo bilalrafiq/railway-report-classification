@@ -1,0 +1,55 @@
+{
+  "created": [
+    {
+      "path": "seed_66/text/checkpoints/epoch_000_0edb12725997.pt",
+      "sha256": "de07d32def3dcd836a5e847f40413ea1c6d32e05688799318a4f09096c7b4d26",
+      "size_bytes": 501341999
+    },
+    {
+      "path": "seed_66/text/checkpoints/epoch_001_4c9496d0b895.pt",
+      "sha256": "33aae0183d57da37333d9d3acc74e4f1e0e7b2f144ba2e7472f392deff20d944",
+      "size_bytes": 615840191
+    },
+    {
+      "path": "seed_66/text/checkpoints/epoch_002_94c54c5a05c0.pt",
+      "sha256": "a9dd3d5507434aa8f1a8aba977e62ed4c8e92fe124fd66b92a5c258074fecc9a",
+      "size_bytes": 615840639
+    },
+    {
+      "path": "seed_66/text/checkpoints/epoch_003_96528187b52a.pt",
+      "sha256": "a52ed94e77f2cc4379feff8ca82626aa69067525c6aa9a19ffd632411b725226",
+      "size_bytes": 615841087
+    },
+    {
+      "path": "seed_66/text/checkpoints/epoch_004_bd9209546569.pt",
+      "sha256": "a0b67c702fafa65a2e72db1c6c8572b603565495cc29fd8d00c07e8eb4906229",
+      "size_bytes": 615841535
+    },
+    {
+      "path": "seed_66/text/checkpoints/epoch_005_55db7f9c2cc7.pt",
+      "sha256": "ef1aff090fb2d3448de4f50fc732cc40131512edd82b6980ec29b649921bfdc3",
+      "size_bytes": 615841983
+    },
+    {
+      "path": "seed_66/text/checkpoints/epoch_006_d70a6e1d49c4.pt",
+      "sha256": "3155af31f1f1104ae5068e7731a1f5ae0dcc814f0e2025837b81f3337a4836b4",
+      "size_bytes": 615842431
+    },
+    {
+      "path": "seed_66/text/checkpoints/epoch_007_849eda132eb4.pt",
+      "sha256": "b7403645235027eb573122b712886c8f24e0c24a0daca9458ffcb9d5a64e30ba",
+      "size_bytes": 615842879
+    },
+    {
+      "path": "seed_66/text/checkpoints/epoch_008_0f9829d05676.pt",
+      "sha256": "b02541b3100f94247c4cb8b1873fca8e152f187d958c2baa586370195c1e684e",
+      "size_bytes": 615843327
+    },
+    {
+      "path": "seed_66/text/checkpoints/epoch_009_d7fed801b054.pt",
+      "sha256": "fb17e15290f44ccf6929a8e87e920df12355814de4f3bf94aa6df5625584ca93",
+      "size_bytes": 615843775
+    }
+  ],
+  "format_version": 1
+}

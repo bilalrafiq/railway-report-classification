@@ -1,0 +1,32 @@
+{
+  "repository": "https://github.com/georgian-io/Multimodal-Toolkit",
+  "commit": "a9df7291491b9fbcfd2c578eab73390a15868f75",
+  "commit_date_utc": "2024-10-30T16:44:47Z",
+  "paper_doi": "10.18653/v1/2021.maiworkshop-1.10",
+  "license": "Apache-2.0",
+  "files": {
+    "LICENSE": {
+      "size_bytes": 11357,
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "git_blob_sha1": "261eeb9e9f8b2b4b0d119366dda99c6fd7d35c64"
+    },
+    "tabular_combiner.py": {
+      "size_bytes": 23851,
+      "sha256": "3047eb24d1860661bd2e7245288547401023e21af316f1be14ac00abc90d3cd8",
+      "git_blob_sha1": "5582f2f2194839e4ead23a78b56be77dd268e097"
+    },
+    "tabular_config.py": {
+      "size_bytes": 2025,
+      "sha256": "5cc82e6269119716558721848c0389de9afb6ffdb24ff6c786181cc2465e70a4",
+      "git_blob_sha1": "8e7195f51b807a137a1753267627b92516bb269d"
+    }
+  },
+  "verified_source_findings": [
+    "Attention forward uses slope0.02; declared0.2unused",
+    "Attention bias parameters are unused byforward",
+    "Attention usesGlorotinit forweightmatricesandattentionvector",
+    "Gating defaultReLU/dropout0.1/beta0.2 and no sigmoid",
+    "Gating normratiohasnoepsilon inofficialsource; zeroHneedsdeclarednumericguardifimplemented",
+    "Sourceattentionoutputdim=text_feat_dim; paperprojectionoutdimfree"
+  ]
+}

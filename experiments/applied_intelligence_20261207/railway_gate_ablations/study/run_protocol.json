@@ -1,0 +1,202 @@
+{
+  "accepted_core_proof_sha256": "e8519fa5346f718c7adb14a2708dc618583f6b0566ef250d19e0ac438f928e20",
+  "accepted_sensitivity_proof_sha256": "059c3b061a8728b9bc525936f07664bc0d7359c94d389aab6e1372437b364f70",
+  "backend": {
+    "cuda_device_count": 1,
+    "cuda_matmul_allow_tf32": false,
+    "cudnn_allow_tf32": true,
+    "cudnn_benchmark": false,
+    "cudnn_deterministic": false,
+    "device_name": "NVIDIA GeForce RTX 4090"
+  },
+  "code_sha256": {
+    "ABLATION_GUIDE.md": "706dc97e61e1711c8358f055fb2ef71ceb77f7b58f607c70d727397701e9bd00",
+    "ABLATION_PROTOCOL.json": "b743889172390a075dfc3e264e5093c703af9776de65b36e824a62ca12832500",
+    "ACCEPTED_CORE.json": "e8519fa5346f718c7adb14a2708dc618583f6b0566ef250d19e0ac438f928e20",
+    "ACCEPTED_SENSITIVITY.json": "059c3b061a8728b9bc525936f07664bc0d7359c94d389aab6e1372437b364f70",
+    "LOCAL_CHECKS.json": "08fd92f36d713141e173fd25e194eadd425bbe6d71e1a2c7b1bbd3a8a7263083",
+    "NEXT_STAGE_PROTOCOL.json": "14ac4da5a83c21439bc852f2a4f5710998a3e97bb9b0281503d834a9ddf53cc8",
+    "PURE_TEST_RESULTS.txt": "299b18c61a6c14c658e8e08aa5936b39f6ea19d16eabe649f4d2ff813f87eb13",
+    "ablation_fit.py": "a1809062b12525b4b69725d6ad277ac892a9528888d9ff852a2908fd8db5f9f8",
+    "ablation_model.py": "86ab7a32975a57d1edfa9857cb9079553d02bbde95397e9fcc2049b918789965",
+    "ablation_support.py": "381ee70615ca4c4e9c359ebc8487db1e347291b97ed4b34b824d6df1954cde04",
+    "dependencies/CORE_COMPARISON_DESIGN_20261204.json": "3b7a4f31b93496530812765de8ae3dbfb127baf0e3f9938a425ec9f488903960",
+    "dependencies/PILOT_ACCEPTANCE.json": "d73a763af1a263db34a1f20c61f568aff2c24a9d7f3163a7a1b916a1335b7a7d",
+    "dependencies/PILOT_PROTOCOL.json": "f20febf4ed485343ad91aaebc98f8ef751923e91047b2738aed3818b51bc07a2",
+    "dependencies/core_support.py": "faee18f7f0f4093338cd22cdb2a23a98cae66a485226e5bc6cf908034bc31c1a",
+    "dependencies/pilot_support.py": "86bb2c72a6b7b1079a07bb31fc8bd21134ddb66e31d4b3f447b7d2df503be853",
+    "dependencies/railway_convergence_pilot_20261203.py": "c5bd172265fff14dd85d13e01ed014db7e93f661ca4d7bcbf2fb6404a46a2f64",
+    "dependencies/railway_core_comparison_20261204.py": "131fb0939106f5b3177da6bd4578a3a11d588e50cfcda5f78da0544c92eaf948",
+    "dependencies/railway_training_profile_20261203_v2.py": "e08691bc2cc13813d32a9f911b4069cdfeaf5f00d0a1db8eebab76a40598aeb3",
+    "next_common.py": "f7d6b802ffe91ffdd47ed4e31c9747dfe596fb6bd505dacb4e3e1a4beff59486",
+    "next_support.py": "269d39524afe371b9b4f4040c20a3e2af43ede1aaea05213fb21b76d0925bb83",
+    "railway_export_ablations_20261206.py": "cb11ff6d580c80ac36a9882638d6cba9b8d43119d681da330eb7ed98e40230b7",
+    "railway_train_ablations_20261206.py": "21d0c2323b05986a3e2f990c8c6f4507d8c4a767c3ce63b3e32310dca6777984",
+    "test_ablation_support.py": "f5c819f4467b61e5fb45462f221c74c50e471f59b4bab5594b01883ee448e313",
+    "test_model_runtime.py": "4ddea53273c971f876492ac773e1968699e533ff11c55c751980619f19c295e0"
+  },
+  "design": {
+    "analysis_role": "Post-test development; ablations do not create new untouched-test evidence",
+    "backbone_dropout": "Training mode including frozen backbone layers, exactly as recorded core policy",
+    "backbone_trainable_layers": [
+      10,
+      11
+    ],
+    "batch_size": 8,
+    "checkpoint_retention": "During a fit keep all full states. After complete selected-checkpoint replay, journaled owned pruning retains best,last,previous recovery and its best. Preserve every epoch prediction and metric.",
+    "common_initialization": "Construct legacy model first; exact per-seed fingerprint must equal accepted parent. Common-state fingerprint shared across modes; only scalar head differs. Do not load trained model weights.",
+    "data_order": "Private DataLoader generator seed equals fit seed, batch8,num_workers0; compare overlapping epochs with accepted core/sensitivity and across both modes.",
+    "fits": 10,
+    "gradient_clip_l2": 1.0,
+    "inputs": "Hash-verified v1 train/validation, processor, backbone and current reviewed dataset helper; no test inputs",
+    "loss": "unweighted cross entropy",
+    "maximum_tokens": 256,
+    "modes": [
+      "ungated",
+      "scalar"
+    ],
+    "optimizer": {
+      "amsgrad": false,
+      "betas": [
+        0.9,
+        0.999
+      ],
+      "eps": 1e-08,
+      "learning_rate": 0.0001,
+      "name": "AdamW",
+      "weight_decay": 0.01
+    },
+    "precision": "FP32; recorded TF32 backend settings retained",
+    "prior_historical_test_access": true,
+    "recorded_date_china": "2026-12-06",
+    "reference_results": "Keep original cap15 comparison primary; use separately recorded cap20 sensitivity as reference; do not pool versions as independent seeds",
+    "resources": {
+      "fresh_free_disk_gib": 80,
+      "gpu_free_at_launch_gib": 3,
+      "resume_and_write_reserve_gib": 20
+    },
+    "scalar": {
+      "activation": "GELU then sigmoid",
+      "first_layer_initialization": "copy legacy vector gate first layer",
+      "fusion": "LayerNorm(anchor + scalar_gate(anchor) * delta)",
+      "gate_mlp_dimensions": [
+        256,
+        128,
+        1
+      ],
+      "legacy_vector_gate": "retained in state, frozen and inactive",
+      "output_bias": -3.0,
+      "output_layer_initialization": "isolated recorded derived seed; restore all global RNG streams"
+    },
+    "scheduler": null,
+    "seeds": [
+      65,
+      66,
+      67,
+      68,
+      69
+    ],
+    "selection": {
+      "budget_extension": false,
+      "maximum_epochs": 20,
+      "minimum_epochs": 5,
+      "patience_epochs": 3,
+      "strict_improvement": true,
+      "ties": "earliest selected checkpoint"
+    },
+    "study_version": "railway_ungated_scalar_ablations_20261206_v1",
+    "test_read_by_this_run": false,
+    "ungated": {
+      "fusion": "LayerNorm(anchor + delta)",
+      "gate": 1.0,
+      "legacy_vector_gate": "retained in state, frozen and inactive"
+    }
+  },
+  "design_sha256": "b743889172390a075dfc3e264e5093c703af9776de65b36e824a62ca12832500",
+  "fits": 10,
+  "fresh_training": true,
+  "historical_trained_weights_loaded": false,
+  "input_sha256": {
+    "/home/lab2439/Work/bilal/railway_revision/pretrained_models/roberta-base-v10/SHA256SUMS.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/home/lab2439/Work/bilal/railway_revision/pretrained_models/roberta-base-v10/config.json": "ef0185e2aae6e06c5f105a285006952c340e20c7dbf43c86ec82601b13fc45e9",
+    "/home/lab2439/Work/bilal/railway_revision/pretrained_models/roberta-base-v10/download_provenance.json": "108dfbffcfba7f057e3739b5488b27d39f7018126dcc0801ca4715eb917d4975",
+    "/home/lab2439/Work/bilal/railway_revision/pretrained_models/roberta-base-v10/merges.txt": "1ce1664773c50f3e0cc8842619a93edc4624525b728b188a9e0be33b7726adc5",
+    "/home/lab2439/Work/bilal/railway_revision/pretrained_models/roberta-base-v10/model.safetensors": "5bde1d28afb363d0103324efeb5afc8b2b397fe5e04beabb9b1ef355255ade81",
+    "/home/lab2439/Work/bilal/railway_revision/pretrained_models/roberta-base-v10/tokenizer.json": "847bbeab6174d66a88898f729d52fa8d355fafe1bea101cf960dd404581df70e",
+    "/home/lab2439/Work/bilal/railway_revision/pretrained_models/roberta-base-v10/tokenizer_config.json": "994f46754c5bf4014f1aa92d34b1374319c3a6b3f702105cd5b742beaecd18ce",
+    "/home/lab2439/Work/bilal/railway_revision/pretrained_models/roberta-base-v10/vocab.json": "9e7f63c2d15d666b52e21d250d2e513b87c9b713cfa6987a82ed89e5e6e50655",
+    "/home/lab2439/Work/bilal/railway_revision/results/development_v10_20261115_132741_435856/protocol.json": "b304cdaa631a66317968d81beca44d779a3607301eb148f7b95bd16ce562df71",
+    "/home/lab2439/Work/bilal/railway_revision/results/development_v10_20261115_132741_435856/split_manifest.csv": "85a49bafbbbc80d7cab3b78a4752bfe14cca103d1a029086a9e4b69a694e853d",
+    "/home/lab2439/Work/bilal/railway_revision/results/development_v10_20261115_132741_435856/train.jsonl": "3801f441b28fc6495668ed0f531ff8305b8bbea461388508907b4b3a9f08f4ad",
+    "/home/lab2439/Work/bilal/railway_revision/results/development_v10_20261115_132741_435856/validation.jsonl": "92fbdefb6083e61975f0ac3c4c6ec9a230fad78db17fa95441cba85e65b06f20",
+    "/home/lab2439/Work/bilal/railway_revision/results/neural_development_v10_seed62_20261115_143518/completion.json": "5fbc77ac3783264e2dab83386628baeba6b11d0170585453ee185e62e4cdd38d",
+    "/home/lab2439/Work/bilal/railway_revision/results/neural_development_v10_seed62_20261115_143518/processor.json": "0029154bf50c12e0b6b218b548a35a09f8b7eeabe70dbfd1d5d48a5b87509a51",
+    "/home/lab2439/Work/bilal/railway_revision/results/neural_development_v10_seed62_20261115_143518/protocol.json": "62597537e14b00d01305f205ee22a4574133b050cb21feab3e591add265d9ddb",
+    "/home/lab2439/railway-upload-VOJogJ/results/neural_seed62/completion.json": "5fbc77ac3783264e2dab83386628baeba6b11d0170585453ee185e62e4cdd38d",
+    "/home/lab2439/railway-upload-VOJogJ/results/neural_seed62/processor.json": "0029154bf50c12e0b6b218b548a35a09f8b7eeabe70dbfd1d5d48a5b87509a51",
+    "/home/lab2439/railway-upload-VOJogJ/results/neural_seed62/protocol.json": "62597537e14b00d01305f205ee22a4574133b050cb21feab3e591add265d9ddb",
+    "/home/lab2439/railway-upload-VOJogJ/src/neural_run.py": "cc6a32385c3be0099bd062c5b6dbc1c0387da8882ffca56c9117040f671ca027",
+    "/home/lab2439/railway-upload-VOJogJ/src/original_model/model.py": "b894b25efdcde3df7367be18298f3da4b90103d767273fdc08ddb62bf8f4ce98",
+    "/home/lab2439/railway-upload-VOJogJ/src/original_model/model_zoo.py": "f808d521d08d5b2919b2bdff2f5141598ad23b3049a70f22880b180ee9ccdcba"
+  },
+  "modes": [
+    "ungated",
+    "scalar"
+  ],
+  "packages": {
+    "numpy": "1.24.4",
+    "scikit-learn": "1.3.2",
+    "tokenizers": "0.20.3",
+    "torch": "2.0.0+cu118",
+    "transformers": "4.46.3"
+  },
+  "parent_initialization": {
+    "65": {
+      "fresh_initialization_includes_inactive_branches": true,
+      "full_fresh_model_state_sha256": "d1e0b963d838620abd610f464932b748c934e5b29ab58abee49e459af1bba82d",
+      "run_protocol_sha256": "14bc43f482e3e23cd92f1b3be49001711d9c93bd6259b009ce83c8f91803da14",
+      "seed": 65
+    },
+    "66": {
+      "fresh_initialization_includes_inactive_branches": true,
+      "full_fresh_model_state_sha256": "d694673bfe181703ccc996210b3a5039a08d9c56da4c81ca450373abcad71940",
+      "run_protocol_sha256": "14bc43f482e3e23cd92f1b3be49001711d9c93bd6259b009ce83c8f91803da14",
+      "seed": 66
+    },
+    "67": {
+      "fresh_initialization_includes_inactive_branches": true,
+      "full_fresh_model_state_sha256": "757aa72a6585eef2c279f65fa3fd7a8b3b8fe28e6fc45071ed8644979edd421f",
+      "run_protocol_sha256": "14bc43f482e3e23cd92f1b3be49001711d9c93bd6259b009ce83c8f91803da14",
+      "seed": 67
+    },
+    "68": {
+      "fresh_initialization_includes_inactive_branches": true,
+      "full_fresh_model_state_sha256": "592298a861cafc91cfdaffcc63ef5ea510214cb98dd389a3efad10f896ee125c",
+      "run_protocol_sha256": "14bc43f482e3e23cd92f1b3be49001711d9c93bd6259b009ce83c8f91803da14",
+      "seed": 68
+    },
+    "69": {
+      "fresh_initialization_includes_inactive_branches": true,
+      "full_fresh_model_state_sha256": "8ceca67d3935df829c748b2e53d2cf82379b0f4760bdaa6b9f3408ad43446fe2",
+      "run_protocol_sha256": "14bc43f482e3e23cd92f1b3be49001711d9c93bd6259b009ce83c8f91803da14",
+      "seed": 69
+    }
+  },
+  "prior_historical_test_access": true,
+  "python": "3.8.20 (default, Oct  3 2024, 15:24:27) \n[GCC 11.2.0]",
+  "reference_core_folder": "/home/lab2439/Work/bilal/railway_revision/results/core_comparison_ai_20261204_092720_008870733",
+  "reference_sensitivity_folder": "/home/lab2439/Work/bilal/railway_revision/results/next_stage_ai_20261205_230600_976643657",
+  "seeds": [
+    65,
+    66,
+    67,
+    68,
+    69
+  ],
+  "source_manifest_sha256": "d2af31d15fb3cc7ed9f4dd1de3c190c6558af4263b7fd1a453f3d8aa4e21767b",
+  "study_version": "railway_ungated_scalar_ablations_20261206_v1",
+  "test_read_by_this_run": false,
+  "torch_threads": 2,
+  "train_records": 99784,
+  "validation_records": 6188
+}

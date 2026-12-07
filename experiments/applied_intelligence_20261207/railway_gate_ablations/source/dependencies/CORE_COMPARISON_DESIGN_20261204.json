@@ -1,0 +1,72 @@
+{
+  "study": "Railway report classification: post-test Applied Intelligence revision",
+  "design_version": "core_comparison_20261204_v1",
+  "status": "DESIGN_RECORDED_BEFORE_NEW_REPEAT_RESULTS; RUNNER_NOT_YET_DELIVERED_OR_RUN",
+  "design_date_china": "2026-12-04",
+  "prior_historical_test_access": true,
+  "pilot_seed": 62,
+  "pilot_results_included_in_new_seed_summary": false,
+  "seed_set": [65, 66, 67, 68, 69],
+  "conditions": ["text", "concat", "gated"],
+  "fits": 15,
+  "required_repository_commit": "2eb0c9a7363c7889ef74ad90409f761f6ca79321",
+  "training_records": 99784,
+  "validation_records": 6188,
+  "training_years": [1982, 2017],
+  "validation_years": [2018, 2020],
+  "source_sha256": {
+    "train.jsonl": "3801f441b28fc6495668ed0f531ff8305b8bbea461388508907b4b3a9f08f4ad",
+    "validation.jsonl": "92fbdefb6083e61975f0ac3c4c6ec9a230fad78db17fa95441cba85e65b06f20",
+    "protocol.json": "b304cdaa631a66317968d81beca44d779a3607301eb148f7b95bd16ce562df71",
+    "split_manifest.csv": "85a49bafbbbc80d7cab3b78a4752bfe14cca103d1a029086a9e4b69a694e853d"
+  },
+  "preprocessing": "Reuse the archived training-fitted processor; verify input, processor, backbone, and model hashes before execution.",
+  "optimizer": {
+    "name": "torch.optim.AdamW",
+    "learning_rate": 0.0001,
+    "weight_decay": 0.01,
+    "betas": [0.9, 0.999],
+    "eps": 1e-8,
+    "amsgrad": false,
+    "scheduler": null
+  },
+  "loss": "Unweighted three-class cross entropy",
+  "batch_size": 8,
+  "maximum_tokens": 256,
+  "gradient_clip_norm": 1.0,
+  "backbone_trainable_layers": [10, 11],
+  "precision": "Float32; preserve and record the verified pilot TF32/cuDNN backend flags rather than claiming strict hardware-independent determinism.",
+  "selection": {
+    "minimum_epochs": 5,
+    "maximum_epochs": 15,
+    "patience_epochs": 3,
+    "metric": "Validation macro-F1 over labels [0,1,2], zero_division=0",
+    "improvement": "Strictly greater than the previous maximum",
+    "tie": "Earliest maximum remains selected; an equal score counts as stale",
+    "stale_counter": "Counts consecutive non-improvements from epoch one; stopping permitted from epoch five",
+    "stop_precedence": "Early stopping before cap reached",
+    "cap_extension": "None under this version; report any cap-limited fits explicitly"
+  },
+  "pairing": {
+    "shared_component_initial_weights_equal_within_seed": true,
+    "training_sample_order_equal_within_seed": true,
+    "identical_dropout_draws_across_architectures_claimed": false,
+    "new_runs_initialized_from_pilot_checkpoint": false
+  },
+  "analysis": {
+    "main_contrast": "gated minus concat",
+    "secondary_contrasts": ["gated minus text", "concat minus text"],
+    "report": ["Every seed", "Mean and sample standard deviation", "Paired differences for the designated seeds", "Classwise performance", "Epoch-selection and stopping information", "Actual time and active parameter counts", "All failures and resumptions"],
+    "validation_scores_are_final_test_results": false,
+    "five_seeds_guarantee_power_for_small_effects": false,
+    "report_statistical_equivalence_from_nonsignificance": false
+  },
+  "artifacts": {
+    "preserve_all_epoch_predictions_and_metrics": true,
+    "checkpoint_retention": "Retain best, last and a recoverable previous state using atomic commits. Any pruning is confined to superseded generations created by this new runner; preserve hashes and a pruning log. Never remove prior studies or the pilot.",
+    "resume": "Restore full optimizer, model and all RNG states from the last committed epoch; never restart a poor score selectively.",
+    "record_runner_and_support_hashes_before_training": true
+  },
+  "test_access": "No test inputs, labels, or scoring in this development stage. Any later evaluation of the examined 2021-2025 partition remains a disclosed post-test extension.",
+  "further_studies": "Mechanism ablations, an established fusion comparator, and an external-task evaluation need their own fully specified pre-run protocols. This core comparison alone does not establish the scientific contribution."
+}

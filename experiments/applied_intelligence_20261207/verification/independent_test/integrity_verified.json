@@ -1,0 +1,35 @@
+{
+  "status": "HELDOUT_SOURCE_SELECTION_EXPOSURE_AND_RECORD_INTEGRITY_PASSED",
+  "original_delivered_zip_sha256": "24ba12a7c5649b821cfd17aa5f9bc4405f5f520920dc025bbeafe5d1bcea4cde",
+  "source_files_match_original_delivery": 63,
+  "code_commitments_verified": 62,
+  "study_artifact_hashes_and_sizes_verified": 199,
+  "frozen_neural_checkpoint_selections_verified": 30,
+  "fixed_cpu_baseline_selections_verified": 2,
+  "selected_server_model_byte_receipts_consistent": 31,
+  "preserved_training_source_files_verified": 44,
+  "pretest_validation_receipts_verified": 32,
+  "maximum_recorded_pretest_probability_error": 0.0,
+  "test_completion_receipts_verified": 32,
+  "locally_available_prior_input_hashes_verified": 732,
+  "bootstrap_specification_unchanged_from_pretraining_plan": true,
+  "embedded_exposure_registry_canonical_hash_verified": true,
+  "actual_server_exposure_registry_file_available_locally": false,
+  "recorded_environment_matches_training": true,
+  "no_optimizer_or_training_call_in_evaluation_driver": true,
+  "times_utc": {
+    "protocol_created": "2026-12-07T07:15:27.016447+00:00",
+    "earliest_pretest_replay_completed": "2026-12-07T07:15:34.837759+00:00",
+    "latest_pretest_replay_completed": "2026-12-07T07:18:59.971074+00:00",
+    "barrier_completed": "2026-12-07T07:19:02.111736+00:00",
+    "test_exposure_registered": "2026-12-07T07:19:02.115386+00:00",
+    "earliest_test_predictor_completed": "2026-12-07T07:19:08.971866+00:00",
+    "latest_test_predictor_completed": "2026-12-07T07:22:30.571504+00:00",
+    "evaluation_completed": "2026-12-07T07:23:11.600220+00:00"
+  },
+  "limitations": [
+    "Model weights, raw CSV, private prepared datasets and the external lab registry are absent locally; their byte identity/reconstruction/exclusive-write behavior is supported by matching execution code and consistent server receipts, not independently repeated here.",
+    "This audit rehashes exported records and cross-binds frozen choices to the previous accepted training artifacts; separate numerical auditing checks CSV predictions and bootstrap calculations.",
+    "Source and record consistency cannot establish execution beyond the supplied provenance evidence or full-training bitwise repeatability."
+  ]
+}

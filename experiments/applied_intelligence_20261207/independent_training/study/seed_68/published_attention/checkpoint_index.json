@@ -1,0 +1,55 @@
+{
+  "created": [
+    {
+      "path": "seed_68/published_attention/checkpoints/epoch_000_c0f28c05e128.pt",
+      "sha256": "ac08d95e7f0d699c524bdf7b14dd44d5a1500868ff553d8ea16a615c413277c4",
+      "size_bytes": 501573691
+    },
+    {
+      "path": "seed_68/published_attention/checkpoints/epoch_001_1c13ef143931.pt",
+      "sha256": "2845739918e1c8523f30a84f6ac26f6a10ed21b96934c73bd33fff91d0144522",
+      "size_bytes": 619453485
+    },
+    {
+      "path": "seed_68/published_attention/checkpoints/epoch_002_9f8eca8656a6.pt",
+      "sha256": "44d91064071814ee78f69a0c9bc43a84b49ffd2dede353d330fe8190941cd2da",
+      "size_bytes": 619454061
+    },
+    {
+      "path": "seed_68/published_attention/checkpoints/epoch_003_e959ce59838e.pt",
+      "sha256": "283a08c0bee90cb0e3102d4c40bb1efac67d78f74944f67a750b10094bc10c22",
+      "size_bytes": 619454637
+    },
+    {
+      "path": "seed_68/published_attention/checkpoints/epoch_004_4e52d7e58b5e.pt",
+      "sha256": "7632a90f8ad54c1f956c4bbd4adf4da76ef7ef931be3b6aa3a415f25e44714da",
+      "size_bytes": 619455149
+    },
+    {
+      "path": "seed_68/published_attention/checkpoints/epoch_005_63b4575c22ad.pt",
+      "sha256": "ccc783620f0e54487e37deb53dae96911a75b5027024249b9c2814d312484ab7",
+      "size_bytes": 619455725
+    },
+    {
+      "path": "seed_68/published_attention/checkpoints/epoch_006_e939dc67bd26.pt",
+      "sha256": "81ef6709ce870c1cf18326c69065b5a132316ba1f2f530fde0011e42b26ddf28",
+      "size_bytes": 619456237
+    },
+    {
+      "path": "seed_68/published_attention/checkpoints/epoch_007_8a6f2837226a.pt",
+      "sha256": "c74411aaef1678dac4c983c0db9075894a7826eb9009fbdbb2ee6bb289a72a2f",
+      "size_bytes": 619456813
+    },
+    {
+      "path": "seed_68/published_attention/checkpoints/epoch_008_175acf6f2a51.pt",
+      "sha256": "59c69b343662b5a97c699e0b7c1acf55de18dd38e4cb1210e4f2924c550a88e4",
+      "size_bytes": 619457389
+    },
+    {
+      "path": "seed_68/published_attention/checkpoints/epoch_009_daeb9db6db3f.pt",
+      "sha256": "946d31d8e710e129f67a9b918e94a8c41dc2078ee4ac0865162da85ffdf2328e",
+      "size_bytes": 619457901
+    }
+  ],
+  "format_version": 1
+}

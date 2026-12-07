@@ -1,0 +1,179 @@
+{
+  "format_version": 1,
+  "package": "Railway_Independent_Training_20261207",
+  "self_excluded": "SOURCE_MANIFEST.json",
+  "files": {
+    "ATTRIBUTION.md": {
+      "sha256": "a96cf5867288c4f202fb65dd18fe7099d29ec602853ce64aa6157a69f26e79dc",
+      "size_bytes": 1343
+    },
+    "BACKBONE_IDENTITIES.json": {
+      "sha256": "1cc4595451cce634f74d1515b0c702a179abeb90b7f2bcd140fe50ce8b3c0e3a",
+      "size_bytes": 716
+    },
+    "INDEPENDENT_TRAINING_PROTOCOL.json": {
+      "sha256": "c6e7991aeea8718023ad80936639d6654a0f6a3be66b69f00c2cca5f8b88bc94",
+      "size_bytes": 7759
+    },
+    "LICENSE": {
+      "sha256": "1ce63be175da8f54e865a247f847680c5c582c357d2945daa6353e3d36da1772",
+      "size_bytes": 1099
+    },
+    "LOCAL_CHECKS.json": {
+      "sha256": "11379b765fde6319b37c2bc49a6041c85eb322d8328ee1fd9860161856c906e3",
+      "size_bytes": 3179
+    },
+    "LOCAL_TEST_RESULTS.txt": {
+      "sha256": "aa02ae4662939759933ac7cb78e5380e5ddd28ef0552f1cb59a76285d2965aeb",
+      "size_bytes": 6603
+    },
+    "TRAINING_GUIDE.md": {
+      "sha256": "6854782a328638fcfc0b450ce6751bdcbd25aa2501a8946cbf04728fff793ea3",
+      "size_bytes": 11192
+    },
+    "accepted_split/EXPORT_SCOPE.json": {
+      "sha256": "33705f2911cb8cac85ed575eb737e4ccc7be6b78c11815fb8dc3a5bb7a865bdf",
+      "size_bytes": 875
+    },
+    "accepted_split/completion.json": {
+      "sha256": "c10b42987731bdb921e4a30663a43786f770ab6a3f1da3bed3b34493cc0b1ff7",
+      "size_bytes": 1214
+    },
+    "accepted_split/run_protocol.json": {
+      "sha256": "c0b3b3afb4823f54f184094e52f4bb9af1c563348d32f794729d993a00e1f407",
+      "size_bytes": 7666
+    },
+    "accepted_split/split_summary.json": {
+      "sha256": "7d45a96f704165b5828144909ef82f54266c33180f55627f34dc485597e9df66",
+      "size_bytes": 3731
+    },
+    "clothing_data.py": {
+      "sha256": "cd8922a1c5706c0343d7963c6b4662e50bbe19e42256c2e32f905408adb7283b",
+      "size_bytes": 22559
+    },
+    "clothing_fit.py": {
+      "sha256": "7444d13c1384e59d12908012fb9a5dccbe7859592d616e12f1ec8f5160aa3e4b",
+      "size_bytes": 25421
+    },
+    "clothing_model.py": {
+      "sha256": "0354d3ca74d5ca25125bf8381efa5c9e5661c1b4db3bb0119c4120320d8e9583",
+      "size_bytes": 11477
+    },
+    "clothing_records.py": {
+      "sha256": "76d407e402d34720c714761098a2dfaac1f6ccd35f8d67d9ca20fb51cd561a27",
+      "size_bytes": 25599
+    },
+    "dependencies/ablation_model.py": {
+      "sha256": "86ab7a32975a57d1edfa9857cb9079553d02bbde95397e9fcc2049b918789965",
+      "size_bytes": 17319
+    },
+    "dependencies/model.py": {
+      "sha256": "b894b25efdcde3df7367be18298f3da4b90103d767273fdc08ddb62bf8f4ce98",
+      "size_bytes": 4283
+    },
+    "dependencies/model_zoo.py": {
+      "sha256": "f808d521d08d5b2919b2bdff2f5141598ad23b3049a70f22880b180ee9ccdcba",
+      "size_bytes": 1018
+    },
+    "dependencies/pilot_support.py": {
+      "sha256": "86bb2c72a6b7b1079a07bb31fc8bd21134ddb66e31d4b3f447b7d2df503be853",
+      "size_bytes": 11372
+    },
+    "dependencies/published_attention.py": {
+      "sha256": "4a6a9992a389213c7a672fb1e054e34746050b8dd3169d5fb092b5af7e8a5c5d",
+      "size_bytes": 13584
+    },
+    "model_runtime.py": {
+      "sha256": "0789f4913bb3b4410b7e7930ebf1b5cf816ef05cb251e8940f31356eaadd0ad2",
+      "size_bytes": 15102
+    },
+    "railway_export_independent_20261207.py": {
+      "sha256": "69cb48b9fce2963f6291b0c9a38943a641ede6fc5f8bea218410d285cec71ea9",
+      "size_bytes": 17024
+    },
+    "railway_train_independent_20261207.py": {
+      "sha256": "979bc98b4c21bec53634071d7d9aefc4d13c546d8ea629eabad648979974d373",
+      "size_bytes": 18392
+    },
+    "research_gu_budhkar/COMPARATOR_SOURCE_REVIEW.md": {
+      "sha256": "59e2e17d4875174b646b88809865a01f68a873fe0c6ad7976c894dff988d5612",
+      "size_bytes": 5847
+    },
+    "research_gu_budhkar/SOURCE_METADATA.json": {
+      "sha256": "9626dd28ec361c2ed312084329200bdec1f4528539e0137af280596eb5309d03",
+      "size_bytes": 1341
+    },
+    "research_gu_budhkar/upstream/LICENSE": {
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "size_bytes": 11357
+    },
+    "research_gu_budhkar/upstream/tabular_combiner.py": {
+      "sha256": "3047eb24d1860661bd2e7245288547401023e21af316f1be14ac00abc90d3cd8",
+      "size_bytes": 23851
+    },
+    "research_gu_budhkar/upstream/tabular_config.py": {
+      "sha256": "5cc82e6269119716558721848c0389de9afb6ffdb24ff6c786181cc2465e70a4",
+      "size_bytes": 2025
+    },
+    "split_preparation/ACCEPTED_DATA_AUDIT.json": {
+      "sha256": "b8152f942ac5e90a447483ef558b013cb2f46813ab30722e82a9444876088e33",
+      "size_bytes": 6679
+    },
+    "split_preparation/LOCAL_CHECKS.json": {
+      "sha256": "b751911db13c12625fc1ecd84507370d59fcbf5b6766e538dfa860f79944d843",
+      "size_bytes": 1151
+    },
+    "split_preparation/PURE_TEST_RESULTS.txt": {
+      "sha256": "7434bd5504918d02a64e0ed196bce18068b96a40296395d32f1f51e0cebf99d2",
+      "size_bytes": 893
+    },
+    "split_preparation/SOURCE_MANIFEST.json": {
+      "sha256": "1a93b12ed17ec718cb71979da753c52449c992fe41c6b3e0448ab407d33e9087",
+      "size_bytes": 1459
+    },
+    "split_preparation/SPLIT_GUIDE.md": {
+      "sha256": "450528236729e77940937ca2da0592bf17c07b5e56d606cbd043dda08a499e41",
+      "size_bytes": 6944
+    },
+    "split_preparation/SPLIT_PROTOCOL.json": {
+      "sha256": "4f40258301494a050a969edadb99245fd9770095bd4956d602daecb60689cd68",
+      "size_bytes": 4886
+    },
+    "split_preparation/dependencies/railway_independent_data_audit_20261206.py": {
+      "sha256": "4a1a9ef678416c1454421a8d943507f53ced4f5fc4cabcb459e6531209adbfe5",
+      "size_bytes": 16972
+    },
+    "split_preparation/railway_prepare_independent_split_20261207.py": {
+      "sha256": "1be692eeb6fc0c489baeecfa46a020a59187c7d62f13ef9091df4c4d8b7e112c",
+      "size_bytes": 16154
+    },
+    "split_preparation/split_support.py": {
+      "sha256": "e866c8cefe48b083e6d6e93606300f35b94ac1576e801dc3bad623b5d83fac86",
+      "size_bytes": 10037
+    },
+    "split_preparation/test_independent_split.py": {
+      "sha256": "310a04137d619c2fc48563f4f4a2a503ac99279951f06a96013e5e24c495c198",
+      "size_bytes": 14487
+    },
+    "test_clothing_data.py": {
+      "sha256": "f2c92ad22c2fc9f835f983dfb8f5425ebeed801aa417d47b9306856eb94584a8",
+      "size_bytes": 12972
+    },
+    "test_clothing_records.py": {
+      "sha256": "877063e2e4772b7f8e3b58da6ccf56698717184c92ce129dded275e51895f9dd",
+      "size_bytes": 18633
+    },
+    "test_training_checks.py": {
+      "sha256": "0c2f114739921a34cd361b659fe35efb226f0d118e49831566d6e5e2db2f8c01",
+      "size_bytes": 9656
+    },
+    "test_training_driver.py": {
+      "sha256": "2760fae35d4c021a9a8b21dfb8c1d1bd1ecd56fcd51228e56e5d23a9498ce9c0",
+      "size_bytes": 3541
+    },
+    "training_checks.py": {
+      "sha256": "1f3e8da0dfb45fd8224e52d4fe2c24d772751ced5df117677908cc27206d325c",
+      "size_bytes": 26956
+    }
+  }
+}

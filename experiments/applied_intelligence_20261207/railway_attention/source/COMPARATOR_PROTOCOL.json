@@ -1,0 +1,75 @@
+{
+  "study_version": "railway_published_attention_comparator_20261206_v1",
+  "recorded_date_china": "2026-12-06",
+  "seeds": [
+    65,
+    66,
+    67,
+    68,
+    69
+  ],
+  "modes": [
+    "published_attention"
+  ],
+  "fits": 5,
+  "selection": {
+    "maximum_epochs": 20,
+    "minimum_epochs": 5,
+    "patience_epochs": 3,
+    "strict_improvement": true,
+    "ties": "earliest selected checkpoint",
+    "budget_extension": false
+  },
+  "batch_size": 8,
+  "maximum_tokens": 256,
+  "optimizer": {
+    "name": "AdamW",
+    "learning_rate": 0.0001,
+    "weight_decay": 0.01,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "amsgrad": false
+  },
+  "loss": "unweighted cross entropy",
+  "gradient_clip_l2": 1.0,
+  "backbone_trainable_layers": [
+    10,
+    11
+  ],
+  "scheduler": null,
+  "precision": "FP32; recorded TF32 backend settings retained",
+  "common_initialization": "Construct entire legacy model first; per-seed fullfresh fingerprint matches accepted core; retain common encoder/classifier/LayerNorm parameters; new fusion head initialized using isolated RNG.",
+  "data_order": "Private DataLoader generator seed equals fit seed, batch8,num_workers0; compare overlapping epochs with accepted core/sensitivity and across both modes.",
+  "backbone_dropout": "Training mode including frozen backbone layers, exactly as recorded core policy",
+  "inputs": "Hash-verified v1 train/validation, processor, backbone and current reviewed dataset helper; no test inputs",
+  "test_read_by_this_run": false,
+  "prior_historical_test_access": true,
+  "analysis_role": "Post-test development; ablations do not create new untouched-test evidence",
+  "reference_results": "Keep all completed cap15/cap20 and gate ablation results fixed; comparator is post-test development; no poolingversions as independent seeds.",
+  "checkpoint_retention": "During a fit keep all full states. After complete selected-checkpoint replay, journaled owned pruning retains best,last,previous recovery and its best. Preserve every epoch prediction and metric.",
+  "resources": {
+    "fresh_free_disk_gib": 80,
+    "resume_and_write_reserve_gib": 20,
+    "gpu_free_at_launch_gib": 3
+  },
+  "comparator": {
+    "source": "Gu and Budhkar 2021, Table1 attention rule; official Multimodal-Toolkit code inspected",
+    "upstream_repository": "georgian-io/Multimodal-Toolkit",
+    "upstream_commit": "a9df7291491b9fbcfd2c578eab73390a15868f75",
+    "official_source_blob": "5582f2f2194839e4ead23a78b56be77dd268e097",
+    "adaptation": "Two shared learned encoder representations replace the official separate text,categorical,numerical inputs; output256 and existing LayerNorm/classifier retained. Not an unmodified full-toolkit reproduction.",
+    "inputs": [
+      "text CLS adapter128",
+      "structured expert128"
+    ],
+    "projected_dimension": 256,
+    "sources": 2,
+    "leaky_relu_negative_slope": 0.02,
+    "formula": "q=vt Wt; h=vs Ws; e_t=LeakyReLU(a[q||q]); e_s=LeakyReLU(a[q||h]); alpha=softmax(e_t,e_s); m=alpha_t*q+alpha_s*h; logits=classifier(LayerNorm(m))",
+    "initialization": "Wt,Ws,a Glorot uniform as inspected implementation, isolated seed2000000+fit_seed; allglobal RNG restored; all legacy fusion exceptnorm frozen andinactive",
+    "classification": "Controlled published-equation adaptation; encoder/output-normalization adaptations must be reported"
+  }
+}

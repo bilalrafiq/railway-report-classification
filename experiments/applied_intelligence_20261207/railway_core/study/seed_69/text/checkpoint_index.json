@@ -1,0 +1,65 @@
+{
+  "created": [
+    {
+      "path": "seed_69/text/checkpoints/epoch_000_64815f1553d2.pt",
+      "sha256": "99ff95d25058e1c97771de27b803b6da5b99048fd53b0f305eb25f028f889fad",
+      "size_bytes": 501341999
+    },
+    {
+      "path": "seed_69/text/checkpoints/epoch_001_2bb1bf722e0f.pt",
+      "sha256": "569d6e4d9149d59edf5a6d9fdaff028a8c876249ed9a863d109a9eb134f6a077",
+      "size_bytes": 615840127
+    },
+    {
+      "path": "seed_69/text/checkpoints/epoch_002_ff54ee8ab015.pt",
+      "sha256": "075c22d12c333fd51192d8bcc097a83edec02f63e076e3c8c18300e585b5afed",
+      "size_bytes": 615840575
+    },
+    {
+      "path": "seed_69/text/checkpoints/epoch_003_df1efff08e05.pt",
+      "sha256": "bae252f51f38b3b042bdba1c315137af65ab6815a23d794de8cfa2c4f68ea5c0",
+      "size_bytes": 615841023
+    },
+    {
+      "path": "seed_69/text/checkpoints/epoch_004_a7444eb31148.pt",
+      "sha256": "4ce36d5979fd81157f032027d59c3bcb6596a8e386209106317c4811355cee6a",
+      "size_bytes": 615841471
+    },
+    {
+      "path": "seed_69/text/checkpoints/epoch_005_a5fe7e457128.pt",
+      "sha256": "041eac19d8d45353cf9b5f69b91b29301c770351c2740b0d343b78123e1d00fc",
+      "size_bytes": 615841919
+    },
+    {
+      "path": "seed_69/text/checkpoints/epoch_006_017489ab561a.pt",
+      "sha256": "b2b9fbf1268ad49761354c3136ad861d50344a91483e9b5ee72bef9bcbd464b0",
+      "size_bytes": 615842367
+    },
+    {
+      "path": "seed_69/text/checkpoints/epoch_007_1c36ce7daff5.pt",
+      "sha256": "c28fa85c92eacc6b39921f1f19b3081a06d06226b2b7799d2d33d46303aa42bb",
+      "size_bytes": 615842815
+    },
+    {
+      "path": "seed_69/text/checkpoints/epoch_008_0c20630654a6.pt",
+      "sha256": "49a090472dff098b1f9c157c11fee4fc2bc2fb6e7eb431ffe7b22b8328c5c0fd",
+      "size_bytes": 615843263
+    },
+    {
+      "path": "seed_69/text/checkpoints/epoch_009_ecd6dc021791.pt",
+      "sha256": "37eafc49a9d21181e96c739e92fb0e1f15e2f2cd53cf91f851bdf2350b38b0a8",
+      "size_bytes": 615843711
+    },
+    {
+      "path": "seed_69/text/checkpoints/epoch_010_38dc8ef6cd2a.pt",
+      "sha256": "75c3e86d281e993ec49b2c9cc2c538b7b9e43deacfe67a433548184848317a41",
+      "size_bytes": 615844159
+    },
+    {
+      "path": "seed_69/text/checkpoints/epoch_011_7855c9c7b586.pt",
+      "sha256": "27d1453fed05175d532fa2c09678caf664eb2fd43198836b5f7657cce9478a78",
+      "size_bytes": 615844671
+    }
+  ],
+  "format_version": 1
+}

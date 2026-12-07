@@ -1,0 +1,36 @@
+{
+  "keep": [
+    "seed_69/gated/checkpoints/epoch_004_8a22e52c09c2.pt",
+    "seed_69/gated/checkpoints/epoch_006_00e6c3279eb7.pt",
+    "seed_69/gated/checkpoints/epoch_007_5051ea8c7729.pt"
+  ],
+  "run_protocol_sha256": "14bc43f482e3e23cd92f1b3be49001711d9c93bd6259b009ce83c8f91803da14",
+  "status": "COMPLETE",
+  "targets": [
+    {
+      "path": "seed_69/gated/checkpoints/epoch_000_12d0841e650a.pt",
+      "sha256": "9dc74532325762710e20a54b298c60af1d990ca8f215708aac25e2d30946de60",
+      "size_bytes": 501342063
+    },
+    {
+      "path": "seed_69/gated/checkpoints/epoch_001_288f342fdb4e.pt",
+      "sha256": "4d8bc49c63ab27564a61aac3aee64a90b3d545e13c8a9cb172a8dd638339c36e",
+      "size_bytes": 620098107
+    },
+    {
+      "path": "seed_69/gated/checkpoints/epoch_002_5256606ddadb.pt",
+      "sha256": "d7449b7eac82b8e0f66b97da4b181595b32fb09548b66ba6d51f31bb9bfbe7aa",
+      "size_bytes": 620098555
+    },
+    {
+      "path": "seed_69/gated/checkpoints/epoch_003_9c93e78392d3.pt",
+      "sha256": "7b2d41cbf7f2e74c86dc81d7a6f2ff87c1dd911fd28152cde965bd77591d8ff2",
+      "size_bytes": 620099003
+    },
+    {
+      "path": "seed_69/gated/checkpoints/epoch_005_c8bd859ced34.pt",
+      "sha256": "1146caf527368b836fcb2a75b3e7ab68d545c7c1176c42d434efa2d26a98e404",
+      "size_bytes": 620099899
+    }
+  ]
+}

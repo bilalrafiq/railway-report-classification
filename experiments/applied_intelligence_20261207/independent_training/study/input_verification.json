@@ -1,0 +1,60 @@
+{
+  "authenticated_split_inventory": {
+    "completion.json": {
+      "sha256": "c10b42987731bdb921e4a30663a43786f770ab6a3f1da3bed3b34493cc0b1ff7",
+      "size_bytes": 1214
+    },
+    "private_data/processor.json": {
+      "sha256": "7c414eb3f0be0c9659524735f3d733d9f542cb77996abcb0daba34c2faae2fca",
+      "size_bytes": 1750
+    },
+    "private_data/split_manifest.csv": {
+      "sha256": "7e22a4502c3892b8be1a700c3ccd32924f79332527fbba725c5f32fd077d7177",
+      "size_bytes": 1939420
+    },
+    "private_data/test.jsonl": {
+      "sha256": "3f6f4c85a37801ec5a82fdaedc466e0e9196c8c72e55f0f68b394a107bae9f00",
+      "size_bytes": 1695073
+    },
+    "private_data/train.jsonl": {
+      "sha256": "605db8e8a2a53d848e32ea1d51da96ebf80a99c291f0aa82ce664c2c37f49252",
+      "size_bytes": 7934902
+    },
+    "private_data/validation.jsonl": {
+      "sha256": "c1802c20260dd416cb5286449364845ffc82ee02eef3cbbd0a656147d675d901",
+      "size_bytes": 1719669
+    },
+    "run_protocol.json": {
+      "sha256": "c0b3b3afb4823f54f184094e52f4bb9af1c563348d32f794729d993a00e1f407",
+      "size_bytes": 7666
+    },
+    "split_summary.json": {
+      "sha256": "7d45a96f704165b5828144909ef82f54266c33180f55627f34dc485597e9df66",
+      "size_bytes": 3731
+    }
+  },
+  "metadata_audit_replayed": true,
+  "original_audit_inventory": {
+    "accepted_audit_report": {
+      "sha256": "b8152f942ac5e90a447483ef558b013cb2f46813ab30722e82a9444876088e33",
+      "size_bytes": 6679
+    },
+    "pinned_csv": {
+      "sha256": "bd93cc515747ad1f87b8bc863c9e40da758509e6db6506a96d06976e61e36ee0",
+      "size_bytes": 8483448
+    }
+  },
+  "private_artifacts_rebuilt_and_hash_matched": 5,
+  "raw_source_and_split_unchanged": true,
+  "status": "CLOTHING_SPLIT_AND_PROCESSOR_RECONSTRUCTION_PASSED",
+  "test_artifact_bytes_hashed_for_integrity": true,
+  "test_jsonl_loaded_as_model_records": false,
+  "test_model_scoring_performed": false,
+  "test_partition_reconstructed_for_structural_identity": true,
+  "train_groups": 823,
+  "train_only_processor_reconstructed": true,
+  "train_records": 15850,
+  "validation_groups": 175,
+  "validation_records": 3396,
+  "zero_product_and_normalized_body_overlap": true
+}

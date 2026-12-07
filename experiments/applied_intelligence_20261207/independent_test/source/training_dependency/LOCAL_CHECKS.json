@@ -1,0 +1,71 @@
+{
+  "status": "LOCAL_CHECKS_PASSED_SERVER_DATA_AND_TENSOR_CHECKS_REQUIRED",
+  "recorded_date_china": "2026-12-07",
+  "preparation_python": "3.12.16 (main, Oct 26 2026, 14:08:45) [Clang 23.1.3 ]",
+  "actual_clothing_csv_available_locally": false,
+  "pytorch_available_locally": false,
+  "local_actual_clothing_training_performed": false,
+  "local_neural_training_or_inference_performed": false,
+  "local_synthetic_cpu_logistic_tests_performed": true,
+  "actual_independent_test_scored": false,
+  "root_test_methods_passed": 40,
+  "root_test_modules": {
+    "test_clothing_records.py": 14,
+    "test_clothing_data.py": 12,
+    "test_training_checks.py": 10,
+    "test_training_driver.py": 4
+  },
+  "synthetic_complete_export_fixture": {
+    "neural_fit_records": 30,
+    "epoch_prediction_files": 150,
+    "selected_replay_files": 30,
+    "validation_cases_per_file": 3396,
+    "synthetic_prediction_rows": 611280,
+    "retained_placeholder_checkpoint_receipts": 90,
+    "baselines": 2,
+    "actual_neural_training": false
+  },
+  "python38_syntax_files": [
+    "clothing_data.py",
+    "clothing_fit.py",
+    "clothing_model.py",
+    "clothing_records.py",
+    "dependencies/ablation_model.py",
+    "dependencies/model.py",
+    "dependencies/model_zoo.py",
+    "dependencies/pilot_support.py",
+    "dependencies/published_attention.py",
+    "model_runtime.py",
+    "railway_export_independent_20261207.py",
+    "railway_train_independent_20261207.py",
+    "research_gu_budhkar/upstream/tabular_combiner.py",
+    "research_gu_budhkar/upstream/tabular_config.py",
+    "split_preparation/dependencies/railway_independent_data_audit_20261206.py",
+    "split_preparation/railway_prepare_independent_split_20261207.py",
+    "split_preparation/split_support.py",
+    "split_preparation/test_independent_split.py",
+    "test_clothing_data.py",
+    "test_clothing_records.py",
+    "test_training_checks.py",
+    "test_training_driver.py",
+    "training_checks.py"
+  ],
+  "static_reviews": [
+    "six-mode binary initialization, equations, inactive-branch freezing and category allocation",
+    "fit/main/data/records context and checkpoint contracts",
+    "interrupted preflight metadata recovery, regression tested",
+    "test integrity reconstruction separated from model loaders",
+    "owned checkpoint retention and export scope"
+  ],
+  "mandatory_server_checks": [
+    "pinned source/environment/backbone and exact accepted inputs",
+    "rebuild frozen raw audit, split, processor and all five private artifact bytes",
+    "tiny binary model/operator/gradient/shared initializer test",
+    "tiny both-loader-generator restart test with model,AdamW and allglobalRNGs",
+    "sixfullmodel5warmup+10measured temporaryupdates resources, no validation/testscoring",
+    "epochzero fullcheckpoint roundtrip for every fit",
+    "selected validation checkpoint replay for every fit",
+    "allcompleted records, sampleorders, checkpoints and pruning journals"
+  ],
+  "scope_limit": "Synthetic CPU fixtures and static/source checks do not prove actual PyTorch/CUDA execution, real-data feasibility at training time, full-training bitwise repeatability, model quality or methodological novelty."
+}

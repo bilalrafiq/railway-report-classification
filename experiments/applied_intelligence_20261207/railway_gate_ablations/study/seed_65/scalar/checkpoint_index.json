@@ -1,0 +1,105 @@
+{
+  "created": [
+    {
+      "path": "seed_65/scalar/checkpoints/epoch_000_50f84ae03c7e.pt",
+      "sha256": "2716d8d850666931e0f1f86cf8bc50f10036b2390122b6609703c1ee75848eff",
+      "size_bytes": 501475687
+    },
+    {
+      "path": "seed_65/scalar/checkpoints/epoch_001_73838b81d38c.pt",
+      "sha256": "44cb04bd322a3652f86446b812f976cdff2dc1c478c8c0fae8e5c03301785691",
+      "size_bytes": 619968563
+    },
+    {
+      "path": "seed_65/scalar/checkpoints/epoch_002_6413dbe83b2a.pt",
+      "sha256": "99b7fca572554a41a0f01eee83377d84458f215f73c5c1d790dbc571b168df35",
+      "size_bytes": 619969011
+    },
+    {
+      "path": "seed_65/scalar/checkpoints/epoch_003_f087d12455ef.pt",
+      "sha256": "1cfcbc71a10a83bc3a5b3b076ae304cc6aa422bae1c884bdb707a86d7136f154",
+      "size_bytes": 619969459
+    },
+    {
+      "path": "seed_65/scalar/checkpoints/epoch_004_bbb25d2576d3.pt",
+      "sha256": "dd48eded3f77a2a15689d2aed3b2be1e66e464eaa6b7801bb2cd1058383a9a03",
+      "size_bytes": 619969907
+    },
+    {
+      "path": "seed_65/scalar/checkpoints/epoch_005_f60eb03ed97b.pt",
+      "sha256": "ee85ac43053af557df0266d2366161b9e8a463979a6756e6b16ee8080b5a5db6",
+      "size_bytes": 619970355
+    },
+    {
+      "path": "seed_65/scalar/checkpoints/epoch_006_ce03c381229e.pt",
+      "sha256": "1ad74dd0667dd91d5bac2b638e9da2cbab5d0c6d679adcfbe0fc3410e09e2917",
+      "size_bytes": 619970803
+    },
+    {
+      "path": "seed_65/scalar/checkpoints/epoch_007_713436c5708d.pt",
+      "sha256": "eb16ee9d9a05f8475d6fd92773f80e8866cc68b84a1f9cfe8cbf345199a3699c",
+      "size_bytes": 619971251
+    },
+    {
+      "path": "seed_65/scalar/checkpoints/epoch_008_5f74c332531b.pt",
+      "sha256": "1000ebed23a82ac3c55299e599708fcf8c8a4b387be2c9535bd9d6d203ed9f29",
+      "size_bytes": 619971699
+    },
+    {
+      "path": "seed_65/scalar/checkpoints/epoch_009_ca0a6dd39ed8.pt",
+      "sha256": "23d1062a006450479011bd1be67d0ad14cf58f5760644c912ff966c6fc0a6381",
+      "size_bytes": 619972147
+    },
+    {
+      "path": "seed_65/scalar/checkpoints/epoch_010_7809f3ab6dc7.pt",
+      "sha256": "c1e91a977db1b4c07952ba16e1947d59962304ede2aa5feb2c8247b28d1190a6",
+      "size_bytes": 619972595
+    },
+    {
+      "path": "seed_65/scalar/checkpoints/epoch_011_788be130d2d9.pt",
+      "sha256": "fd3cbf78060bfb8930fddc894fe1b1c18aeb4e9cba6cd9bb7eac377d3dd3d723",
+      "size_bytes": 619973043
+    },
+    {
+      "path": "seed_65/scalar/checkpoints/epoch_012_828b0a35ddf2.pt",
+      "sha256": "0afc7b10c7d143210e19ecfbd15aa569515241f46b973008d7d545a7bad96d2d",
+      "size_bytes": 619973491
+    },
+    {
+      "path": "seed_65/scalar/checkpoints/epoch_013_9103c3995d3f.pt",
+      "sha256": "108aca400094e2bd97914f49cac640cbf4230106f4a65de4a14cc27b5e1bbe56",
+      "size_bytes": 619973939
+    },
+    {
+      "path": "seed_65/scalar/checkpoints/epoch_014_be2ec50db4d9.pt",
+      "sha256": "c57418ddc7e5c37f5f1e64101dc23750f9cd89a238a186c606a7d842fac8b157",
+      "size_bytes": 619974387
+    },
+    {
+      "path": "seed_65/scalar/checkpoints/epoch_015_fe74dfdd7c1a.pt",
+      "sha256": "c8af4b7286b96934328d5f1177abf095e611f7afd99af4ed882c8003ab83c0a2",
+      "size_bytes": 619974835
+    },
+    {
+      "path": "seed_65/scalar/checkpoints/epoch_016_8775c1da9194.pt",
+      "sha256": "a95292a69275500b8f632a4d16c4afa39e75f2d1521f66206bf0e5d52fb4ec6e",
+      "size_bytes": 619975283
+    },
+    {
+      "path": "seed_65/scalar/checkpoints/epoch_017_d210394fa60e.pt",
+      "sha256": "240ba2a8dcfffe66e885795f7ce1de70daa57124c51bfd84cc74e3447ed54754",
+      "size_bytes": 619975731
+    },
+    {
+      "path": "seed_65/scalar/checkpoints/epoch_018_92d42fc1624a.pt",
+      "sha256": "0aac68c40196aa8e0b9aea991f0c6b4982425a065174e575d44835d061f5cc79",
+      "size_bytes": 619976179
+    },
+    {
+      "path": "seed_65/scalar/checkpoints/epoch_019_b8404b7ac92a.pt",
+      "sha256": "d1f1fd6209f421c35eb24e287b0bdfa8e01722c685bfbdc4ee40876e24dd171e",
+      "size_bytes": 619976691
+    }
+  ],
+  "format_version": 1
+}

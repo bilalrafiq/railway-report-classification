@@ -1,0 +1,54 @@
+{
+  "additional_training_epochs": 4,
+  "architecture_superiority_established": false,
+  "completed_at_utc": "2026-12-05T15:31:50.975064+00:00",
+  "continued_fits": 1,
+  "extension_receipts": [
+    {
+      "path": "seed_68/gated/extension_completion.json",
+      "sha256": "f7da9f560d0d607eccfb26a55b737a3745cb3fd5b86c2131a148b03703c82bbc"
+    }
+  ],
+  "gate_receipts": [
+    {
+      "path": "gate_audit/v1_seed_65/completion.json",
+      "sha256": "e575483c6c2264e4f5c3fd008b99391d4771caf4173be1c0aa44e4db8b830e5f"
+    },
+    {
+      "path": "gate_audit/v1_seed_66/completion.json",
+      "sha256": "675cd10a254f2f305bb913794bc5ede56feb97511493af4ea7fe7f60ee49afcc"
+    },
+    {
+      "path": "gate_audit/v1_seed_67/completion.json",
+      "sha256": "e9326abda7c967362402786b9e17b7538ea20f7e62f01c50d0ef61efa9fb9c9b"
+    },
+    {
+      "path": "gate_audit/v1_seed_68/completion.json",
+      "sha256": "a0f8c06addada994e0cd135707dc826fdd50d4c62b5580ae1a31bab3a5e434ab"
+    },
+    {
+      "path": "gate_audit/v1_seed_69/completion.json",
+      "sha256": "cfd051fe05c82109ea075f0ddf5fd240a6ee41aaa2eecbb4e2a0e1f0866c4895"
+    },
+    {
+      "path": "gate_audit/v2_seed_68/completion.json",
+      "sha256": "d2f03f1b3fa5620b9cace2d5782329afeff60c003d934c512dcb14773bfc606b"
+    }
+  ],
+  "gate_summary": {
+    "path": "gate_audit_summary.json",
+    "sha256": "97230d3d8b78214db00cfacd29be6040b924c0b77cf9c6162767449a614e0f26"
+  },
+  "parent_primary_artifacts_unchanged": true,
+  "parent_run_protocol_sha256": "14bc43f482e3e23cd92f1b3be49001711d9c93bd6259b009ce83c8f91803da14",
+  "prior_historical_test_access": true,
+  "run_protocol_sha256": "8946772695ca8fe5c68ec24172b144620871f045887db7609826b662b2392fc4",
+  "sensitivity_summary": {
+    "path": "budget_sensitivity_summary.json",
+    "sha256": "cca3785a99da5d1e95795fe05ce488dc2c6d641b8b0641a0bbe863b15def9467"
+  },
+  "status": "NEXT_STAGE_COMPLETE",
+  "test_evaluated": false,
+  "total_gate_audits": 6,
+  "v1_gate_models_audited": 5
+}

@@ -1,0 +1,46 @@
+{
+  "accuracy": 0.8219133807369101,
+  "confusion_matrix": [
+    [
+      2225,
+      305,
+      26
+    ],
+    [
+      446,
+      2004,
+      61
+    ],
+    [
+      52,
+      212,
+      857
+    ]
+  ],
+  "control": {
+    "best_epoch": 9,
+    "best_f1": 0.8231630933796459,
+    "improved": true,
+    "last_epoch": 9,
+    "stale": 0,
+    "stop_reason": null
+  },
+  "epoch": 9,
+  "macro_f1": 0.8231630933796459,
+  "nonpadding_tokens": 6893451,
+  "padded_length_max": 256,
+  "padded_length_mean": 150.00833801010182,
+  "padded_length_min": 39,
+  "padded_tokens": 14968432,
+  "peak_training_gpu_allocated_bytes": 1015499776,
+  "train_seconds": 240.64575356300338,
+  "training_loss": 0.5583981399792558,
+  "training_minibatches": 12473,
+  "training_order_sha256": "024241e541610f46ec6a58fe218d235b6bf7a2a31cfa4a1db51ae1622ab47b2a",
+  "training_records": 99784,
+  "validation_predictions": {
+    "path": "seed_68/published_attention/epochs/epoch_009_3c9c9188c717_predictions.csv",
+    "sha256": "28caac5c291d00dfc38b972b254d9c5a2777c61759f4c4bf07a006682451521f"
+  },
+  "validation_seconds": 8.722849023004528
+}

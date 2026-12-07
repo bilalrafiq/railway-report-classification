@@ -1,0 +1,108 @@
+{
+  "hyperparameter_search_or_retry": false,
+  "logistic_converged": true,
+  "logistic_iterations": 124,
+  "logistic_settings": {
+    "C": 1.0,
+    "class_weight": null,
+    "fit_intercept": true,
+    "max_iter": 2000,
+    "n_jobs": 1,
+    "penalty": "l2",
+    "random_state": 173,
+    "solver": "lbfgs",
+    "tol": 0.0001
+  },
+  "majority_class_from_training": 1,
+  "majority_tie_policy": "lowest class index",
+  "model_bundle": {
+    "path": "classical_baselines/generation_9af4d0072c4a/structured_logistic_bundle.joblib",
+    "sha256": "7d47bdd233e69db3d968436fa0940988c44f44152d5a4c2536cd48136793eed3"
+  },
+  "predictors": "Already train-standardized Age plus one-hot categorical IDs using training-only vocabulary, unknown0/missing1; no text/identity/outcome proxies",
+  "record_signatures": {
+    "train": "605db8e8a2a53d848e32ea1d51da96ebf80a99c291f0aa82ce664c2c37f49252",
+    "validation": "c1802c20260dd416cb5286449364845ffc82ee02eef3cbbd0a656147d675d901"
+  },
+  "results": {
+    "majority": {
+      "metrics": {
+        "accuracy": 0.818904593639576,
+        "classwise": [
+          {
+            "f1": 0.0,
+            "label": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "support": 615
+          },
+          {
+            "f1": 0.9004371053909664,
+            "label": 1,
+            "precision": 0.818904593639576,
+            "recall": 1.0,
+            "support": 2781
+          }
+        ],
+        "confusion_matrix": [
+          [
+            0,
+            615
+          ],
+          [
+            0,
+            2781
+          ]
+        ],
+        "macro_f1": 0.4502185526954832
+      },
+      "predictions": {
+        "path": "classical_baselines/generation_9af4d0072c4a/majority_predictions.csv",
+        "sha256": "757b99c5d366059bf557e13393d6c5df07a9ce3d88c67a72a81e3598ad8258f6"
+      }
+    },
+    "structured_logistic": {
+      "metrics": {
+        "accuracy": 0.818904593639576,
+        "classwise": [
+          {
+            "f1": 0.0,
+            "label": 0,
+            "precision": 0.0,
+            "recall": 0.0,
+            "support": 615
+          },
+          {
+            "f1": 0.9004371053909664,
+            "label": 1,
+            "precision": 0.818904593639576,
+            "recall": 1.0,
+            "support": 2781
+          }
+        ],
+        "confusion_matrix": [
+          [
+            0,
+            615
+          ],
+          [
+            0,
+            2781
+          ]
+        ],
+        "macro_f1": 0.4502185526954832
+      },
+      "predictions": {
+        "path": "classical_baselines/generation_9af4d0072c4a/structured_logistic_predictions.csv",
+        "sha256": "480b06ec8ec438be9a8945e83bf7dbb076790768355f4405cd0b4f072c60f37c"
+      }
+    }
+  },
+  "run_protocol_sha256": "d4a1ab2b37d2ace89888469f1ae8645758a071eeec371358a04efaafb6ab05d5",
+  "selected_generation": "generation_9af4d0072c4a",
+  "status": "CLASSICAL_BASELINES_COMPLETE",
+  "test_evaluated": false,
+  "test_model_records_loaded": false,
+  "train_records": 15850,
+  "validation_records": 3396
+}

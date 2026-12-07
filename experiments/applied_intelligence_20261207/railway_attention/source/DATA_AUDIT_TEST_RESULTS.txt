@@ -1,0 +1,24 @@
+test_conflicting_duplicate_labels_are_counted_without_resolving (__main__.AuditTests.test_conflicting_duplicate_labels_are_counted_without_resolving) ... ok
+test_empty_text_does_not_join_products_or_become_candidate (__main__.AuditTests.test_empty_text_does_not_join_products_or_become_candidate) ... ok
+test_generic_short_body_can_create_giant_component_and_blocks_candidate (__main__.AuditTests.test_generic_short_body_can_create_giant_component_and_blocks_candidate) ... ok
+test_labels_must_be_exact_binary (__main__.AuditTests.test_labels_must_be_exact_binary) ... ok
+test_local_copy_rejects_unpinned_source_without_modifying_original (__main__.AuditTests.test_local_copy_rejects_unpinned_source_without_modifying_original) ... ok
+test_missing_product_ids_do_not_join (__main__.AuditTests.test_missing_product_ids_do_not_join) ... ok
+test_normalization_uses_nfkc_casefold_whitespace (__main__.AuditTests.test_normalization_uses_nfkc_casefold_whitespace) ... ok
+test_numeric_missing_invalid_and_range_counts (__main__.AuditTests.test_numeric_missing_invalid_and_range_counts) ... ok
+test_report_does_not_include_raw_text_or_make_splits (__main__.AuditTests.test_report_does_not_include_raw_text_or_make_splits) ... ok
+test_same_body_different_title_joins_only_body_candidate (__main__.AuditTests.test_same_body_different_title_joins_only_body_candidate) ... ok
+test_schema_error_rejected (__main__.AuditTests.test_schema_error_rejected) ... ok
+test_snapshot_pin_rejects_wrong_bytes_even_same_size (__main__.AuditTests.test_snapshot_pin_rejects_wrong_bytes_even_same_size) ... ok
+test_synthetic_full_audit_exports_metadata_only_and_refuses_existing_output (__main__.AuditTests.test_synthetic_full_audit_exports_metadata_only_and_refuses_existing_output) ... OUTPUT=/tmp/tmp9qj95_qx/results/independent_data_audit_ai_fixture
+DEVELOPMENT_DATASET_NOT_YET_TRAINED
+Candidate rows: 2; candidate connected groups: 2; largest group: 1
+EXPORT_ZIP=/tmp/tmp9qj95_qx/results/independent_data_audit_ai_fixture_review_9f75e474f359.zip
+ZIP_SHA256=1b6e63eb60d778bfd102960c0f75abb47afe46f769d698aed28adc3774fc87c8
+ok
+test_transitive_product_and_duplicate_groups (__main__.AuditTests.test_transitive_product_and_duplicate_groups) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests in 0.006s
+
+OK

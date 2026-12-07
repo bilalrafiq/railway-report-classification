@@ -1,0 +1,2431 @@
+{
+  "architectural_superiority_established_by_this_summary": false,
+  "classical_baselines": {
+    "hyperparameter_search_or_retry": false,
+    "logistic_converged": true,
+    "logistic_iterations": 124,
+    "logistic_settings": {
+      "C": 1.0,
+      "class_weight": null,
+      "fit_intercept": true,
+      "max_iter": 2000,
+      "n_jobs": 1,
+      "penalty": "l2",
+      "random_state": 173,
+      "solver": "lbfgs",
+      "tol": 0.0001
+    },
+    "majority_class_from_training": 1,
+    "majority_tie_policy": "lowest class index",
+    "model_bundle": {
+      "path": "classical_baselines/generation_9af4d0072c4a/structured_logistic_bundle.joblib",
+      "sha256": "7d47bdd233e69db3d968436fa0940988c44f44152d5a4c2536cd48136793eed3"
+    },
+    "predictors": "Already train-standardized Age plus one-hot categorical IDs using training-only vocabulary, unknown0/missing1; no text/identity/outcome proxies",
+    "record_signatures": {
+      "train": "605db8e8a2a53d848e32ea1d51da96ebf80a99c291f0aa82ce664c2c37f49252",
+      "validation": "c1802c20260dd416cb5286449364845ffc82ee02eef3cbbd0a656147d675d901"
+    },
+    "results": {
+      "majority": {
+        "metrics": {
+          "accuracy": 0.818904593639576,
+          "classwise": [
+            {
+              "f1": 0.0,
+              "label": 0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "support": 615
+            },
+            {
+              "f1": 0.9004371053909664,
+              "label": 1,
+              "precision": 0.818904593639576,
+              "recall": 1.0,
+              "support": 2781
+            }
+          ],
+          "confusion_matrix": [
+            [
+              0,
+              615
+            ],
+            [
+              0,
+              2781
+            ]
+          ],
+          "macro_f1": 0.4502185526954832
+        },
+        "predictions": {
+          "path": "classical_baselines/generation_9af4d0072c4a/majority_predictions.csv",
+          "sha256": "757b99c5d366059bf557e13393d6c5df07a9ce3d88c67a72a81e3598ad8258f6"
+        }
+      },
+      "structured_logistic": {
+        "metrics": {
+          "accuracy": 0.818904593639576,
+          "classwise": [
+            {
+              "f1": 0.0,
+              "label": 0,
+              "precision": 0.0,
+              "recall": 0.0,
+              "support": 615
+            },
+            {
+              "f1": 0.9004371053909664,
+              "label": 1,
+              "precision": 0.818904593639576,
+              "recall": 1.0,
+              "support": 2781
+            }
+          ],
+          "confusion_matrix": [
+            [
+              0,
+              615
+            ],
+            [
+              0,
+              2781
+            ]
+          ],
+          "macro_f1": 0.4502185526954832
+        },
+        "predictions": {
+          "path": "classical_baselines/generation_9af4d0072c4a/structured_logistic_predictions.csv",
+          "sha256": "480b06ec8ec438be9a8945e83bf7dbb076790768355f4405cd0b4f072c60f37c"
+        }
+      }
+    },
+    "run_protocol_sha256": "d4a1ab2b37d2ace89888469f1ae8645758a071eeec371358a04efaafb6ab05d5",
+    "selected_generation": "generation_9af4d0072c4a",
+    "status": "CLASSICAL_BASELINES_COMPLETE",
+    "test_evaluated": false,
+    "test_model_records_loaded": false,
+    "train_records": 15850,
+    "validation_records": 3396
+  },
+  "clothing_test_evaluated": false,
+  "conditions": {
+    "concat": {
+      "mean": 0.8784335185997568,
+      "sample_standard_deviation": 0.002765407278479564,
+      "seed_order": [
+        65,
+        66,
+        67,
+        68,
+        69
+      ],
+      "values": [
+        0.8781144491317749,
+        0.8780838013317305,
+        0.8830374761443616,
+        0.8773105018580255,
+        0.8756213645328919
+      ]
+    },
+    "gated": {
+      "mean": 0.8783515504815782,
+      "sample_standard_deviation": 0.004091200006179202,
+      "seed_order": [
+        65,
+        66,
+        67,
+        68,
+        69
+      ],
+      "values": [
+        0.8728197446150501,
+        0.8828916651404752,
+        0.8810979934843515,
+        0.8756499450750641,
+        0.8792984040929499
+      ]
+    },
+    "published_attention": {
+      "mean": 0.8816787274791733,
+      "sample_standard_deviation": 0.004877899054079946,
+      "seed_order": [
+        65,
+        66,
+        67,
+        68,
+        69
+      ],
+      "values": [
+        0.8794878074746229,
+        0.8884975477415091,
+        0.8831255823323513,
+        0.8752256184723373,
+        0.882057081375046
+      ]
+    },
+    "scalar": {
+      "mean": 0.8774408396472853,
+      "sample_standard_deviation": 0.0020525795859129554,
+      "seed_order": [
+        65,
+        66,
+        67,
+        68,
+        69
+      ],
+      "values": [
+        0.8784254059906171,
+        0.8773105018580255,
+        0.8753214026792188,
+        0.8757741413757829,
+        0.8803727463327818
+      ]
+    },
+    "text": {
+      "mean": 0.881860243534834,
+      "sample_standard_deviation": 0.0031225353446548373,
+      "seed_order": [
+        65,
+        66,
+        67,
+        68,
+        69
+      ],
+      "values": [
+        0.8792764462188436,
+        0.8855760861102824,
+        0.8808525074202667,
+        0.8788405431182398,
+        0.8847556348065377
+      ]
+    },
+    "ungated": {
+      "mean": 0.8823997126003305,
+      "sample_standard_deviation": 0.003797907302625872,
+      "seed_order": [
+        65,
+        66,
+        67,
+        68,
+        69
+      ],
+      "values": [
+        0.8765600712156625,
+        0.8811812185720107,
+        0.8829823097977316,
+        0.8850032328478177,
+        0.8862717305684296
+      ]
+    }
+  },
+  "metric": "Selected validation macro-F1",
+  "paired_seed_contrasts": {
+    "gated_minus_concat": {
+      "mean": -8.19681181787102e-05,
+      "positive_seed_differences": 2,
+      "sample_standard_deviation": 0.004217686516475188,
+      "values": [
+        -0.0052947045167248685,
+        0.004807863808744761,
+        -0.0019394826600100945,
+        -0.0016605567829613976,
+        0.0036770395600580486
+      ]
+    },
+    "gated_minus_published_attention": {
+      "mean": -0.003327176997595149,
+      "positive_seed_differences": 1,
+      "sample_standard_deviation": 0.0028478025791048587,
+      "values": [
+        -0.0066680628595727764,
+        -0.005605882601033896,
+        -0.002027588847999806,
+        0.0004243266027268433,
+        -0.0027586772820961114
+      ]
+    },
+    "gated_minus_scalar": {
+      "mean": 0.0009107108342929271,
+      "positive_seed_differences": 2,
+      "sample_standard_deviation": 0.004820904718611952,
+      "values": [
+        -0.0056056613755670615,
+        0.00558116328244973,
+        0.005776590805132709,
+        -0.00012419630071880405,
+        -0.001074342239831938
+      ]
+    },
+    "gated_minus_text": {
+      "mean": -0.0035086930532558735,
+      "positive_seed_differences": 1,
+      "sample_standard_deviation": 0.002615436061914091,
+      "values": [
+        -0.006456701603793524,
+        -0.002684420969807144,
+        0.00024548606408481,
+        -0.003190598043175674,
+        -0.005457230713587835
+      ]
+    },
+    "gated_minus_ungated": {
+      "mean": -0.004048162118752252,
+      "positive_seed_differences": 1,
+      "sample_standard_deviation": 0.004319708037204448,
+      "values": [
+        -0.003740326600612409,
+        0.0017104465684645298,
+        -0.0018843163133801522,
+        -0.009353287772753571,
+        -0.0069733264754796576
+      ]
+    }
+  },
+  "pilot_included": false,
+  "prior_historical_railway_test_access": true,
+  "results": {
+    "65": {
+      "concat": {
+        "best_checkpoint": {
+          "path": "seed_65/concat/checkpoints/epoch_004_c517d494a8c2.pt",
+          "sha256": "6145340974ae9e14776287413550adbf6d80d299c4054cb480072e0eb091ff00"
+        },
+        "best_checkpoint_replay": {
+          "path": "seed_65/concat/verification/best_replay_63036abb1ac0.json",
+          "sha256": "d807c98f6d2a4861241dd8dbb718575c64f54755828cd946a70c3165f09b2e9b"
+        },
+        "best_epoch": 4,
+        "best_validation_accuracy": 0.9290341578327445,
+        "best_validation_macro_f1": 0.8781144491317749,
+        "best_validation_predictions": {
+          "path": "seed_65/concat/epochs/epoch_004_9a2af4e507bb_predictions.csv",
+          "sha256": "a8ebc240952e080233ba4688e9510884902e13999b07b49d72423e0efa749122"
+        },
+        "classwise": [
+          {
+            "f1": 0.7993338884263114,
+            "label": 0,
+            "precision": 0.8191126279863481,
+            "recall": 0.7804878048780488,
+            "support": 615
+          },
+          {
+            "f1": 0.9568950098372384,
+            "label": 1,
+            "precision": 0.9519572953736655,
+            "recall": 0.9618842143113988,
+            "support": 2781
+          }
+        ],
+        "clothing_test_evaluated": false,
+        "completed_at_utc": "2026-12-07T03:30:35.987607+00:00",
+        "confusion_matrix": [
+          [
+            480,
+            135
+          ],
+          [
+            106,
+            2675
+          ]
+        ],
+        "history": {
+          "path": "seed_65/concat/history.json",
+          "sha256": "d18ba0fd114f61181831970d01717804be8bcccf91f344a80203ab7f113a043d"
+        },
+        "initialization": {
+          "path": "seed_65/concat/initialization.json",
+          "sha256": "33761375b39bf71e4a6b0673e2067db9de63fe387cfc6c01a8099f801473e93e"
+        },
+        "last_checkpoint": {
+          "path": "seed_65/concat/checkpoints/epoch_007_3659118ef81f.pt",
+          "sha256": "218774bcd5860a51279beb242fbfa297964ea01392df1d03be81383b3ec5f894"
+        },
+        "last_epoch": 7,
+        "mode": "concat",
+        "parameter_audit": {
+          "path": "seed_65/concat/parameter_audit.json",
+          "sha256": "b3781cd732f2e44ee6546c83c360012cd8d95ca429742ceb97cb0642ef49c446"
+        },
+        "prior_historical_railway_test_access": true,
+        "run_protocol_sha256": "d4a1ab2b37d2ace89888469f1ae8645758a071eeec371358a04efaafb6ab05d5",
+        "seed": 65,
+        "status": "CLOTHING_FIT_COMPLETE",
+        "stop_reason": "EARLY_STOPPED",
+        "test_evaluated": false,
+        "training_seconds": 241.76113249897026,
+        "validation_seconds": 25.86572689996683
+      },
+      "gated": {
+        "best_checkpoint": {
+          "path": "seed_65/gated/checkpoints/epoch_001_bd6b8a0f73fb.pt",
+          "sha256": "379c833c1f46e1919a832df2a4e14fca08f9746ccd803463f2dbd6473d5a24db"
+        },
+        "best_checkpoint_replay": {
+          "path": "seed_65/gated/verification/best_replay_d67cb6950c8c.json",
+          "sha256": "cca0217995b5c77fc59fb4059cbda52e5bf3f82209a2def1abc2282011fc276b"
+        },
+        "best_epoch": 1,
+        "best_validation_accuracy": 0.9269729093050648,
+        "best_validation_macro_f1": 0.8728197446150501,
+        "best_validation_predictions": {
+          "path": "seed_65/gated/epochs/epoch_001_ecf5815fb989_predictions.csv",
+          "sha256": "f9d488aaaea5968f6f6df1735ce6c03345c2daaf0bda178e83a38bb3100931fa"
+        },
+        "classwise": [
+          {
+            "f1": 0.7898305084745763,
+            "label": 0,
+            "precision": 0.8247787610619469,
+            "recall": 0.7577235772357723,
+            "support": 615
+          },
+          {
+            "f1": 0.9558089807555239,
+            "label": 1,
+            "precision": 0.9473684210526315,
+            "recall": 0.9644012944983819,
+            "support": 2781
+          }
+        ],
+        "clothing_test_evaluated": false,
+        "completed_at_utc": "2026-12-07T03:34:18.983185+00:00",
+        "confusion_matrix": [
+          [
+            466,
+            149
+          ],
+          [
+            99,
+            2682
+          ]
+        ],
+        "history": {
+          "path": "seed_65/gated/history.json",
+          "sha256": "6bdc9a80f617691e2f9fb60afd89696f8a79ce1ccf1a55371915de9136d5baf2"
+        },
+        "initialization": {
+          "path": "seed_65/gated/initialization.json",
+          "sha256": "4e1e3b29225b77441c94ba2d62f0a773ff30e46026b43fa73f31ce79e1f424f5"
+        },
+        "last_checkpoint": {
+          "path": "seed_65/gated/checkpoints/epoch_005_1e7b330c6b5a.pt",
+          "sha256": "979a8255b374e3e3215d026d1dc3139d726bc65a7c2ceb90ae60bfd6a633cdce"
+        },
+        "last_epoch": 5,
+        "mode": "gated",
+        "parameter_audit": {
+          "path": "seed_65/gated/parameter_audit.json",
+          "sha256": "a5540f7ae3c3b9792009d154d2e7a4d91b35c23be1172526768595724abace4d"
+        },
+        "prior_historical_railway_test_access": true,
+        "run_protocol_sha256": "d4a1ab2b37d2ace89888469f1ae8645758a071eeec371358a04efaafb6ab05d5",
+        "seed": 65,
+        "status": "CLOTHING_FIT_COMPLETE",
+        "stop_reason": "EARLY_STOPPED",
+        "test_evaluated": false,
+        "training_seconds": 180.9638888889749,
+        "validation_seconds": 18.534048765985062
+      },
+      "published_attention": {
+        "best_checkpoint": {
+          "path": "seed_65/published_attention/checkpoints/epoch_002_06485b4da450.pt",
+          "sha256": "eefc231382a3c486fdd577aeb393f73e7a8a69c03d8ccfff60355e16a4c241a8"
+        },
+        "best_checkpoint_replay": {
+          "path": "seed_65/published_attention/verification/best_replay_fe7fa734f995.json",
+          "sha256": "6f1a3dfa24c76398d1a7d8be4181a1ff4dc1671e97b812e8a0c2a1b50fe45471"
+        },
+        "best_epoch": 2,
+        "best_validation_accuracy": 0.928150765606596,
+        "best_validation_macro_f1": 0.8794878074746229,
+        "best_validation_predictions": {
+          "path": "seed_65/published_attention/epochs/epoch_002_7500ee52a433_predictions.csv",
+          "sha256": "ad9210d12cbf961670ddfb0f423689341bd44b534e69326982335cfea32f99cc"
+        },
+        "classwise": [
+          {
+            "f1": 0.802907915993538,
+            "label": 0,
+            "precision": 0.797752808988764,
+            "recall": 0.808130081300813,
+            "support": 615
+          },
+          {
+            "f1": 0.9560676989557076,
+            "label": 1,
+            "precision": 0.9574468085106383,
+            "recall": 0.9546925566343042,
+            "support": 2781
+          }
+        ],
+        "clothing_test_evaluated": false,
+        "completed_at_utc": "2026-12-07T03:46:40.111583+00:00",
+        "confusion_matrix": [
+          [
+            497,
+            118
+          ],
+          [
+            126,
+            2655
+          ]
+        ],
+        "history": {
+          "path": "seed_65/published_attention/history.json",
+          "sha256": "e2079623d42510f4cbf53661078b98ff8851842b7e27164f8b992455e00842a5"
+        },
+        "initialization": {
+          "path": "seed_65/published_attention/initialization.json",
+          "sha256": "0337244edc2630a845ed6cdefefe06f244efd8a561168dcbbb6ecb333dc2c0cb"
+        },
+        "last_checkpoint": {
+          "path": "seed_65/published_attention/checkpoints/epoch_005_7e7444b04a9e.pt",
+          "sha256": "4dc3a8f0fb2620acffaa4f422e2baf97becc0ad54fe2117e82fa6b0970fd15c6"
+        },
+        "last_epoch": 5,
+        "mode": "published_attention",
+        "parameter_audit": {
+          "path": "seed_65/published_attention/parameter_audit.json",
+          "sha256": "27a0026dfc7b39e40e10473f791323fb523d71f327defe1d6af60da83e479c76"
+        },
+        "prior_historical_railway_test_access": true,
+        "run_protocol_sha256": "d4a1ab2b37d2ace89888469f1ae8645758a071eeec371358a04efaafb6ab05d5",
+        "seed": 65,
+        "status": "CLOTHING_FIT_COMPLETE",
+        "stop_reason": "EARLY_STOPPED",
+        "test_evaluated": false,
+        "training_seconds": 175.48369423297117,
+        "validation_seconds": 18.515149748971453
+      },
+      "scalar": {
+        "best_checkpoint": {
+          "path": "seed_65/scalar/checkpoints/epoch_003_89bc8e17687f.pt",
+          "sha256": "d92cdc9643f76087d94b0a57289289d97db9d0af5d15b772ee9d96229d12c083"
+        },
+        "best_checkpoint_replay": {
+          "path": "seed_65/scalar/verification/best_replay_a3557d215e78.json",
+          "sha256": "893f76d4f4f25432faf631e6725edc3211f0ac85c45247124f6309393f7e4122"
+        },
+        "best_epoch": 3,
+        "best_validation_accuracy": 0.9269729093050648,
+        "best_validation_macro_f1": 0.8784254059906171,
+        "best_validation_predictions": {
+          "path": "seed_65/scalar/epochs/epoch_003_58ab64c60f73_predictions.csv",
+          "sha256": "67d9fa85c178292fa5f1ebbf7b04a135905e5a77e58075494acd38e4da96bad1"
+        },
+        "classwise": [
+          {
+            "f1": 0.8016,
+            "label": 0,
+            "precision": 0.7889763779527559,
+            "recall": 0.8146341463414634,
+            "support": 615
+          },
+          {
+            "f1": 0.9552508119812342,
+            "label": 1,
+            "precision": 0.9587106120970663,
+            "recall": 0.9518158935634664,
+            "support": 2781
+          }
+        ],
+        "clothing_test_evaluated": false,
+        "completed_at_utc": "2026-12-07T03:43:03.463970+00:00",
+        "confusion_matrix": [
+          [
+            501,
+            114
+          ],
+          [
+            134,
+            2647
+          ]
+        ],
+        "history": {
+          "path": "seed_65/scalar/history.json",
+          "sha256": "b0ccefd9dbee3b3dd9fc7a5891980d0f937a55bd2c47be35fd26bd0e8f6d23b6"
+        },
+        "initialization": {
+          "path": "seed_65/scalar/initialization.json",
+          "sha256": "898eaf714afad49ed1621e60a9cb6d36401b18f0a7c9b1403e2cd116b5159ad4"
+        },
+        "last_checkpoint": {
+          "path": "seed_65/scalar/checkpoints/epoch_006_d7933d4d13f1.pt",
+          "sha256": "be7ca24bb0b5299ebe95b14f20e75230cc1ee1e5b99295134b6972138a4b5eb2"
+        },
+        "last_epoch": 6,
+        "mode": "scalar",
+        "parameter_audit": {
+          "path": "seed_65/scalar/parameter_audit.json",
+          "sha256": "e0d66829c3db34f4ed436c2f71f77404bd3468acdf6c317ac3cdd3b9340014c5"
+        },
+        "prior_historical_railway_test_access": true,
+        "run_protocol_sha256": "d4a1ab2b37d2ace89888469f1ae8645758a071eeec371358a04efaafb6ab05d5",
+        "seed": 65,
+        "status": "CLOTHING_FIT_COMPLETE",
+        "stop_reason": "EARLY_STOPPED",
+        "test_evaluated": false,
+        "training_seconds": 217.4851247940096,
+        "validation_seconds": 22.224568996025482
+      },
+      "text": {
+        "best_checkpoint": {
+          "path": "seed_65/text/checkpoints/epoch_003_467443e667f8.pt",
+          "sha256": "2ec9ffed6fb61a59057d8650a7ca38b6caaee37d20da343bd12b1a4180c7480c"
+        },
+        "best_checkpoint_replay": {
+          "path": "seed_65/text/verification/best_replay_8868d40b325c.json",
+          "sha256": "6a6f53649429f8743fcfa918a1a8e9a2108e02fcd6be997154885bfb81e18846"
+        },
+        "best_epoch": 3,
+        "best_validation_accuracy": 0.9234393404004712,
+        "best_validation_macro_f1": 0.8792764462188436,
+        "best_validation_predictions": {
+          "path": "seed_65/text/epochs/epoch_003_c13c994ca43b_predictions.csv",
+          "sha256": "8a31b06dc883cc5e3a35bf2dc0c30fe7de62cc7ef813ef65e2f90b135eb7f20b"
+        },
+        "classwise": [
+          {
+            "f1": 0.8062593144560357,
+            "label": 0,
+            "precision": 0.7441540577716643,
+            "recall": 0.8796747967479674,
+            "support": 615
+          },
+          {
+            "f1": 0.9522935779816514,
+            "label": 1,
+            "precision": 0.9722742600224803,
+            "recall": 0.9331175836030206,
+            "support": 2781
+          }
+        ],
+        "clothing_test_evaluated": false,
+        "completed_at_utc": "2026-12-07T03:25:42.707629+00:00",
+        "confusion_matrix": [
+          [
+            541,
+            74
+          ],
+          [
+            186,
+            2595
+          ]
+        ],
+        "history": {
+          "path": "seed_65/text/history.json",
+          "sha256": "4a29e6248f7bde2a848cf59509ae2bb57dbb1f354bcefa7b884b3509a4234abf"
+        },
+        "initialization": {
+          "path": "seed_65/text/initialization.json",
+          "sha256": "c52ed06c0ce9e17a1dcfa3e960399bf2370d741da2e5b6ccc7aa8e44ed63203b"
+        },
+        "last_checkpoint": {
+          "path": "seed_65/text/checkpoints/epoch_006_f902e1043357.pt",
+          "sha256": "fb684d9fe0661a7a2d4ad8586a71d041d43144af3d792d3f019de62ddc222944"
+        },
+        "last_epoch": 6,
+        "mode": "text",
+        "parameter_audit": {
+          "path": "seed_65/text/parameter_audit.json",
+          "sha256": "c9d672cb67d5ed01ef2c6c5fec6fd0ec3a08312a7f2af08c566489c3eb91f632"
+        },
+        "prior_historical_railway_test_access": true,
+        "run_protocol_sha256": "d4a1ab2b37d2ace89888469f1ae8645758a071eeec371358a04efaafb6ab05d5",
+        "seed": 65,
+        "status": "CLOTHING_FIT_COMPLETE",
+        "stop_reason": "EARLY_STOPPED",
+        "test_evaluated": false,
+        "training_seconds": 174.37526260397863,
+        "validation_seconds": 21.777932245022384
+      },
+      "ungated": {
+        "best_checkpoint": {
+          "path": "seed_65/ungated/checkpoints/epoch_003_6e5e9b6b358f.pt",
+          "sha256": "650aef2e483633cf090218e5336c12b469430755faedf2283112db617c580e9e"
+        },
+        "best_checkpoint_replay": {
+          "path": "seed_65/ungated/verification/best_replay_3709af6ad474.json",
+          "sha256": "2bbaf3fafa3296624d13d5a5f70812eca279920273b70bd7aad71d42bc6613a8"
+        },
+        "best_epoch": 3,
+        "best_validation_accuracy": 0.9225559481743227,
+        "best_validation_macro_f1": 0.8765600712156625,
+        "best_validation_predictions": {
+          "path": "seed_65/ungated/epochs/epoch_003_cd40f732d917_predictions.csv",
+          "sha256": "1cd2a958a82b250db0c92c90ece8abd80e4bcef8e2f15721db7244bef3e030de"
+        },
+        "classwise": [
+          {
+            "f1": 0.8012093726379441,
+            "label": 0,
+            "precision": 0.748587570621469,
+            "recall": 0.8617886178861789,
+            "support": 615
+          },
+          {
+            "f1": 0.9519107697933809,
+            "label": 1,
+            "precision": 0.9683779761904762,
+            "recall": 0.9359942466738583,
+            "support": 2781
+          }
+        ],
+        "clothing_test_evaluated": false,
+        "completed_at_utc": "2026-12-07T03:38:39.568965+00:00",
+        "confusion_matrix": [
+          [
+            530,
+            85
+          ],
+          [
+            178,
+            2603
+          ]
+        ],
+        "history": {
+          "path": "seed_65/ungated/history.json",
+          "sha256": "b0b55d941d2eb23562a558d4ad15b95f56c082be187288faf0ada7146bd75d9d"
+        },
+        "initialization": {
+          "path": "seed_65/ungated/initialization.json",
+          "sha256": "caaa0a076026449223719c14e762f8b35d0301e6e9730adea1a2458e09396ff7"
+        },
+        "last_checkpoint": {
+          "path": "seed_65/ungated/checkpoints/epoch_006_f6a653d68fdc.pt",
+          "sha256": "0d53deae4cae378b8a046c9d71888084a4c84852123f8ba3cd680b57c2c04836"
+        },
+        "last_epoch": 6,
+        "mode": "ungated",
+        "parameter_audit": {
+          "path": "seed_65/ungated/parameter_audit.json",
+          "sha256": "5ff85fcc3229a715e80511f671dddf67d14d47f0fe7f733696ee7d8471060965"
+        },
+        "prior_historical_railway_test_access": true,
+        "run_protocol_sha256": "d4a1ab2b37d2ace89888469f1ae8645758a071eeec371358a04efaafb6ab05d5",
+        "seed": 65,
+        "status": "CLOTHING_FIT_COMPLETE",
+        "stop_reason": "EARLY_STOPPED",
+        "test_evaluated": false,
+        "training_seconds": 214.87693926805514,
+        "validation_seconds": 22.201581876026466
+      }
+    },
+    "66": {
+      "concat": {
+        "best_checkpoint": {
+          "path": "seed_66/concat/checkpoints/epoch_003_9d94b92f062f.pt",
+          "sha256": "f03b97b0db0abfc7437f012f035656c05fca283cbce6e1786ff8872bdc98e410"
+        },
+        "best_checkpoint_replay": {
+          "path": "seed_66/concat/verification/best_replay_24dfd1e0bd2d.json",
+          "sha256": "37c679237188618f95f09b9b9b1857b977ffc050ec12e1265a44350e480df944"
+        },
+        "best_epoch": 3,
+        "best_validation_accuracy": 0.9260895170789164,
+        "best_validation_macro_f1": 0.8780838013317305,
+        "best_validation_predictions": {
+          "path": "seed_66/concat/epochs/epoch_003_17a3930f8c32_predictions.csv",
+          "sha256": "53f007a99ef90c6dc6c6197d5f57b2cc4313a685b50f65659e1b03cf00265aab"
+        },
+        "classwise": [
+          {
+            "f1": 0.8015810276679842,
+            "label": 0,
+            "precision": 0.78,
+            "recall": 0.824390243902439,
+            "support": 615
+          },
+          {
+            "f1": 0.9545865749954767,
+            "label": 1,
+            "precision": 0.9606700655498908,
+            "recall": 0.9485796476087738,
+            "support": 2781
+          }
+        ],
+        "clothing_test_evaluated": false,
+        "completed_at_utc": "2026-12-07T03:55:28.454383+00:00",
+        "confusion_matrix": [
+          [
+            507,
+            108
+          ],
+          [
+            143,
+            2638
+          ]
+        ],
+        "history": {
+          "path": "seed_66/concat/history.json",
+          "sha256": "7883adf171989571cf2f0cfe3f1dada9ee3371c9485a2900b8eb8b714ae92f52"
+        },
+        "initialization": {
+          "path": "seed_66/concat/initialization.json",
+          "sha256": "3256e219beb0b65c2ae69b96516a4df2dfb67605cc9dbead10516f68b9feae16"
+        },
+        "last_checkpoint": {
+          "path": "seed_66/concat/checkpoints/epoch_006_ed32128e247e.pt",
+          "sha256": "89090af946e800241d8ac63fec5978f079b8ef9c456772d91079b49459e99698"
+        },
+        "last_epoch": 6,
+        "mode": "concat",
+        "parameter_audit": {
+          "path": "seed_66/concat/parameter_audit.json",
+          "sha256": "b3781cd732f2e44ee6546c83c360012cd8d95ca429742ceb97cb0642ef49c446"
+        },
+        "prior_historical_railway_test_access": true,
+        "run_protocol_sha256": "d4a1ab2b37d2ace89888469f1ae8645758a071eeec371358a04efaafb6ab05d5",
+        "seed": 66,
+        "status": "CLOTHING_FIT_COMPLETE",
+        "stop_reason": "EARLY_STOPPED",
+        "test_evaluated": false,
+        "training_seconds": 217.45397594300448,
+        "validation_seconds": 22.478520362987183
+      },
+      "gated": {
+        "best_checkpoint": {
+          "path": "seed_66/gated/checkpoints/epoch_004_b0dabadbb5fc.pt",
+          "sha256": "e8185229157cb24819bb21fcf3577ec4b63ed4ab4c2e41a7bcea800d61434d7f"
+        },
+        "best_checkpoint_replay": {
+          "path": "seed_66/gated/verification/best_replay_a2ab4142a710.json",
+          "sha256": "9d54ee4c012c8e65355541ec7ccb83fa397fa0e2c4fd129735e0268e196460ec"
+        },
+        "best_epoch": 4,
+        "best_validation_accuracy": 0.9299175500588928,
+        "best_validation_macro_f1": 0.8828916651404752,
+        "best_validation_predictions": {
+          "path": "seed_66/gated/epochs/epoch_004_f2af84214db9_predictions.csv",
+          "sha256": "a54bf478a558d0b042b7dcbc1640c9b07a752c777cee38a59bbbfd9376eddeac"
+        },
+        "classwise": [
+          {
+            "f1": 0.8086816720257235,
+            "label": 0,
+            "precision": 0.7996820349761526,
+            "recall": 0.8178861788617886,
+            "support": 615
+          },
+          {
+            "f1": 0.9571016582552271,
+            "label": 1,
+            "precision": 0.9595229490422841,
+            "recall": 0.9546925566343042,
+            "support": 2781
+          }
+        ],
+        "clothing_test_evaluated": false,
+        "completed_at_utc": "2026-12-07T04:00:46.379830+00:00",
+        "confusion_matrix": [
+          [
+            503,
+            112
+          ],
+          [
+            126,
+            2655
+          ]
+        ],
+        "history": {
+          "path": "seed_66/gated/history.json",
+          "sha256": "28132205dbbefc9a311f5ca50b8838d4cccea21f2e9a17a274def1f43611a183"
+        },
+        "initialization": {
+          "path": "seed_66/gated/initialization.json",
+          "sha256": "4d51e7dad8f9c2320e0de81e2fcd47eedf6667a02cad4acccff9bbdf2ab26235"
+        },
+        "last_checkpoint": {
+          "path": "seed_66/gated/checkpoints/epoch_007_83d8ba6667bf.pt",
+          "sha256": "474971398c66594a14e324d5ca1b769f3dd06cbf99662c44d0f25a69b9ea4d27"
+        },
+        "last_epoch": 7,
+        "mode": "gated",
+        "parameter_audit": {
+          "path": "seed_66/gated/parameter_audit.json",
+          "sha256": "a5540f7ae3c3b9792009d154d2e7a4d91b35c23be1172526768595724abace4d"
+        },
+        "prior_historical_railway_test_access": true,
+        "run_protocol_sha256": "d4a1ab2b37d2ace89888469f1ae8645758a071eeec371358a04efaafb6ab05d5",
+        "seed": 66,
+        "status": "CLOTHING_FIT_COMPLETE",
+        "stop_reason": "EARLY_STOPPED",
+        "test_evaluated": false,
+        "training_seconds": 265.80610204997356,
+        "validation_seconds": 26.38891914402484
+      },
+      "published_attention": {
+        "best_checkpoint": {
+          "path": "seed_66/published_attention/checkpoints/epoch_003_c03b0670e634.pt",
+          "sha256": "d779f1860ee404c4db343a5724a3ab2372add69d738ffaae577534265a9c3a09"
+        },
+        "best_checkpoint_replay": {
+          "path": "seed_66/published_attention/verification/best_replay_cc3dc694064f.json",
+          "sha256": "dc649405798a86a565ef464325d901b7870b23eb9734be8c13d6b80d9c548a9c"
+        },
+        "best_epoch": 3,
+        "best_validation_accuracy": 0.932567726737338,
+        "best_validation_macro_f1": 0.8884975477415091,
+        "best_validation_predictions": {
+          "path": "seed_66/published_attention/epochs/epoch_003_883f63dc4dd6_predictions.csv",
+          "sha256": "ae07c3caa049be5df367dfe17807e538c98db5060bec01b2851bdcb26d530f8f"
+        },
+        "classwise": [
+          {
+            "f1": 0.8183980967486122,
+            "label": 0,
+            "precision": 0.7987616099071208,
+            "recall": 0.8390243902439024,
+            "support": 615
+          },
+          {
+            "f1": 0.9585969987344061,
+            "label": 1,
+            "precision": 0.964,
+            "recall": 0.9532542250988852,
+            "support": 2781
+          }
+        ],
+        "clothing_test_evaluated": false,
+        "completed_at_utc": "2026-12-07T04:15:12.244930+00:00",
+        "confusion_matrix": [
+          [
+            516,
+            99
+          ],
+          [
+            130,
+            2651
+          ]
+        ],
+        "history": {
+          "path": "seed_66/published_attention/history.json",
+          "sha256": "8b1552f8aca662139bee25efd85ca588a1851bb6251bbb3954f7789297b8f575"
+        },
+        "initialization": {
+          "path": "seed_66/published_attention/initialization.json",
+          "sha256": "7c4f7dd74e35ab6dfeb304c3b40cf87cf41f6963706405ff6b1543574f25d6fe"
+        },
+        "last_checkpoint": {
+          "path": "seed_66/published_attention/checkpoints/epoch_006_b714710d788f.pt",
+          "sha256": "471b34dc304231d54396fb74c7f91a767afbc9b5eb538bf5b11520fe5ddd8f89"
+        },
+        "last_epoch": 6,
+        "mode": "published_attention",
+        "parameter_audit": {
+          "path": "seed_66/published_attention/parameter_audit.json",
+          "sha256": "27a0026dfc7b39e40e10473f791323fb523d71f327defe1d6af60da83e479c76"
+        },
+        "prior_historical_railway_test_access": true,
+        "run_protocol_sha256": "d4a1ab2b37d2ace89888469f1ae8645758a071eeec371358a04efaafb6ab05d5",
+        "seed": 66,
+        "status": "CLOTHING_FIT_COMPLETE",
+        "stop_reason": "EARLY_STOPPED",
+        "test_evaluated": false,
+        "training_seconds": 225.52596761798486,
+        "validation_seconds": 22.741561258997535
+      },
+      "scalar": {
+        "best_checkpoint": {
+          "path": "seed_66/scalar/checkpoints/epoch_003_df8e8045b365.pt",
+          "sha256": "30030f7fe9b61cd2e457878420605437f07b26037cd40e2ad5d1749785340198"
+        },
+        "best_checkpoint_replay": {
+          "path": "seed_66/scalar/verification/best_replay_5e990b2b09ec.json",
+          "sha256": "8565a1de29ddf0b81f93db4862331ddf7411b4d34fe37cb27c494d8e36a5bf87"
+        },
+        "best_epoch": 3,
+        "best_validation_accuracy": 0.9290341578327445,
+        "best_validation_macro_f1": 0.8773105018580255,
+        "best_validation_predictions": {
+          "path": "seed_66/scalar/epochs/epoch_003_354e592e917b_predictions.csv",
+          "sha256": "31c3be4058c9361c9d2697b63a2588c785e805e397e3dce49713dffb0b2e3805"
+        },
+        "classwise": [
+          {
+            "f1": 0.797649034424853,
+            "label": 0,
+            "precision": 0.8246527777777778,
+            "recall": 0.7723577235772358,
+            "support": 615
+          },
+          {
+            "f1": 0.956971969291198,
+            "label": 1,
+            "precision": 0.950354609929078,
+            "recall": 0.9636821287306724,
+            "support": 2781
+          }
+        ],
+        "clothing_test_evaluated": false,
+        "completed_at_utc": "2026-12-07T04:10:39.876939+00:00",
+        "confusion_matrix": [
+          [
+            475,
+            140
+          ],
+          [
+            101,
+            2680
+          ]
+        ],
+        "history": {
+          "path": "seed_66/scalar/history.json",
+          "sha256": "7c3788a835498cec44fbb0dc8dd3d18ec4ec18f01841a0ce3b8a1f0949f2cdde"
+        },
+        "initialization": {
+          "path": "seed_66/scalar/initialization.json",
+          "sha256": "036e91a356ed78f6a22878dcabd60fdfb7b2fca5cbd82a5451c198cbb913e616"
+        },
+        "last_checkpoint": {
+          "path": "seed_66/scalar/checkpoints/epoch_006_3b07009dae57.pt",
+          "sha256": "4e3058c4cef6175bcb20b8b89400609ae3e929328051560daaeaf3b8f5257e02"
+        },
+        "last_epoch": 6,
+        "mode": "scalar",
+        "parameter_audit": {
+          "path": "seed_66/scalar/parameter_audit.json",
+          "sha256": "e0d66829c3db34f4ed436c2f71f77404bd3468acdf6c317ac3cdd3b9340014c5"
+        },
+        "prior_historical_railway_test_access": true,
+        "run_protocol_sha256": "d4a1ab2b37d2ace89888469f1ae8645758a071eeec371358a04efaafb6ab05d5",
+        "seed": 66,
+        "status": "CLOTHING_FIT_COMPLETE",
+        "stop_reason": "EARLY_STOPPED",
+        "test_evaluated": false,
+        "training_seconds": 229.4454674749577,
+        "validation_seconds": 22.66651679298957
+      },
+      "text": {
+        "best_checkpoint": {
+          "path": "seed_66/text/checkpoints/epoch_004_d986247b96ba.pt",
+          "sha256": "8093ee073141e262590dfb4ef5eee242c839e529b9dae428f73b8b4ad0e60dbf"
+        },
+        "best_checkpoint_replay": {
+          "path": "seed_66/text/verification/best_replay_5e292397f3aa.json",
+          "sha256": "59a2ec24ab0b25b65e50809a5f623fdd0901ab8ef894b9a253cdfb71a3b3fbde"
+        },
+        "best_epoch": 4,
+        "best_validation_accuracy": 0.9308009422850412,
+        "best_validation_macro_f1": 0.8855760861102824,
+        "best_validation_predictions": {
+          "path": "seed_66/text/epochs/epoch_004_41ef2a709988_predictions.csv",
+          "sha256": "a6d26323db1850f96a6ab7e0b6d1dec16efd06fc2ff941d180effda372de03aa"
+        },
+        "classwise": [
+          {
+            "f1": 0.8136399682791435,
+            "label": 0,
+            "precision": 0.7941176470588235,
+            "recall": 0.8341463414634146,
+            "support": 615
+          },
+          {
+            "f1": 0.9575122039414211,
+            "label": 1,
+            "precision": 0.9629090909090909,
+            "recall": 0.9521754764473211,
+            "support": 2781
+          }
+        ],
+        "clothing_test_evaluated": false,
+        "completed_at_utc": "2026-12-07T03:51:03.514639+00:00",
+        "confusion_matrix": [
+          [
+            513,
+            102
+          ],
+          [
+            133,
+            2648
+          ]
+        ],
+        "history": {
+          "path": "seed_66/text/history.json",
+          "sha256": "f1c86ebe4beada278132cc83cc26c4be55c96fe2282d5e3f8f87891a23a277eb"
+        },
+        "initialization": {
+          "path": "seed_66/text/initialization.json",
+          "sha256": "a9c9dd8a06650d3a56ce28c91618020a4f604a0fe3cda9716861c618b02b3bb9"
+        },
+        "last_checkpoint": {
+          "path": "seed_66/text/checkpoints/epoch_007_8889a27e3fa5.pt",
+          "sha256": "12f677cfd88060e8e0901282f5aa3eac507069c1b80d05a9b4866ecebd1e2521"
+        },
+        "last_epoch": 7,
+        "mode": "text",
+        "parameter_audit": {
+          "path": "seed_66/text/parameter_audit.json",
+          "sha256": "c9d672cb67d5ed01ef2c6c5fec6fd0ec3a08312a7f2af08c566489c3eb91f632"
+        },
+        "prior_historical_railway_test_access": true,
+        "run_protocol_sha256": "d4a1ab2b37d2ace89888469f1ae8645758a071eeec371358a04efaafb6ab05d5",
+        "seed": 66,
+        "status": "CLOTHING_FIT_COMPLETE",
+        "stop_reason": "EARLY_STOPPED",
+        "test_evaluated": false,
+        "training_seconds": 213.02185278202523,
+        "validation_seconds": 25.875790661986684
+      },
+      "ungated": {
+        "best_checkpoint": {
+          "path": "seed_66/ungated/checkpoints/epoch_004_1c45502673f9.pt",
+          "sha256": "76fa7ce5c809abcaff08ed3b75c48cf4d41fbc248dce5cd802459e959346366e"
+        },
+        "best_checkpoint_replay": {
+          "path": "seed_66/ungated/verification/best_replay_4a6844ffe7b2.json",
+          "sha256": "f28ee3b2bbf03715eff88bbd5e2523c2dc544af19e6851a3de039a9989874e25"
+        },
+        "best_epoch": 4,
+        "best_validation_accuracy": 0.9272673733804476,
+        "best_validation_macro_f1": 0.8811812185720107,
+        "best_validation_predictions": {
+          "path": "seed_66/ungated/epochs/epoch_004_b2f6f5fbf808_predictions.csv",
+          "sha256": "68bcb4852a304e59163a9f757979cf3a593ecf20137a85905c1790ce40b25422"
+        },
+        "classwise": [
+          {
+            "f1": 0.8071818891491023,
+            "label": 0,
+            "precision": 0.7762762762762763,
+            "recall": 0.8406504065040651,
+            "support": 615
+          },
+          {
+            "f1": 0.9551805479949192,
+            "label": 1,
+            "precision": 0.9641025641025641,
+            "recall": 0.9464221503056455,
+            "support": 2781
+          }
+        ],
+        "clothing_test_evaluated": false,
+        "completed_at_utc": "2026-12-07T04:06:02.631676+00:00",
+        "confusion_matrix": [
+          [
+            517,
+            98
+          ],
+          [
+            149,
+            2632
+          ]
+        ],
+        "history": {
+          "path": "seed_66/ungated/history.json",
+          "sha256": "c0530d7fd01c8c28afe85f1b58bb3c81a953b6b74a0cf20917f84395a9f21169"
+        },
+        "initialization": {
+          "path": "seed_66/ungated/initialization.json",
+          "sha256": "074a1e6e7d65422bc107c6ddfd82b5aebe1fb9cdc94f6481b23cad486c6273b5"
+        },
+        "last_checkpoint": {
+          "path": "seed_66/ungated/checkpoints/epoch_007_f66b51eb968d.pt",
+          "sha256": "794e6e78947142ac83bc05f92d568138099237ed33834ac2cbf1602fcf5fedea"
+        },
+        "last_epoch": 7,
+        "mode": "ungated",
+        "parameter_audit": {
+          "path": "seed_66/ungated/parameter_audit.json",
+          "sha256": "5ff85fcc3229a715e80511f671dddf67d14d47f0fe7f733696ee7d8471060965"
+        },
+        "prior_historical_railway_test_access": true,
+        "run_protocol_sha256": "d4a1ab2b37d2ace89888469f1ae8645758a071eeec371358a04efaafb6ab05d5",
+        "seed": 66,
+        "status": "CLOTHING_FIT_COMPLETE",
+        "stop_reason": "EARLY_STOPPED",
+        "test_evaluated": false,
+        "training_seconds": 263.46213551898836,
+        "validation_seconds": 26.250351180991856
+      }
+    },
+    "67": {
+      "concat": {
+        "best_checkpoint": {
+          "path": "seed_67/concat/checkpoints/epoch_005_a45b6969d9e0.pt",
+          "sha256": "763e3ad15906353bfc0bdc55324cbca2c1adfe6cf01d709df36e0e6efbbff24a"
+        },
+        "best_checkpoint_replay": {
+          "path": "seed_67/concat/verification/best_replay_986b39628993.json",
+          "sha256": "fe8e8032e8de1e1431727d37bcf6972d700a4c19699b5c48696d4d3cc265b23f"
+        },
+        "best_epoch": 5,
+        "best_validation_accuracy": 0.9299175500588928,
+        "best_validation_macro_f1": 0.8830374761443616,
+        "best_validation_predictions": {
+          "path": "seed_67/concat/epochs/epoch_005_c5d4cdc295f7_predictions.csv",
+          "sha256": "99329d18a9f614dddaf0e39157573e792a997197e7bebae2523c730c7862ebba"
+        },
+        "classwise": [
+          {
+            "f1": 0.8089887640449438,
+            "label": 0,
+            "precision": 0.7987321711568938,
+            "recall": 0.8195121951219512,
+            "support": 615
+          },
+          {
+            "f1": 0.9570861882437793,
+            "label": 1,
+            "precision": 0.9598553345388788,
+            "recall": 0.9543329737504495,
+            "support": 2781
+          }
+        ],
+        "clothing_test_evaluated": false,
+        "completed_at_utc": "2026-12-07T04:24:21.772221+00:00",
+        "confusion_matrix": [
+          [
+            504,
+            111
+          ],
+          [
+            127,
+            2654
+          ]
+        ],
+        "history": {
+          "path": "seed_67/concat/history.json",
+          "sha256": "3f9d3e7d5aec88e90e892739c4d1736c0eacb90f621df03d85aac411eccb750e"
+        },
+        "initialization": {
+          "path": "seed_67/concat/initialization.json",
+          "sha256": "e375fa80af77a1baaa5bb298de1300f15caf6d95c361a0a3cf8ab7a0cdced7d5"
+        },
+        "last_checkpoint": {
+          "path": "seed_67/concat/checkpoints/epoch_008_6c7050f49cf9.pt",
+          "sha256": "0b7ce840168b7bee0b68ec4f49af6b93264be424ff3a2bb35455546392f05885"
+        },
+        "last_epoch": 8,
+        "mode": "concat",
+        "parameter_audit": {
+          "path": "seed_67/concat/parameter_audit.json",
+          "sha256": "b3781cd732f2e44ee6546c83c360012cd8d95ca429742ceb97cb0642ef49c446"
+        },
+        "prior_historical_railway_test_access": true,
+        "run_protocol_sha256": "d4a1ab2b37d2ace89888469f1ae8645758a071eeec371358a04efaafb6ab05d5",
+        "seed": 67,
+        "status": "CLOTHING_FIT_COMPLETE",
+        "stop_reason": "EARLY_STOPPED",
+        "test_evaluated": false,
+        "training_seconds": 295.54177057603374,
+        "validation_seconds": 30.01120699296007
+      },
+      "gated": {
+        "best_checkpoint": {
+          "path": "seed_67/gated/checkpoints/epoch_003_9c320d8521c6.pt",
+          "sha256": "1586a2487d76c3eb6bf25b802399265605962598c599157f1efa7edb043a1d28"
+        },
+        "best_checkpoint_replay": {
+          "path": "seed_67/gated/verification/best_replay_6da5338c1a17.json",
+          "sha256": "ee9763899b07be0432805850216fcd8df46c83e45d420c18684c7b2b62c09e34"
+        },
+        "best_epoch": 3,
+        "best_validation_accuracy": 0.9260895170789164,
+        "best_validation_macro_f1": 0.8810979934843515,
+        "best_validation_predictions": {
+          "path": "seed_67/gated/epochs/epoch_003_84790d546cc2_predictions.csv",
+          "sha256": "d82fcbd91d92518549b2bea3290f73130ec4592d156df95735cfd7659abc743e"
+        },
+        "classwise": [
+          {
+            "f1": 0.8079571537872992,
+            "label": 0,
+            "precision": 0.7630057803468208,
+            "recall": 0.8585365853658536,
+            "support": 615
+          },
+          {
+            "f1": 0.9542388331814038,
+            "label": 1,
+            "precision": 0.9678254437869822,
+            "recall": 0.9410284070478245,
+            "support": 2781
+          }
+        ],
+        "clothing_test_evaluated": false,
+        "completed_at_utc": "2026-12-07T04:29:03.039465+00:00",
+        "confusion_matrix": [
+          [
+            528,
+            87
+          ],
+          [
+            164,
+            2617
+          ]
+        ],
+        "history": {
+          "path": "seed_67/gated/history.json",
+          "sha256": "ee2add85804769d605522fd829026f541053ef7805946e89165c103de9c22444"
+        },
+        "initialization": {
+          "path": "seed_67/gated/initialization.json",
+          "sha256": "0527c2c8e1069d6772eb40e63d1fa20f50f5ac6cbe61de701a441e038de73fa7"
+        },
+        "last_checkpoint": {
+          "path": "seed_67/gated/checkpoints/epoch_006_1352779bf2be.pt",
+          "sha256": "364bc612397c717c5c2163581dc8e54d98caa07d0485e02e4b0d7614b8847b03"
+        },
+        "last_epoch": 6,
+        "mode": "gated",
+        "parameter_audit": {
+          "path": "seed_67/gated/parameter_audit.json",
+          "sha256": "a5540f7ae3c3b9792009d154d2e7a4d91b35c23be1172526768595724abace4d"
+        },
+        "prior_historical_railway_test_access": true,
+        "run_protocol_sha256": "d4a1ab2b37d2ace89888469f1ae8645758a071eeec371358a04efaafb6ab05d5",
+        "seed": 67,
+        "status": "CLOTHING_FIT_COMPLETE",
+        "stop_reason": "EARLY_STOPPED",
+        "test_evaluated": false,
+        "training_seconds": 233.0912424659764,
+        "validation_seconds": 22.593143082980532
+      },
+      "published_attention": {
+        "best_checkpoint": {
+          "path": "seed_67/published_attention/checkpoints/epoch_002_4fde3a9d7de9.pt",
+          "sha256": "2e4b68f72558d2f1258080dd8ad6bfad5484ee7b15a60687783c81734f872f32"
+        },
+        "best_checkpoint_replay": {
+          "path": "seed_67/published_attention/verification/best_replay_81d9ad1cae2c.json",
+          "sha256": "7bc549482d1d2873e05936932597ff4777d16bb259721dc319b4f0c50879266f"
+        },
+        "best_epoch": 2,
+        "best_validation_accuracy": 0.9275618374558304,
+        "best_validation_macro_f1": 0.8831255823323513,
+        "best_validation_predictions": {
+          "path": "seed_67/published_attention/epochs/epoch_002_02e40ba86931_predictions.csv",
+          "sha256": "8882e437a936c413bb89b77dac3707ffedec57a6a61afff16ffa45b5ca329f03"
+        },
+        "classwise": [
+          {
+            "f1": 0.8110599078341014,
+            "label": 0,
+            "precision": 0.7685589519650655,
+            "recall": 0.8585365853658536,
+            "support": 615
+          },
+          {
+            "f1": 0.9551912568306011,
+            "label": 1,
+            "precision": 0.9678848283499446,
+            "recall": 0.9428263214670982,
+            "support": 2781
+          }
+        ],
+        "clothing_test_evaluated": false,
+        "completed_at_utc": "2026-12-07T04:45:04.981055+00:00",
+        "confusion_matrix": [
+          [
+            528,
+            87
+          ],
+          [
+            159,
+            2622
+          ]
+        ],
+        "history": {
+          "path": "seed_67/published_attention/history.json",
+          "sha256": "2bcb93d62c67065d56ac25b368bbc07fbae14d996a33dd4451f5e02c00b0a2eb"
+        },
+        "initialization": {
+          "path": "seed_67/published_attention/initialization.json",
+          "sha256": "74329092a702a809fbbee08c8f99188b5faebf26e902907e4cecc4d204941741"
+        },
+        "last_checkpoint": {
+          "path": "seed_67/published_attention/checkpoints/epoch_005_60d0eda82cfe.pt",
+          "sha256": "af20cc840168e91ca91949fe3995cde91d2d1136ccd263dc5ef998234a8d5bf2"
+        },
+        "last_epoch": 5,
+        "mode": "published_attention",
+        "parameter_audit": {
+          "path": "seed_67/published_attention/parameter_audit.json",
+          "sha256": "27a0026dfc7b39e40e10473f791323fb523d71f327defe1d6af60da83e479c76"
+        },
+        "prior_historical_railway_test_access": true,
+        "run_protocol_sha256": "d4a1ab2b37d2ace89888469f1ae8645758a071eeec371358a04efaafb6ab05d5",
+        "seed": 67,
+        "status": "CLOTHING_FIT_COMPLETE",
+        "stop_reason": "EARLY_STOPPED",
+        "test_evaluated": false,
+        "training_seconds": 186.68358405298204,
+        "validation_seconds": 18.907727072015405
+      },
+      "scalar": {
+        "best_checkpoint": {
+          "path": "seed_67/scalar/checkpoints/epoch_003_98e97ad605af.pt",
+          "sha256": "0eee9b5ae7de909a20c80c0b1ab19734ff4cc2035d6624f5b217e49400247e83"
+        },
+        "best_checkpoint_replay": {
+          "path": "seed_67/scalar/verification/best_replay_86c767fd9c08.json",
+          "sha256": "75db62e8b33ff13d074770c510e9b7afa4403e609314a1b4ef42378738daae1f"
+        },
+        "best_epoch": 3,
+        "best_validation_accuracy": 0.9243227326266196,
+        "best_validation_macro_f1": 0.8753214026792188,
+        "best_validation_predictions": {
+          "path": "seed_67/scalar/epochs/epoch_003_60e27f88c7f4_predictions.csv",
+          "sha256": "5708c021f5af4dc3a9cbc4c6e6173c0129769ceabac7c7de0f4321f5a765aa3a"
+        },
+        "classwise": [
+          {
+            "f1": 0.7971586424625099,
+            "label": 0,
+            "precision": 0.7745398773006135,
+            "recall": 0.8211382113821138,
+            "support": 615
+          },
+          {
+            "f1": 0.9534841628959276,
+            "label": 1,
+            "precision": 0.9599125364431487,
+            "recall": 0.9471413160733549,
+            "support": 2781
+          }
+        ],
+        "clothing_test_evaluated": false,
+        "completed_at_utc": "2026-12-07T04:41:16.738882+00:00",
+        "confusion_matrix": [
+          [
+            505,
+            110
+          ],
+          [
+            147,
+            2634
+          ]
+        ],
+        "history": {
+          "path": "seed_67/scalar/history.json",
+          "sha256": "18dcdee72ddacac5f2c4024ddc1d5b4269965d244ebcf186ff61223327fdba87"
+        },
+        "initialization": {
+          "path": "seed_67/scalar/initialization.json",
+          "sha256": "a0aa6b932765c4f595cb95966b9ab71f73f497725dc6ed541cdd969d48c38635"
+        },
+        "last_checkpoint": {
+          "path": "seed_67/scalar/checkpoints/epoch_006_b2b9900cc3f1.pt",
+          "sha256": "b546d91bc4d5b7e339fb45590449ada227a6b7ffaf4a327c3a425d2dcd0c0485"
+        },
+        "last_epoch": 6,
+        "mode": "scalar",
+        "parameter_audit": {
+          "path": "seed_67/scalar/parameter_audit.json",
+          "sha256": "e0d66829c3db34f4ed436c2f71f77404bd3468acdf6c317ac3cdd3b9340014c5"
+        },
+        "prior_historical_railway_test_access": true,
+        "run_protocol_sha256": "d4a1ab2b37d2ace89888469f1ae8645758a071eeec371358a04efaafb6ab05d5",
+        "seed": 67,
+        "status": "CLOTHING_FIT_COMPLETE",
+        "stop_reason": "EARLY_STOPPED",
+        "test_evaluated": false,
+        "training_seconds": 232.75708259898238,
+        "validation_seconds": 22.73836135395686
+      },
+      "text": {
+        "best_checkpoint": {
+          "path": "seed_67/text/checkpoints/epoch_002_5d2dfa729873.pt",
+          "sha256": "13a78e88f9af9661808e783b035466877dedfa58c2ac764f0d85f76e313f92fd"
+        },
+        "best_checkpoint_replay": {
+          "path": "seed_67/text/verification/best_replay_422e2ae3fb94.json",
+          "sha256": "5ae0e820a2a510b3afd5c5edfac8aebd7e4de34a69625f151de7eea81a7db90e"
+        },
+        "best_epoch": 2,
+        "best_validation_accuracy": 0.925206124852768,
+        "best_validation_macro_f1": 0.8808525074202667,
+        "best_validation_predictions": {
+          "path": "seed_67/text/epochs/epoch_002_216383f68d77_predictions.csv",
+          "sha256": "0b42772c3ff0c71563741a149e08bce29eb9126bac95eb0227208c6519f8c3f7"
+        },
+        "classwise": [
+          {
+            "f1": 0.8081570996978852,
+            "label": 0,
+            "precision": 0.7545839210155149,
+            "recall": 0.8699186991869918,
+            "support": 615
+          },
+          {
+            "f1": 0.9535479151426481,
+            "label": 1,
+            "precision": 0.9702270189802754,
+            "recall": 0.9374325782092773,
+            "support": 2781
+          }
+        ],
+        "clothing_test_evaluated": false,
+        "completed_at_utc": "2026-12-07T04:18:30.164339+00:00",
+        "confusion_matrix": [
+          [
+            535,
+            80
+          ],
+          [
+            174,
+            2607
+          ]
+        ],
+        "history": {
+          "path": "seed_67/text/history.json",
+          "sha256": "9c0a3ce6fad24f3029ca2953f28b43d6e4aedd83b75dd6e69a971aee04cde119"
+        },
+        "initialization": {
+          "path": "seed_67/text/initialization.json",
+          "sha256": "ff51c1ab953b1487e42b13d6360e1f62dfbb43ba39b61dabb5f03b6b6e2b7d0b"
+        },
+        "last_checkpoint": {
+          "path": "seed_67/text/checkpoints/epoch_005_f6ef22c2b9ec.pt",
+          "sha256": "3b2ff044df44121c20e744dbbe49db2e956cf71f2ef40c91cb73e3fe5fa08821"
+        },
+        "last_epoch": 5,
+        "mode": "text",
+        "parameter_audit": {
+          "path": "seed_67/text/parameter_audit.json",
+          "sha256": "c9d672cb67d5ed01ef2c6c5fec6fd0ec3a08312a7f2af08c566489c3eb91f632"
+        },
+        "prior_historical_railway_test_access": true,
+        "run_protocol_sha256": "d4a1ab2b37d2ace89888469f1ae8645758a071eeec371358a04efaafb6ab05d5",
+        "seed": 67,
+        "status": "CLOTHING_FIT_COMPLETE",
+        "stop_reason": "EARLY_STOPPED",
+        "test_evaluated": false,
+        "training_seconds": 156.31731162796495,
+        "validation_seconds": 18.55600706298719
+      },
+      "ungated": {
+        "best_checkpoint": {
+          "path": "seed_67/ungated/checkpoints/epoch_007_a413c861697e.pt",
+          "sha256": "fc1928514a128564d73aa894aa1332078aaac03ae110eb6a1d40cd838ecbed03"
+        },
+        "best_checkpoint_replay": {
+          "path": "seed_67/ungated/verification/best_replay_da36b4f672a5.json",
+          "sha256": "93a22b8c1d02a6d357b3bc6f3d60690019ae401fe129139ea8a2ebe172e8675e"
+        },
+        "best_epoch": 7,
+        "best_validation_accuracy": 0.9278563015312132,
+        "best_validation_macro_f1": 0.8829823097977316,
+        "best_validation_predictions": {
+          "path": "seed_67/ungated/epochs/epoch_007_08840ad649d4_predictions.csv",
+          "sha256": "fd7060c4ec16700fe5369477451ceb643890b9bff5f8505bcaf9ffb3d0e3ab22"
+        },
+        "classwise": [
+          {
+            "f1": 0.8105181747873164,
+            "label": 0,
+            "precision": 0.7728613569321534,
+            "recall": 0.8520325203252033,
+            "support": 615
+          },
+          {
+            "f1": 0.9554464448081469,
+            "label": 1,
+            "precision": 0.9665194996320824,
+            "recall": 0.9446242358863718,
+            "support": 2781
+          }
+        ],
+        "clothing_test_evaluated": false,
+        "completed_at_utc": "2026-12-07T04:36:33.690392+00:00",
+        "confusion_matrix": [
+          [
+            524,
+            91
+          ],
+          [
+            154,
+            2627
+          ]
+        ],
+        "history": {
+          "path": "seed_67/ungated/history.json",
+          "sha256": "b377281ddd5773fc99b7c51623c674156b45506120e508957406fd9595f6396f"
+        },
+        "initialization": {
+          "path": "seed_67/ungated/initialization.json",
+          "sha256": "949831dbf55490d61e49ec42aa6f69431faf973de128b4f5db4265cf4a9d165a"
+        },
+        "last_checkpoint": {
+          "path": "seed_67/ungated/checkpoints/epoch_010_42649bfcd029.pt",
+          "sha256": "82fd8bea529a2da5d914fcb8329d676607ba7ac1801f96d7dbd358906ea6e81e"
+        },
+        "last_epoch": 10,
+        "mode": "ungated",
+        "parameter_audit": {
+          "path": "seed_67/ungated/parameter_audit.json",
+          "sha256": "5ff85fcc3229a715e80511f671dddf67d14d47f0fe7f733696ee7d8471060965"
+        },
+        "prior_historical_railway_test_access": true,
+        "run_protocol_sha256": "d4a1ab2b37d2ace89888469f1ae8645758a071eeec371358a04efaafb6ab05d5",
+        "seed": 67,
+        "status": "CLOTHING_FIT_COMPLETE",
+        "stop_reason": "EARLY_STOPPED",
+        "test_evaluated": false,
+        "training_seconds": 382.94557678405545,
+        "validation_seconds": 37.64147455705097
+      }
+    },
+    "68": {
+      "concat": {
+        "best_checkpoint": {
+          "path": "seed_68/concat/checkpoints/epoch_002_5fe255c35fb7.pt",
+          "sha256": "bbb18e69bef42dc9c65b6168efd730502c8080cf0657cdb2b45b0835adc0c1de"
+        },
+        "best_checkpoint_replay": {
+          "path": "seed_68/concat/verification/best_replay_af6405acbbc8.json",
+          "sha256": "f6c29df889323dab983dfe443fa2ef61defb40177809848420cb7dc5e086a477"
+        },
+        "best_epoch": 2,
+        "best_validation_accuracy": 0.9290341578327445,
+        "best_validation_macro_f1": 0.8773105018580255,
+        "best_validation_predictions": {
+          "path": "seed_68/concat/epochs/epoch_002_b943164fbc9c_predictions.csv",
+          "sha256": "74ba3217583bf0bcb68cf052bead3384458e92d6ba8a6164c400c630c310a4f9"
+        },
+        "classwise": [
+          {
+            "f1": 0.797649034424853,
+            "label": 0,
+            "precision": 0.8246527777777778,
+            "recall": 0.7723577235772358,
+            "support": 615
+          },
+          {
+            "f1": 0.956971969291198,
+            "label": 1,
+            "precision": 0.950354609929078,
+            "recall": 0.9636821287306724,
+            "support": 2781
+          }
+        ],
+        "clothing_test_evaluated": false,
+        "completed_at_utc": "2026-12-07T04:52:05.982148+00:00",
+        "confusion_matrix": [
+          [
+            475,
+            140
+          ],
+          [
+            101,
+            2680
+          ]
+        ],
+        "history": {
+          "path": "seed_68/concat/history.json",
+          "sha256": "0bb1d3dda5f403cfa9f3ba2f1ccd5be6c9cd5c36a510b360c7e1e6e491b37eb1"
+        },
+        "initialization": {
+          "path": "seed_68/concat/initialization.json",
+          "sha256": "cb13dc127f70ee920e25d736fd71b57449d7cff5de0d98a8d9a035955a1fe406"
+        },
+        "last_checkpoint": {
+          "path": "seed_68/concat/checkpoints/epoch_005_58a18ca383bb.pt",
+          "sha256": "a4d5de63d912c0d6b74cc2997cb76adc78c46bbb38519f0acff7c1b88a051506"
+        },
+        "last_epoch": 5,
+        "mode": "concat",
+        "parameter_audit": {
+          "path": "seed_68/concat/parameter_audit.json",
+          "sha256": "b3781cd732f2e44ee6546c83c360012cd8d95ca429742ceb97cb0642ef49c446"
+        },
+        "prior_historical_railway_test_access": true,
+        "run_protocol_sha256": "d4a1ab2b37d2ace89888469f1ae8645758a071eeec371358a04efaafb6ab05d5",
+        "seed": 68,
+        "status": "CLOTHING_FIT_COMPLETE",
+        "stop_reason": "EARLY_STOPPED",
+        "test_evaluated": false,
+        "training_seconds": 185.15227805203176,
+        "validation_seconds": 18.72678460300085
+      },
+      "gated": {
+        "best_checkpoint": {
+          "path": "seed_68/gated/checkpoints/epoch_001_a1f5becb93dd.pt",
+          "sha256": "2d96683a93d16ebbeeca723c4e01edd0dbf3ceccc8a3005c1f03e6eca99e81a7"
+        },
+        "best_checkpoint_replay": {
+          "path": "seed_68/gated/verification/best_replay_2f62b3ca39cf.json",
+          "sha256": "ae4951398f89b7e3b2d87592c51f906064221f65da8777f07eb7ac34134a6de0"
+        },
+        "best_epoch": 1,
+        "best_validation_accuracy": 0.9216725559481743,
+        "best_validation_macro_f1": 0.8756499450750641,
+        "best_validation_predictions": {
+          "path": "seed_68/gated/epochs/epoch_001_076bf93e93e2_predictions.csv",
+          "sha256": "230784816fb2d46af570ccb1477853cee36d71d6ec39e33884a8a69b55c117dc"
+        },
+        "classwise": [
+          {
+            "f1": 0.8,
+            "label": 0,
+            "precision": 0.7440559440559441,
+            "recall": 0.865040650406504,
+            "support": 615
+          },
+          {
+            "f1": 0.9512998901501282,
+            "label": 1,
+            "precision": 0.969041402461768,
+            "recall": 0.9341963322545846,
+            "support": 2781
+          }
+        ],
+        "clothing_test_evaluated": false,
+        "completed_at_utc": "2026-12-07T04:56:00.536788+00:00",
+        "confusion_matrix": [
+          [
+            532,
+            83
+          ],
+          [
+            183,
+            2598
+          ]
+        ],
+        "history": {
+          "path": "seed_68/gated/history.json",
+          "sha256": "3620887e65ad826188d758921e5ddbc23a16408a16b183d08bb0106109097d41"
+        },
+        "initialization": {
+          "path": "seed_68/gated/initialization.json",
+          "sha256": "63d33324d3d7c24a44811edff84e66a8e965b6fa936cf27061752a115c914af7"
+        },
+        "last_checkpoint": {
+          "path": "seed_68/gated/checkpoints/epoch_005_683d347420dc.pt",
+          "sha256": "fca1fcd62af0070a27d9eb4c4ebffb9e58c33732fe40c5c6e9e9f92a172a85c2"
+        },
+        "last_epoch": 5,
+        "mode": "gated",
+        "parameter_audit": {
+          "path": "seed_68/gated/parameter_audit.json",
+          "sha256": "a5540f7ae3c3b9792009d154d2e7a4d91b35c23be1172526768595724abace4d"
+        },
+        "prior_historical_railway_test_access": true,
+        "run_protocol_sha256": "d4a1ab2b37d2ace89888469f1ae8645758a071eeec371358a04efaafb6ab05d5",
+        "seed": 68,
+        "status": "CLOTHING_FIT_COMPLETE",
+        "stop_reason": "EARLY_STOPPED",
+        "test_evaluated": false,
+        "training_seconds": 193.7400597819651,
+        "validation_seconds": 18.967005598009564
+      },
+      "published_attention": {
+        "best_checkpoint": {
+          "path": "seed_68/published_attention/checkpoints/epoch_006_e939dc67bd26.pt",
+          "sha256": "81ef6709ce870c1cf18326c69065b5a132316ba1f2f530fde0011e42b26ddf28"
+        },
+        "best_checkpoint_replay": {
+          "path": "seed_68/published_attention/verification/best_replay_789643995e82.json",
+          "sha256": "0e02c860ada96ed925939e39dfea0c0c56ed8d8dd99fb1fc2e5fc840e7159071"
+        },
+        "best_epoch": 6,
+        "best_validation_accuracy": 0.9249116607773852,
+        "best_validation_macro_f1": 0.8752256184723373,
+        "best_validation_predictions": {
+          "path": "seed_68/published_attention/epochs/epoch_006_fe9cb88f8877_predictions.csv",
+          "sha256": "a716c55c21aec78afa2876c80dc83a9b966116d04d0e42a72a67faf4eab27e88"
+        },
+        "classwise": [
+          {
+            "f1": 0.7964884277733439,
+            "label": 0,
+            "precision": 0.7821316614420063,
+            "recall": 0.8113821138211382,
+            "support": 615
+          },
+          {
+            "f1": 0.9539628091713306,
+            "label": 1,
+            "precision": 0.9579405366207396,
+            "recall": 0.9500179791441927,
+            "support": 2781
+          }
+        ],
+        "clothing_test_evaluated": false,
+        "completed_at_utc": "2026-12-07T05:12:46.925463+00:00",
+        "confusion_matrix": [
+          [
+            499,
+            116
+          ],
+          [
+            139,
+            2642
+          ]
+        ],
+        "history": {
+          "path": "seed_68/published_attention/history.json",
+          "sha256": "c9d2dff35f9ea3a545b5b14c0ecaaa426653a9de89a25c438545f32d770f2111"
+        },
+        "initialization": {
+          "path": "seed_68/published_attention/initialization.json",
+          "sha256": "93bbb32ba71d1e8c7b335e95bbda81a3b3f46129077ae0599677141434b0329c"
+        },
+        "last_checkpoint": {
+          "path": "seed_68/published_attention/checkpoints/epoch_009_daeb9db6db3f.pt",
+          "sha256": "946d31d8e710e129f67a9b918e94a8c41dc2078ee4ac0865162da85ffdf2328e"
+        },
+        "last_epoch": 9,
+        "mode": "published_attention",
+        "parameter_audit": {
+          "path": "seed_68/published_attention/parameter_audit.json",
+          "sha256": "27a0026dfc7b39e40e10473f791323fb523d71f327defe1d6af60da83e479c76"
+        },
+        "prior_historical_railway_test_access": true,
+        "run_protocol_sha256": "d4a1ab2b37d2ace89888469f1ae8645758a071eeec371358a04efaafb6ab05d5",
+        "seed": 68,
+        "status": "CLOTHING_FIT_COMPLETE",
+        "stop_reason": "EARLY_STOPPED",
+        "test_evaluated": false,
+        "training_seconds": 338.60950293790665,
+        "validation_seconds": 33.83749228902161
+      },
+      "scalar": {
+        "best_checkpoint": {
+          "path": "seed_68/scalar/checkpoints/epoch_005_bb7ddb8f06bd.pt",
+          "sha256": "9a8f6d91d657b35ceceb41b4d4136b6e0908174fd110b7c4a93f5c1a4f942381"
+        },
+        "best_checkpoint_replay": {
+          "path": "seed_68/scalar/verification/best_replay_5aa9442e86b6.json",
+          "sha256": "7d05d3ca3189a980dfd613ed036bc45384bc837007d9b7a0eab95c5316d2b523"
+        },
+        "best_epoch": 5,
+        "best_validation_accuracy": 0.9243227326266196,
+        "best_validation_macro_f1": 0.8757741413757829,
+        "best_validation_predictions": {
+          "path": "seed_68/scalar/epochs/epoch_005_ac1c28da7255_predictions.csv",
+          "sha256": "f641d021b6398a81b7b068a19c0d6c0e5d8a34b7d694b86987261e6f0c70b794"
+        },
+        "classwise": [
+          {
+            "f1": 0.798114689709348,
+            "label": 0,
+            "precision": 0.7720364741641338,
+            "recall": 0.8260162601626017,
+            "support": 615
+          },
+          {
+            "f1": 0.9534335930422178,
+            "label": 1,
+            "precision": 0.9609203798392988,
+            "recall": 0.9460625674217907,
+            "support": 2781
+          }
+        ],
+        "clothing_test_evaluated": false,
+        "completed_at_utc": "2026-12-07T05:06:00.754519+00:00",
+        "confusion_matrix": [
+          [
+            508,
+            107
+          ],
+          [
+            150,
+            2631
+          ]
+        ],
+        "history": {
+          "path": "seed_68/scalar/history.json",
+          "sha256": "345e5300d1f41cea238bc75a7956d6af36b0b4eeb4a1f99b41c4dc5c503976cd"
+        },
+        "initialization": {
+          "path": "seed_68/scalar/initialization.json",
+          "sha256": "3920a34798f10af1af4ad7702f68da989ca5ede4c61f3028ab9863f2d12e9082"
+        },
+        "last_checkpoint": {
+          "path": "seed_68/scalar/checkpoints/epoch_008_0f8ff5896713.pt",
+          "sha256": "db00c2c29958d13b1681de691006d0f8a9321d1236785e2c665a67966fcc4018"
+        },
+        "last_epoch": 8,
+        "mode": "scalar",
+        "parameter_audit": {
+          "path": "seed_68/scalar/parameter_audit.json",
+          "sha256": "e0d66829c3db34f4ed436c2f71f77404bd3468acdf6c317ac3cdd3b9340014c5"
+        },
+        "prior_historical_railway_test_access": true,
+        "run_protocol_sha256": "d4a1ab2b37d2ace89888469f1ae8645758a071eeec371358a04efaafb6ab05d5",
+        "seed": 68,
+        "status": "CLOTHING_FIT_COMPLETE",
+        "stop_reason": "EARLY_STOPPED",
+        "test_evaluated": false,
+        "training_seconds": 309.96883783797966,
+        "validation_seconds": 30.5325542530627
+      },
+      "text": {
+        "best_checkpoint": {
+          "path": "seed_68/text/checkpoints/epoch_001_dda1bb4fcd33.pt",
+          "sha256": "bbba6b371c2ab8fd2b69849da8187356efd959ad6607e96093c83b8fbea38b15"
+        },
+        "best_checkpoint_replay": {
+          "path": "seed_68/text/verification/best_replay_288e5a180333.json",
+          "sha256": "3eab6d5be71052be6ebfb86561d25a4e7c35027e73223afb129a05e8633eba40"
+        },
+        "best_epoch": 1,
+        "best_validation_accuracy": 0.9272673733804476,
+        "best_validation_macro_f1": 0.8788405431182398,
+        "best_validation_predictions": {
+          "path": "seed_68/text/epochs/epoch_001_798c9c6806bb_predictions.csv",
+          "sha256": "96707c435c13f93a4ee36ee92072e36457a100c59f36f1b3c658eb65d7ea13b2"
+        },
+        "classwise": [
+          {
+            "f1": 0.8022417934347478,
+            "label": 0,
+            "precision": 0.7902208201892744,
+            "recall": 0.8146341463414634,
+            "support": 615
+          },
+          {
+            "f1": 0.9554392928017319,
+            "label": 1,
+            "precision": 0.9587255611875453,
+            "recall": 0.9521754764473211,
+            "support": 2781
+          }
+        ],
+        "clothing_test_evaluated": false,
+        "completed_at_utc": "2026-12-07T04:48:20.430879+00:00",
+        "confusion_matrix": [
+          [
+            501,
+            114
+          ],
+          [
+            133,
+            2648
+          ]
+        ],
+        "history": {
+          "path": "seed_68/text/history.json",
+          "sha256": "16cb9afa2e235ef5d65f116f4bc8e2544608ae4781df499b87283ae6338ab6d4"
+        },
+        "initialization": {
+          "path": "seed_68/text/initialization.json",
+          "sha256": "d78ac07346830a170bcd20d8c15ec3fdd8bd77afb828246a427639f50551a839"
+        },
+        "last_checkpoint": {
+          "path": "seed_68/text/checkpoints/epoch_005_47795c3dad90.pt",
+          "sha256": "a8be4cb3eab69b849c633e463c49d13ec26731407c29150ec315b90fd2c30b7c"
+        },
+        "last_epoch": 5,
+        "mode": "text",
+        "parameter_audit": {
+          "path": "seed_68/text/parameter_audit.json",
+          "sha256": "c9d672cb67d5ed01ef2c6c5fec6fd0ec3a08312a7f2af08c566489c3eb91f632"
+        },
+        "prior_historical_railway_test_access": true,
+        "run_protocol_sha256": "d4a1ab2b37d2ace89888469f1ae8645758a071eeec371358a04efaafb6ab05d5",
+        "seed": 68,
+        "status": "CLOTHING_FIT_COMPLETE",
+        "stop_reason": "EARLY_STOPPED",
+        "test_evaluated": false,
+        "training_seconds": 155.41797727902303,
+        "validation_seconds": 18.51006058198982
+      },
+      "ungated": {
+        "best_checkpoint": {
+          "path": "seed_68/ungated/checkpoints/epoch_001_6a06c58d8314.pt",
+          "sha256": "ceb45b26439bd0a3b80e94dc541864f00dea0fa4c6c9ac904490062cb0805f0d"
+        },
+        "best_checkpoint_replay": {
+          "path": "seed_68/ungated/verification/best_replay_9d84f3bf513e.json",
+          "sha256": "b9b374aa126d2dd8fe1c8e7d22557e85d4de14d5d6f36f4ec87cefe78f4ded50"
+        },
+        "best_epoch": 1,
+        "best_validation_accuracy": 0.931095406360424,
+        "best_validation_macro_f1": 0.8850032328478177,
+        "best_validation_predictions": {
+          "path": "seed_68/ungated/epochs/epoch_001_de7cb4b324b4_predictions.csv",
+          "sha256": "c7fe93a84af1cc6ce759d3b1ca14ef46beddf35c967c6b94f5f51f78fd85ad74"
+        },
+        "classwise": [
+          {
+            "f1": 0.812199036918138,
+            "label": 0,
+            "precision": 0.8019017432646592,
+            "recall": 0.8227642276422764,
+            "support": 615
+          },
+          {
+            "f1": 0.9578074287774972,
+            "label": 1,
+            "precision": 0.9605786618444846,
+            "recall": 0.9550521395181589,
+            "support": 2781
+          }
+        ],
+        "clothing_test_evaluated": false,
+        "completed_at_utc": "2026-12-07T04:59:54.073298+00:00",
+        "confusion_matrix": [
+          [
+            506,
+            109
+          ],
+          [
+            125,
+            2656
+          ]
+        ],
+        "history": {
+          "path": "seed_68/ungated/history.json",
+          "sha256": "0d80b734516c2cce0a0c1301ac574fb675babe571327bafc03f158f8f8ab6dac"
+        },
+        "initialization": {
+          "path": "seed_68/ungated/initialization.json",
+          "sha256": "36950cd798a4310140f4cf7f195eae450ef0e421376cf7d75b004bbd95e97338"
+        },
+        "last_checkpoint": {
+          "path": "seed_68/ungated/checkpoints/epoch_005_7609e727ee1e.pt",
+          "sha256": "fe1dc787a2edd73f67b523612c4995a3476162b5368593ca16e452c3d44eb4a7"
+        },
+        "last_epoch": 5,
+        "mode": "ungated",
+        "parameter_audit": {
+          "path": "seed_68/ungated/parameter_audit.json",
+          "sha256": "5ff85fcc3229a715e80511f671dddf67d14d47f0fe7f733696ee7d8471060965"
+        },
+        "prior_historical_railway_test_access": true,
+        "run_protocol_sha256": "d4a1ab2b37d2ace89888469f1ae8645758a071eeec371358a04efaafb6ab05d5",
+        "seed": 68,
+        "status": "CLOTHING_FIT_COMPLETE",
+        "stop_reason": "EARLY_STOPPED",
+        "test_evaluated": false,
+        "training_seconds": 192.92654411500553,
+        "validation_seconds": 18.963402880966896
+      }
+    },
+    "69": {
+      "concat": {
+        "best_checkpoint": {
+          "path": "seed_69/concat/checkpoints/epoch_004_fa3b7a6df57f.pt",
+          "sha256": "095a3b2c3d5a07c7799836a1a25439c595b96f90ec6ba366937ce198021b0b54"
+        },
+        "best_checkpoint_replay": {
+          "path": "seed_69/concat/verification/best_replay_2a37ea712165.json",
+          "sha256": "f5463a09dce564853c0b6c073fee92de14d0babc2ad39402bdd97dbff12c674c"
+        },
+        "best_epoch": 4,
+        "best_validation_accuracy": 0.9219670200235571,
+        "best_validation_macro_f1": 0.8756213645328919,
+        "best_validation_predictions": {
+          "path": "seed_69/concat/epochs/epoch_004_5cc4a4adcb91_predictions.csv",
+          "sha256": "e6cfbb38748c896f11e1686f02da4a7dd9e7ec06341ce5ea263f0d553af163d9"
+        },
+        "classwise": [
+          {
+            "f1": 0.799697656840514,
+            "label": 0,
+            "precision": 0.7471751412429378,
+            "recall": 0.8601626016260162,
+            "support": 615
+          },
+          {
+            "f1": 0.9515450722252697,
+            "label": 1,
+            "precision": 0.9680059523809523,
+            "recall": 0.9356346637900036,
+            "support": 2781
+          }
+        ],
+        "clothing_test_evaluated": false,
+        "completed_at_utc": "2026-12-07T05:21:53.653870+00:00",
+        "confusion_matrix": [
+          [
+            529,
+            86
+          ],
+          [
+            179,
+            2602
+          ]
+        ],
+        "history": {
+          "path": "seed_69/concat/history.json",
+          "sha256": "1fb133d45cfef015b6e01f6102273019acdddfbb402f9c5bf612304e52bdae1b"
+        },
+        "initialization": {
+          "path": "seed_69/concat/initialization.json",
+          "sha256": "23d73d759498172b6d620b22f93bc973b482ee86e5522c7cdb2dc186de71b6e2"
+        },
+        "last_checkpoint": {
+          "path": "seed_69/concat/checkpoints/epoch_007_57a9a8b8e11d.pt",
+          "sha256": "e86b43165f32c23fd51fafb053239f001984f2869b402010baafa21e7f28fec9"
+        },
+        "last_epoch": 7,
+        "mode": "concat",
+        "parameter_audit": {
+          "path": "seed_69/concat/parameter_audit.json",
+          "sha256": "b3781cd732f2e44ee6546c83c360012cd8d95ca429742ceb97cb0642ef49c446"
+        },
+        "prior_historical_railway_test_access": true,
+        "run_protocol_sha256": "d4a1ab2b37d2ace89888469f1ae8645758a071eeec371358a04efaafb6ab05d5",
+        "seed": 69,
+        "status": "CLOTHING_FIT_COMPLETE",
+        "stop_reason": "EARLY_STOPPED",
+        "test_evaluated": false,
+        "training_seconds": 259.6386691570224,
+        "validation_seconds": 26.198935484921094
+      },
+      "gated": {
+        "best_checkpoint": {
+          "path": "seed_69/gated/checkpoints/epoch_004_63dddcde2dd5.pt",
+          "sha256": "4191f9c7351544a605e182bd3b4b9e92208c0a3476a86055bc680fd5fcba8467"
+        },
+        "best_checkpoint_replay": {
+          "path": "seed_69/gated/verification/best_replay_628f034156bd.json",
+          "sha256": "85d7e31005ce8a3c9e7d2ab9cf5962fd1c2b14a879eea8def870e5e76b6cf7c1"
+        },
+        "best_epoch": 4,
+        "best_validation_accuracy": 0.9284452296819788,
+        "best_validation_macro_f1": 0.8792984040929499,
+        "best_validation_predictions": {
+          "path": "seed_69/gated/epochs/epoch_004_d8ba5d160266_predictions.csv",
+          "sha256": "f942bc21877a22a769cdfc17b233ae2daa64cac2c5375b24f44bb8737ec43541"
+        },
+        "classwise": [
+          {
+            "f1": 0.8022782750203418,
+            "label": 0,
+            "precision": 0.8029315960912052,
+            "recall": 0.8016260162601626,
+            "support": 615
+          },
+          {
+            "f1": 0.9563185331655581,
+            "label": 1,
+            "precision": 0.9561466570812365,
+            "recall": 0.9564904710535779,
+            "support": 2781
+          }
+        ],
+        "clothing_test_evaluated": false,
+        "completed_at_utc": "2026-12-07T05:27:23.035548+00:00",
+        "confusion_matrix": [
+          [
+            493,
+            122
+          ],
+          [
+            121,
+            2660
+          ]
+        ],
+        "history": {
+          "path": "seed_69/gated/history.json",
+          "sha256": "a5d815f54e28bbb4ba7787886d116a86ad1f5da828dd748c53cde77a7cb0a98b"
+        },
+        "initialization": {
+          "path": "seed_69/gated/initialization.json",
+          "sha256": "08fa59ea21587ecbcffe1de1624c4d33571d8928b791a16ff67095c81d0b5b8a"
+        },
+        "last_checkpoint": {
+          "path": "seed_69/gated/checkpoints/epoch_007_74e362c2a242.pt",
+          "sha256": "232bcdfd5b0e75f0af9d9733d6ab18862f7f14fa251f5210ffece4a518716d9d"
+        },
+        "last_epoch": 7,
+        "mode": "gated",
+        "parameter_audit": {
+          "path": "seed_69/gated/parameter_audit.json",
+          "sha256": "a5540f7ae3c3b9792009d154d2e7a4d91b35c23be1172526768595724abace4d"
+        },
+        "prior_historical_railway_test_access": true,
+        "run_protocol_sha256": "d4a1ab2b37d2ace89888469f1ae8645758a071eeec371358a04efaafb6ab05d5",
+        "seed": 69,
+        "status": "CLOTHING_FIT_COMPLETE",
+        "stop_reason": "EARLY_STOPPED",
+        "test_evaluated": false,
+        "training_seconds": 270.7153362920217,
+        "validation_seconds": 26.509664082026575
+      },
+      "published_attention": {
+        "best_checkpoint": {
+          "path": "seed_69/published_attention/checkpoints/epoch_006_183b832d65d2.pt",
+          "sha256": "7cfbb2a03819f6fce826281932099e77703d39fe38274a3974fcb51dc4479663"
+        },
+        "best_checkpoint_replay": {
+          "path": "seed_69/published_attention/verification/best_replay_d290b5b07b6a.json",
+          "sha256": "9842f8d515af86652bf3f114e5dd4400491e247941c0681aeb6f76809dff5524"
+        },
+        "best_epoch": 6,
+        "best_validation_accuracy": 0.9260895170789164,
+        "best_validation_macro_f1": 0.882057081375046,
+        "best_validation_predictions": {
+          "path": "seed_69/published_attention/epochs/epoch_006_724bd5563495_predictions.csv",
+          "sha256": "0081d32457d66bb4d1001036dab9af093afe394f3b93afcadfc2f615374c9c39"
+        },
+        "classwise": [
+          {
+            "f1": 0.8099924299772899,
+            "label": 0,
+            "precision": 0.7577903682719547,
+            "recall": 0.8699186991869918,
+            "support": 615
+          },
+          {
+            "f1": 0.9541217327728021,
+            "label": 1,
+            "precision": 0.9702602230483272,
+            "recall": 0.9385113268608414,
+            "support": 2781
+          }
+        ],
+        "clothing_test_evaluated": false,
+        "completed_at_utc": "2026-12-07T05:44:08.308900+00:00",
+        "confusion_matrix": [
+          [
+            535,
+            80
+          ],
+          [
+            171,
+            2610
+          ]
+        ],
+        "history": {
+          "path": "seed_69/published_attention/history.json",
+          "sha256": "8d9b15efdab933a9a1ff9fadc353e035ae905ac3b5e55e1db6d59aba08b9a282"
+        },
+        "initialization": {
+          "path": "seed_69/published_attention/initialization.json",
+          "sha256": "28270558c48c300ef3a641c6ba36705240c733ed9da23d6328446962200d8447"
+        },
+        "last_checkpoint": {
+          "path": "seed_69/published_attention/checkpoints/epoch_009_d486647110a1.pt",
+          "sha256": "17bf3975deb929026b8f2c0d4066188ab321e2213f3b0dcce74869f1f380e7ef"
+        },
+        "last_epoch": 9,
+        "mode": "published_attention",
+        "parameter_audit": {
+          "path": "seed_69/published_attention/parameter_audit.json",
+          "sha256": "27a0026dfc7b39e40e10473f791323fb523d71f327defe1d6af60da83e479c76"
+        },
+        "prior_historical_railway_test_access": true,
+        "run_protocol_sha256": "d4a1ab2b37d2ace89888469f1ae8645758a071eeec371358a04efaafb6ab05d5",
+        "seed": 69,
+        "status": "CLOTHING_FIT_COMPLETE",
+        "stop_reason": "EARLY_STOPPED",
+        "test_evaluated": false,
+        "training_seconds": 341.1942096859566,
+        "validation_seconds": 34.100386488978984
+      },
+      "scalar": {
+        "best_checkpoint": {
+          "path": "seed_69/scalar/checkpoints/epoch_003_70237dde436e.pt",
+          "sha256": "a82440918ef893018fa385cfc6c579d442ab9fc55d0ed765149414ce592aaff3"
+        },
+        "best_checkpoint_replay": {
+          "path": "seed_69/scalar/verification/best_replay_b523edb710c2.json",
+          "sha256": "73c9ab59ce690938672370fa6bd5922e4a46b8e950604df0b663c6acfb316f63"
+        },
+        "best_epoch": 3,
+        "best_validation_accuracy": 0.9296230859835101,
+        "best_validation_macro_f1": 0.8803727463327818,
+        "best_validation_predictions": {
+          "path": "seed_69/scalar/epochs/epoch_003_bae3d598a37d_predictions.csv",
+          "sha256": "72ee87b12d8f01e4eb81f2c14f11f1567c0343183ff30c0856eb81733d870a12"
+        },
+        "classwise": [
+          {
+            "f1": 0.8036154478225144,
+            "label": 0,
+            "precision": 0.8122923588039868,
+            "recall": 0.7951219512195122,
+            "support": 615
+          },
+          {
+            "f1": 0.9571300448430493,
+            "label": 1,
+            "precision": 0.9549033643521833,
+            "recall": 0.9593671341244157,
+            "support": 2781
+          }
+        ],
+        "clothing_test_evaluated": false,
+        "completed_at_utc": "2026-12-07T05:37:23.703374+00:00",
+        "confusion_matrix": [
+          [
+            489,
+            126
+          ],
+          [
+            113,
+            2668
+          ]
+        ],
+        "history": {
+          "path": "seed_69/scalar/history.json",
+          "sha256": "12bec7831e1db0afd956ea719388a659bf8888f9f3e27118ff26d89a9cc17a86"
+        },
+        "initialization": {
+          "path": "seed_69/scalar/initialization.json",
+          "sha256": "a058ba03759d00ea14b8ff4be5757c3eed3bd9aca142c53b2ed8cba1896e0ef4"
+        },
+        "last_checkpoint": {
+          "path": "seed_69/scalar/checkpoints/epoch_006_2da032c07290.pt",
+          "sha256": "6a4215d4a6989a979f8ed622691aae0d965697ff02e4e82c7d01adb4deddab26"
+        },
+        "last_epoch": 6,
+        "mode": "scalar",
+        "parameter_audit": {
+          "path": "seed_69/scalar/parameter_audit.json",
+          "sha256": "e0d66829c3db34f4ed436c2f71f77404bd3468acdf6c317ac3cdd3b9340014c5"
+        },
+        "prior_historical_railway_test_access": true,
+        "run_protocol_sha256": "d4a1ab2b37d2ace89888469f1ae8645758a071eeec371358a04efaafb6ab05d5",
+        "seed": 69,
+        "status": "CLOTHING_FIT_COMPLETE",
+        "stop_reason": "EARLY_STOPPED",
+        "test_evaluated": false,
+        "training_seconds": 232.5088407220319,
+        "validation_seconds": 22.855819871008862
+      },
+      "text": {
+        "best_checkpoint": {
+          "path": "seed_69/text/checkpoints/epoch_003_bc1ad1319002.pt",
+          "sha256": "fb07e4b34d88270a867f75caeb327f020fa202ae12be98d61597ba3df695bd71"
+        },
+        "best_checkpoint_replay": {
+          "path": "seed_69/text/verification/best_replay_ade4a3f8bda1.json",
+          "sha256": "55b289d31033e81cbb644aa8c1576fac46dc1a500cd9d4b3e00fabddf5367b64"
+        },
+        "best_epoch": 3,
+        "best_validation_accuracy": 0.9287396937573617,
+        "best_validation_macro_f1": 0.8847556348065377,
+        "best_validation_predictions": {
+          "path": "seed_69/text/epochs/epoch_003_38e0f70aae90_predictions.csv",
+          "sha256": "0a7d36a3429bd05a069e88526ad085ebd7db83fab038e22576c1f2f514192586"
+        },
+        "classwise": [
+          {
+            "f1": 0.8135593220338984,
+            "label": 0,
+            "precision": 0.7730600292825769,
+            "recall": 0.8585365853658536,
+            "support": 615
+          },
+          {
+            "f1": 0.9559519475791772,
+            "label": 1,
+            "precision": 0.9679321784002949,
+            "recall": 0.944264653002517,
+            "support": 2781
+          }
+        ],
+        "clothing_test_evaluated": false,
+        "completed_at_utc": "2026-12-07T05:16:42.431488+00:00",
+        "confusion_matrix": [
+          [
+            528,
+            87
+          ],
+          [
+            155,
+            2626
+          ]
+        ],
+        "history": {
+          "path": "seed_69/text/history.json",
+          "sha256": "bb72fc9642f0655811df34326e65f7eca08536fde4015f47ffea9eade37a6ce1"
+        },
+        "initialization": {
+          "path": "seed_69/text/initialization.json",
+          "sha256": "15352dc5020d5c14085261f74617225e227481993f7ac147a9d388e7abd00bb3"
+        },
+        "last_checkpoint": {
+          "path": "seed_69/text/checkpoints/epoch_006_b2d9ccdb4992.pt",
+          "sha256": "9038b16c7b1563b67c020aaec372cb5cf71644b07e13dc2389bb802962971f6b"
+        },
+        "last_epoch": 6,
+        "mode": "text",
+        "parameter_audit": {
+          "path": "seed_69/text/parameter_audit.json",
+          "sha256": "c9d672cb67d5ed01ef2c6c5fec6fd0ec3a08312a7f2af08c566489c3eb91f632"
+        },
+        "prior_historical_railway_test_access": true,
+        "run_protocol_sha256": "d4a1ab2b37d2ace89888469f1ae8645758a071eeec371358a04efaafb6ab05d5",
+        "seed": 69,
+        "status": "CLOTHING_FIT_COMPLETE",
+        "stop_reason": "EARLY_STOPPED",
+        "test_evaluated": false,
+        "training_seconds": 186.67840473999968,
+        "validation_seconds": 22.308811814029468
+      },
+      "ungated": {
+        "best_checkpoint": {
+          "path": "seed_69/ungated/checkpoints/epoch_004_26f5079f403b.pt",
+          "sha256": "bb5975d5f13f17161cb5a6c68ac20f13da25148ef864ac9a20b6ff56155bcc23"
+        },
+        "best_checkpoint_replay": {
+          "path": "seed_69/ungated/verification/best_replay_ce3b494834ad.json",
+          "sha256": "bbd6cb4e10288767eb1534f1f6bba8ac0aa896ec9dbfdf111c2539b5945246a9"
+        },
+        "best_epoch": 4,
+        "best_validation_accuracy": 0.931095406360424,
+        "best_validation_macro_f1": 0.8862717305684296,
+        "best_validation_predictions": {
+          "path": "seed_69/ungated/epochs/epoch_004_8956a2c87217_predictions.csv",
+          "sha256": "fd4b86a5e7a0cd70cef8add91fbbf251637b62823167bcdbfbb2efac3e70cb82"
+        },
+        "classwise": [
+          {
+            "f1": 0.814873417721519,
+            "label": 0,
+            "precision": 0.7935285053929122,
+            "recall": 0.8373983739837398,
+            "support": 615
+          },
+          {
+            "f1": 0.9576700434153401,
+            "label": 1,
+            "precision": 0.9635966508918821,
+            "recall": 0.9518158935634664,
+            "support": 2781
+          }
+        ],
+        "clothing_test_evaluated": false,
+        "completed_at_utc": "2026-12-07T05:32:43.031688+00:00",
+        "confusion_matrix": [
+          [
+            515,
+            100
+          ],
+          [
+            134,
+            2647
+          ]
+        ],
+        "history": {
+          "path": "seed_69/ungated/history.json",
+          "sha256": "74b052b585e0de0d176aca509878141c14dad034b8a23bb6c3cc38cb5ae7174c"
+        },
+        "initialization": {
+          "path": "seed_69/ungated/initialization.json",
+          "sha256": "a16d989c16c547bd7989e75c947e2626f7bf4d96fd67113d366782e5d40681b6"
+        },
+        "last_checkpoint": {
+          "path": "seed_69/ungated/checkpoints/epoch_007_2ed90327e086.pt",
+          "sha256": "b71c52f2114ac08839d5d0fb8f8da23538dbfc7940fd28c45234f24dc0ae5956"
+        },
+        "last_epoch": 7,
+        "mode": "ungated",
+        "parameter_audit": {
+          "path": "seed_69/ungated/parameter_audit.json",
+          "sha256": "5ff85fcc3229a715e80511f671dddf67d14d47f0fe7f733696ee7d8471060965"
+        },
+        "prior_historical_railway_test_access": true,
+        "run_protocol_sha256": "d4a1ab2b37d2ace89888469f1ae8645758a071eeec371358a04efaafb6ab05d5",
+        "seed": 69,
+        "status": "CLOTHING_FIT_COMPLETE",
+        "stop_reason": "EARLY_STOPPED",
+        "test_evaluated": false,
+        "training_seconds": 266.9116626830073,
+        "validation_seconds": 26.550356918975012
+      }
+    }
+  },
+  "run_protocol_sha256": "d4a1ab2b37d2ace89888469f1ae8645758a071eeec371358a04efaafb6ab05d5",
+  "test_evaluated": false
+}

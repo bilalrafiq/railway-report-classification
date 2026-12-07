@@ -1,0 +1,58 @@
+{
+  "atol": 1e-06,
+  "changed_classes": 0,
+  "completed_at_utc": "2026-12-07T07:18:59.856812+00:00",
+  "frozen_model": {
+    "path": "classical_baselines/completion.json",
+    "sha256": "9f7e31e43e992dd1eb50700a67d572e03ed3a5179f5bd23d730c01b887ae9e97"
+  },
+  "inference_seconds": 0.0015439639973919839,
+  "maximum_probability_absolute_error": 0.0,
+  "metrics": {
+    "accuracy": 0.818904593639576,
+    "classwise": [
+      {
+        "f1": 0.0,
+        "label": 0,
+        "precision": 0.0,
+        "recall": 0.0,
+        "support": 615
+      },
+      {
+        "f1": 0.9004371053909664,
+        "label": 1,
+        "precision": 0.818904593639576,
+        "recall": 1.0,
+        "support": 2781
+      }
+    ],
+    "confusion_matrix": [
+      [
+        0,
+        615
+      ],
+      [
+        0,
+        2781
+      ]
+    ],
+    "macro_f1": 0.4502185526954832
+  },
+  "metrics_artifact": {
+    "path": "pretest_validation/baseline/majority/generation_0e6ca923db3e_metrics.json",
+    "sha256": "02c3f8f4642c77fc20210d841e1b585cb1bc4e2e5b2dd00f8c9348fcc404ff5f"
+  },
+  "model_key": "baseline/majority",
+  "predictions": {
+    "path": "pretest_validation/baseline/majority/generation_0e6ca923db3e_predictions.csv",
+    "sha256": "757b99c5d366059bf557e13393d6c5df07a9ce3d88c67a72a81e3598ad8258f6"
+  },
+  "rtol": 1e-05,
+  "run_protocol_sha256": "668cb6a802e5ab5ee67a7db47537823c0222f2968c9e391f4d9a7d02c99172bc",
+  "saved_validation_predictions": {
+    "path": "classical_baselines/generation_9af4d0072c4a/majority_predictions.csv",
+    "sha256": "757b99c5d366059bf557e13393d6c5df07a9ce3d88c67a72a81e3598ad8258f6"
+  },
+  "status": "PRETEST_VALIDATION_REPLAY_PASSED",
+  "test_evaluated": false
+}

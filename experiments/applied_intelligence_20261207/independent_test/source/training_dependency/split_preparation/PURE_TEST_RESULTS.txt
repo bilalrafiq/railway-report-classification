@@ -1,0 +1,13 @@
+Synthetic structural test results, 7 December 2026
+15 tests passed under Python 3.12 in the preparation workspace.
+Test command: python -B test_independent_split.py
+Tests cover transitive product/body grouping; changed titles; blank-body separation;
+NFKC/casefold grouping; text-blank exclusion and schema/identity guards;
+input-order-independent group allocation; complete disjoint membership;
+a realistic 1174-component/22642-row/4101-negative synthetic allocation;
+structural failure without restart; explicit leakage rejection;
+training-only age/category preprocessing; unknown/missing IDs;
+zero-variance age; predictor allowlist; audit/CSV/source identity rejection;
+existing-output preservation; and metadata-only review export.
+The actual pinned CSV is not present locally. No actual split, model, GPU work,
+inference, training, model metrics or local binary-task runtime was executed.

@@ -4,6 +4,12 @@ This repository contains the code, incident-cohort definitions, chronological sp
 
 VCF uses a structured representation to attend to narrative tokens and applies a dimension-specific gated correction to concatenated structured and textual summaries. The target is an adapted three-category composite index of reported accident consequences. It is not a validated official severity grade or a prospectively evaluated accident forecast.
 
+## New experiments published 7 December 2026
+
+The [Applied Intelligence experiment record](experiments/applied_intelligence_20261207/README.md) contains the convergence pilot, fifteen-fit railway core, separate cap-20 sensitivity, ten gate ablations, five adapted-attention fits, and the independent review-task audit, split, thirty-fit training and frozen all-model test. Source, protocols, histories, per-epoch predictions, selection/replay records and numerical verification outputs are included.
+
+On the independent grouped test, VCF obtains **88.410% mean macro-F1**, concatenation **88.942%**, and adapted attention **89.158%** across five fitted seeds. The five planned conditional contrasts do not demonstrate a general vector-gating advantage. Later railway comparisons remain post-test development; the independent test is now examined data. See the experiment record for all models, interval definitions, reproduction commands and availability limits. The historical results below are preserved.
+
 ## Study data and chronological partitions
 
 The incident cohort is derived from an archived Federal Railroad Administration (FRA) Form 54 extract. Incident grouping, overlap-bound label checks, and cross-period filtering of recognized repeated narratives yield 114,907 retained incidents.
@@ -20,7 +26,7 @@ The completeness of the available 2025 records is unknown. Cross-period narrativ
 
 Figure files: [vector PDF](figures/cohort_flow.pdf) and [editable TikZ source](figures/source/Figure_1_Cohort.tex).
 
-## Saved test results
+## Historical railway test results
 
 The neural results below are means and sample standard deviations across seeds 62, 63, and 64. Macro-F1 uses the zero-to-one scale.
 
@@ -94,7 +100,7 @@ See [`docs/REPRODUCIBILITY.md`](docs/REPRODUCIBILITY.md) for the full workflow a
 
 [`requirements.txt`](requirements.txt) records the core experiment dependencies. [`environment/pip-freeze.txt`](environment/pip-freeze.txt) contains the collected package list; it is not a complete environment lockfile. PyTorch and the RoBERTa model files require separate setup. The maintained scripts and the structured-model modules are already included under [`src/`](src/), including [`src/original_model/`](src/original_model/).
 
-Fresh training is stochastic and is not required to reproduce the archived scores exactly. Independent checkpoint replay, full training reproduction, comparative runtime measurements, and isolated component-ablation benefits have not been established by the saved-result verification.
+Fresh training is stochastic and is not required to reproduce the archived scores exactly. The original saved-result verification did not establish checkpoint replay or component-ablation benefits. The December experiment record adds reported archived validation replay, fresh controlled comparisons and independent-task replay/test exports. It does not establish full bitwise training reproduction, historical test checkpoint replay, controlled runtime superiority or a general benefit of vector gating.
 
 ## Data snapshot and provenance
 

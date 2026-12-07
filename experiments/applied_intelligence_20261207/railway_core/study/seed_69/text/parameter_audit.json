@@ -1,0 +1,9 @@
+{
+  "gradient_presence_includes_zero_gradients": true,
+  "mode": "text",
+  "optimizer_names_without_gradient": [],
+  "optimizer_parameters": 14307971,
+  "parameters_with_gradient": 14307971,
+  "total_includes_inactive_branches": true,
+  "total_stored_parameters": 125304452
+}

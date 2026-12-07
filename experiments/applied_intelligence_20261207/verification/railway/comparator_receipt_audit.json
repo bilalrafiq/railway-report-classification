@@ -1,0 +1,85 @@
+{
+  "status": "COMPARATOR_METADATA_AND_RECEIPTS_VERIFIED",
+  "study_artifacts_sha256_and_size_verified": 200,
+  "included_source_files_verified": 37,
+  "server_retained_checkpoint_receipts_consistent": 15,
+  "registered_generations": 72,
+  "journaled_pruned_generations": 57,
+  "protected_recovery_generations": 15,
+  "runtime_synthetic_checks_recorded_passed": 12,
+  "resume_synthetic_checks_recorded_passed": 5,
+  "fresh_initialization_parent_matches": 5,
+  "head_rng_restoration_matches": 5,
+  "order_hashes_valid_and_unique": 67,
+  "parent_order_arrays_present_locally": false,
+  "independent_comparison_with_parent_order_arrays_performed": false,
+  "environment": {
+    "backend": {
+      "cuda_device_count": 1,
+      "cuda_matmul_allow_tf32": false,
+      "cudnn_allow_tf32": true,
+      "cudnn_benchmark": false,
+      "cudnn_deterministic": false,
+      "device_name": "NVIDIA GeForce RTX 4090"
+    },
+    "cuda_runtime": "11.8",
+    "free_disk_bytes": 135651188736,
+    "free_gpu_bytes": 14790230016,
+    "packages": {
+      "numpy": "1.24.4",
+      "scikit-learn": "1.3.2",
+      "tokenizers": "0.20.3",
+      "torch": "2.0.0+cu118",
+      "transformers": "4.46.3"
+    },
+    "python": "3.8.20 (default, Oct  3 2024, 15:24:27) \n[GCC 11.2.0]"
+  },
+  "fits": [
+    {
+      "seed": 65,
+      "registered_generations": 16,
+      "retained_receipts": 3,
+      "pruned": 13,
+      "active_parameter_count": 14735620,
+      "sample_order_fingerprints": 15
+    },
+    {
+      "seed": 66,
+      "registered_generations": 14,
+      "retained_receipts": 3,
+      "pruned": 11,
+      "active_parameter_count": 14735620,
+      "sample_order_fingerprints": 13
+    },
+    {
+      "seed": 67,
+      "registered_generations": 15,
+      "retained_receipts": 3,
+      "pruned": 12,
+      "active_parameter_count": 14735620,
+      "sample_order_fingerprints": 14
+    },
+    {
+      "seed": 68,
+      "registered_generations": 13,
+      "retained_receipts": 3,
+      "pruned": 10,
+      "active_parameter_count": 14735620,
+      "sample_order_fingerprints": 12
+    },
+    {
+      "seed": 69,
+      "registered_generations": 14,
+      "retained_receipts": 3,
+      "pruned": 11,
+      "active_parameter_count": 14735620,
+      "sample_order_fingerprints": 13
+    }
+  ],
+  "limitations": [
+    "No checkpoint tensors are included, so retained byte hashes are verified as server receipts, not independently rehashed weights.",
+    "Earlier source data/backbone tensors and parent history arrays are absent; this audit checks their committed identities and source guards, not their bytes or order arrays.",
+    "Gradient presence receipt includes zero gradients; it establishes optimizer wiring as recorded, not gradient magnitude.",
+    "Runtime and resume tests are small synthetic server checks, not proof of bitwise repeated full training."
+  ]
+}
