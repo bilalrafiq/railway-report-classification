@@ -1,0 +1,26 @@
+{
+  "base_stage_receipts": {
+    "concat": {
+      "path": "concat/base_stage.json",
+      "sha256": "22a95ccf47412cfc9805e8358812e6468ead69631e2ba5f2acc1c9f6b4cb7467"
+    },
+    "gated": {
+      "path": "gated/base_stage.json",
+      "sha256": "2cd898fd5d3cc6720677b84f386ee11107160f009f8350b30122e89fc0d7f5d8"
+    },
+    "text": {
+      "path": "text/base_stage.json",
+      "sha256": "b5daa1e96160808447c3332035c5a9227844f051371e1888c43f3f4da1e3e785"
+    }
+  },
+  "decision": {
+    "common_cap": 15,
+    "eligible_modes": [
+      "concat"
+    ],
+    "trigger_modes": [
+      "concat"
+    ]
+  },
+  "run_protocol_sha256": "6a8cc6e054424aea396612c0884b21e97490b39ba4e517c93a8b760cb040d63c"
+}

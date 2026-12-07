@@ -1,0 +1,20 @@
+{
+  "checks": {
+    "active_gradient_presence": true,
+    "all_legacy_fusion_branches_frozen": true,
+    "attention_normalization": true,
+    "finite_loss_and_logits": true,
+    "head_customization_preserves_rng": true,
+    "inactive_legacy_fusion_has_no_gradient": true,
+    "independent_attention_equation": true,
+    "new_head_receives_gradient": true,
+    "repeat_factory_initialization_identical": true,
+    "uniform_attention_is_mean_of_projected_streams": true,
+    "zero_attention_vector_uniform_weights": true,
+    "zero_projections_zero_fused_output": true
+  },
+  "device": "cuda:0",
+  "passed": true,
+  "scope": "Tiny synthetic architecture and fusion operator only; no real narratives, backbone weights, validation scoring or full training",
+  "status": "PUBLISHED_ATTENTION_RUNTIME_SELF_TEST_PASSED"
+}

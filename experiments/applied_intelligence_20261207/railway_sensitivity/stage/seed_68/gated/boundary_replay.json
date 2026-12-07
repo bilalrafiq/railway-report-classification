@@ -1,0 +1,15 @@
+{
+  "all_rng_states_restored_after_validation": true,
+  "changed_classes": 0,
+  "maximum_probability_error": 0.0,
+  "parent_checkpoint": {
+    "path": "seed_68/gated/checkpoints/epoch_015_1f2dc4ca5a41.pt",
+    "scope": "parent",
+    "sha256": "402ba6f04d63ccdfe7331af729b17b70049c011390b051359e9be2b952d96cad"
+  },
+  "replayed_predictions": {
+    "path": "seed_68/gated/boundary_replay_bb4a28ec4e20_predictions.csv",
+    "sha256": "ba6903ef4535d282f624ee5a05bfc13b5a0bdff5e3dfd896d1297bde071372ee"
+  },
+  "validation_seconds": 9.199172052001813
+}

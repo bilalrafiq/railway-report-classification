@@ -1,0 +1,183 @@
+{
+  "raw_rows": 23486,
+  "raw_column_count_including_source_index": 11,
+  "schema": [
+    "",
+    "Clothing ID",
+    "Age",
+    "Title",
+    "Review Text",
+    "Rating",
+    "Recommended IND",
+    "Positive Feedback Count",
+    "Division Name",
+    "Department Name",
+    "Class Name"
+  ],
+  "raw_label_support": {
+    "0": 4172,
+    "1": 19314
+  },
+  "age": {
+    "valid_nonmissing_count": 23486,
+    "missing_count": 0,
+    "invalid_or_outside_1_120_count": 0,
+    "minimum_valid": 18,
+    "maximum_valid": 99
+  },
+  "missing": {
+    "title": 3810,
+    "review_text": 845,
+    "both_text_fields": 844,
+    "clothing_id": 0,
+    "rating": 0,
+    "positive_feedback_count": 0,
+    "categorical": {
+      "Division Name": 14,
+      "Department Name": 14,
+      "Class Name": 14
+    }
+  },
+  "categorical_observed_cardinality": {
+    "Division Name": 3,
+    "Department Name": 6,
+    "Class Name": 20
+  },
+  "candidate_nonblank_text_rows": 22642,
+  "candidate_label_support": {
+    "0": 4101,
+    "1": 18541
+  },
+  "exact_normalized_combined_text": {
+    "normalization": "NFKC, casefold, whitespace collapse separately for Title and Review Text",
+    "nonblank_unique_keys": 22637,
+    "duplicate_groups": 4,
+    "rows_in_duplicate_groups": 9,
+    "conflicting_label_groups": 0,
+    "rows_in_conflicting_label_groups": 0
+  },
+  "exact_normalized_review_body": {
+    "normalization": "NFKC, casefold, whitespace collapse; nonblank Review Text only",
+    "nonblank_unique_keys": 22634,
+    "duplicate_groups": 6,
+    "rows_in_duplicate_groups": 13,
+    "conflicting_label_groups": 0,
+    "rows_in_conflicting_label_groups": 0,
+    "body_duplicate_groups_with_different_titles": 2,
+    "rows_in_body_duplicate_groups_with_different_titles": 4
+  },
+  "candidate_product_and_duplicate_components": {
+    "rule": "Union candidate rows sharing nonmissing Clothing ID or identical nonblank normalized (Title, Review Text); take connected components",
+    "product_groups": 1179,
+    "components": 1175,
+    "largest_component_rows": 987,
+    "largest_component_fraction": 0.04359155551629715,
+    "ten_largest_component_sizes": [
+      987,
+      778,
+      735,
+      561,
+      519,
+      512,
+      471,
+      437,
+      414,
+      348
+    ],
+    "components_containing_each_class": {
+      "0": 510,
+      "1": 1077
+    },
+    "components_with_both_labels": 412,
+    "minimum_three_class_supporting_components_for_three_way_split": true,
+    "giant_component_above_70_percent": false,
+    "unsplit_components_block_70_15_15_candidate_by_size": false,
+    "both_class_three_way_split_blocked_by_group_support": false,
+    "feasibility_status": "CANDIDATE_COMPONENTS_ONLY; allocation feasibility not established",
+    "no_allocation_or_split_has_been_created": true,
+    "candidate_70_15_15_is_feasibility_reference_only_not_frozen_split": true
+  },
+  "candidate_product_and_body_components": {
+    "rule": "Union candidate rows sharing nonmissing Clothing ID or identical nonblank normalized Review Text; title-only rows have product edges only; take connected components",
+    "product_groups": 1179,
+    "components": 1174,
+    "largest_component_rows": 987,
+    "largest_component_fraction": 0.04359155551629715,
+    "ten_largest_component_sizes": [
+      987,
+      778,
+      735,
+      570,
+      561,
+      512,
+      471,
+      437,
+      414,
+      348
+    ],
+    "components_containing_each_class": {
+      "0": 509,
+      "1": 1076
+    },
+    "components_with_both_labels": 411,
+    "minimum_three_class_supporting_components_for_three_way_split": true,
+    "giant_component_above_70_percent": false,
+    "unsplit_components_block_70_15_15_candidate_by_size": false,
+    "both_class_three_way_split_blocked_by_group_support": false,
+    "feasibility_status": "CANDIDATE_COMPONENTS_ONLY; allocation feasibility not established",
+    "no_allocation_or_split_has_been_created": true,
+    "candidate_70_15_15_is_feasibility_reference_only_not_frozen_split": true
+  },
+  "task": {
+    "target": "Recommended IND",
+    "classes": {
+      "0": "not recommended",
+      "1": "recommended"
+    },
+    "proposed_text_fields": [
+      "Title",
+      "Review Text"
+    ],
+    "proposed_numeric_fields": [
+      "Age"
+    ],
+    "proposed_categorical_fields": [
+      "Division Name",
+      "Department Name",
+      "Class Name"
+    ],
+    "excluded_predictor_fields": {
+      "Rating": "Concurrent rating/outcome proxy; excluded from recommendation predictors",
+      "Positive Feedback Count": "Other customers' post-review response; excluded",
+      "Clothing ID": "Product grouping identifier only, excluded from predictors",
+      "source_index": "Identity/provenance only, excluded from predictors"
+    },
+    "evaluation_role": "Independent product-grouped text-plus-tabular classification candidate; no timestamps, not temporal or railway safety validation",
+    "future_processing": "Fit imputation, scaling and category vocabularies on training rows only after a frozen split is recorded in code"
+  },
+  "unicode_database_version": "12.1.0",
+  "splits_created": false,
+  "training_performed": false,
+  "model_inference_performed": false,
+  "test_metrics_examined": false,
+  "status": "DEVELOPMENT_DATASET_NOT_YET_TRAINED",
+  "snapshot": {
+    "size_bytes": 8483448,
+    "git_blob_sha1": "fbc03e5353458fd51f9eae90a2d0eb6ec8d2418f",
+    "sha256": "bd93cc515747ad1f87b8bc863c9e40da758509e6db6506a96d06976e61e36ee0",
+    "path": "private_inputs/womens_clothing_reviews.csv"
+  },
+  "source": {
+    "repository": "georgian-io/Multimodal-Toolkit",
+    "commit": "a9df7291491b9fbcfd2c578eab73390a15868f75",
+    "path": "datasets/Womens_Clothing_E-Commerce_Reviews/Womens Clothing E-Commerce Reviews.csv",
+    "download_url": "https://raw.githubusercontent.com/georgian-io/Multimodal-Toolkit/a9df7291491b9fbcfd2c578eab73390a15868f75/datasets/Womens_Clothing_E-Commerce_Reviews/Womens%20Clothing%20E-Commerce%20Reviews.csv",
+    "upstream_dataset_url": "https://www.kaggle.com/datasets/nicapotato/womens-ecommerce-clothing-reviews",
+    "upstream_license_metadata": "CC0: Public Domain, as advertised by the Kaggle uploader; original commercial source is anonymous",
+    "mirror_role": "CSV copy distributed in the Gu and Budhkar comparator authors' repository; pinned mirror identity, not a byte comparison against a separately downloaded Kaggle archive",
+    "software_license_separate": "The repository's Apache-2.0 software license does not replace dataset terms"
+  },
+  "script_sha256": "4a1a9ef678416c1454421a8d943507f53ced4f5fc4cabcb459e6531209adbfe5",
+  "python": "3.8.20 (default, Oct  3 2024, 15:24:27) \n[GCC 11.2.0]",
+  "audited_at_utc": "2026-12-06T15:50:23.380761+00:00"
+}

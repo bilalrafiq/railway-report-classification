@@ -1,0 +1,14 @@
+{
+  "changed_classes": 0,
+  "checkpoint": {
+    "path": "seed_68/gated/checkpoints/epoch_016_ba61f167bc3e.pt",
+    "scope": "stage",
+    "sha256": "741df1c3127b77668b0cb653e813c685d2b0c3526b42f1ab712e66cef51aeb3e"
+  },
+  "maximum_probability_error": 0.0,
+  "replayed_predictions": {
+    "path": "seed_68/gated/selected_replay_a19036d80e58_predictions.csv",
+    "sha256": "0f2862a8de5ec7e7c1c6aa183cd95caa080e2e6e21ee719767c699a408063110"
+  },
+  "validation_seconds": 10.473869872999785
+}

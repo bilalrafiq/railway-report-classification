@@ -1,0 +1,62 @@
+{
+  "atol": 1e-06,
+  "changed_classes": 0,
+  "checkpoint": {
+    "path": "seed_67/published_attention/checkpoints/epoch_002_4fde3a9d7de9.pt",
+    "sha256": "2e4b68f72558d2f1258080dd8ad6bfad5484ee7b15a60687783c81734f872f32"
+  },
+  "completed_at_utc": "2026-12-07T07:17:34.644649+00:00",
+  "frozen_model": {
+    "path": "seed_67/published_attention/checkpoints/epoch_002_4fde3a9d7de9.pt",
+    "sha256": "2e4b68f72558d2f1258080dd8ad6bfad5484ee7b15a60687783c81734f872f32"
+  },
+  "inference_seconds": 3.7533047900069505,
+  "maximum_probability_absolute_error": 0.0,
+  "metrics": {
+    "accuracy": 0.9275618374558304,
+    "classwise": [
+      {
+        "f1": 0.8110599078341014,
+        "label": 0,
+        "precision": 0.7685589519650655,
+        "recall": 0.8585365853658536,
+        "support": 615
+      },
+      {
+        "f1": 0.9551912568306011,
+        "label": 1,
+        "precision": 0.9678848283499446,
+        "recall": 0.9428263214670982,
+        "support": 2781
+      }
+    ],
+    "confusion_matrix": [
+      [
+        528,
+        87
+      ],
+      [
+        159,
+        2622
+      ]
+    ],
+    "macro_f1": 0.8831255823323513
+  },
+  "metrics_artifact": {
+    "path": "pretest_validation/seed_67/published_attention/generation_25fce4215b9a_metrics.json",
+    "sha256": "d1e032ca670c19c7db772d801c1bc48c6750e81a4ecb6416067ef2aa0eeab623"
+  },
+  "model_key": "seed_67/published_attention",
+  "predictions": {
+    "path": "pretest_validation/seed_67/published_attention/generation_25fce4215b9a_predictions.csv",
+    "sha256": "8882e437a936c413bb89b77dac3707ffedec57a6a61afff16ffa45b5ca329f03"
+  },
+  "rtol": 1e-05,
+  "run_protocol_sha256": "668cb6a802e5ab5ee67a7db47537823c0222f2968c9e391f4d9a7d02c99172bc",
+  "saved_validation_predictions": {
+    "path": "seed_67/published_attention/epochs/epoch_002_02e40ba86931_predictions.csv",
+    "sha256": "8882e437a936c413bb89b77dac3707ffedec57a6a61afff16ffa45b5ca329f03"
+  },
+  "status": "PRETEST_VALIDATION_REPLAY_PASSED",
+  "test_evaluated": false
+}

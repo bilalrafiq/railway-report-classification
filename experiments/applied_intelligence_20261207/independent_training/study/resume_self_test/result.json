@@ -1,0 +1,26 @@
+{
+  "actual_dataset_used": false,
+  "checkpoint": {
+    "path": "resume_self_test/tinyboundary.pt",
+    "sha256": "2e7a9e7a962c68a2c0b8bf43024a6897f25d7d416d0ad01e6876053e684704c7"
+  },
+  "checks": {
+    "all_global_rng_states": true,
+    "loss_and_random_trace": true,
+    "model": true,
+    "optimizer": true,
+    "training_generator_state": true,
+    "training_sample_order": true,
+    "validation_generator_state": true,
+    "validation_generator_was_consumed": true,
+    "validation_sample_order": true
+  },
+  "global_rng_preserved": true,
+  "model_performance_scoring": false,
+  "output_classes": 2,
+  "passed": true,
+  "private_loader_generators": 2,
+  "run_protocol_sha256": "d4a1ab2b37d2ace89888469f1ae8645758a071eeec371358a04efaafb6ab05d5",
+  "scope": "Small CPU binary dropout/AdamW serialization/restart check with both loader generators and all global RNGs; not full-training bitwise reproducibility.",
+  "status": "INDEPENDENT_RESUME_SELF_TEST_PASSED"
+}

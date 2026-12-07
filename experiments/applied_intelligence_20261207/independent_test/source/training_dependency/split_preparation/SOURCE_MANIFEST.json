@@ -1,0 +1,42 @@
+{
+  "format_version": 1,
+  "self_excluded": "SOURCE_MANIFEST.json",
+  "files": {
+    "ACCEPTED_DATA_AUDIT.json": {
+      "sha256": "b8152f942ac5e90a447483ef558b013cb2f46813ab30722e82a9444876088e33",
+      "size_bytes": 6679
+    },
+    "LOCAL_CHECKS.json": {
+      "sha256": "b751911db13c12625fc1ecd84507370d59fcbf5b6766e538dfa860f79944d843",
+      "size_bytes": 1151
+    },
+    "PURE_TEST_RESULTS.txt": {
+      "sha256": "7434bd5504918d02a64e0ed196bce18068b96a40296395d32f1f51e0cebf99d2",
+      "size_bytes": 893
+    },
+    "SPLIT_GUIDE.md": {
+      "sha256": "450528236729e77940937ca2da0592bf17c07b5e56d606cbd043dda08a499e41",
+      "size_bytes": 6944
+    },
+    "SPLIT_PROTOCOL.json": {
+      "sha256": "4f40258301494a050a969edadb99245fd9770095bd4956d602daecb60689cd68",
+      "size_bytes": 4886
+    },
+    "dependencies/railway_independent_data_audit_20261206.py": {
+      "sha256": "4a1a9ef678416c1454421a8d943507f53ced4f5fc4cabcb459e6531209adbfe5",
+      "size_bytes": 16972
+    },
+    "railway_prepare_independent_split_20261207.py": {
+      "sha256": "1be692eeb6fc0c489baeecfa46a020a59187c7d62f13ef9091df4c4d8b7e112c",
+      "size_bytes": 16154
+    },
+    "split_support.py": {
+      "sha256": "e866c8cefe48b083e6d6e93606300f35b94ac1576e801dc3bad623b5d83fac86",
+      "size_bytes": 10037
+    },
+    "test_independent_split.py": {
+      "sha256": "310a04137d619c2fc48563f4f4a2a503ac99279951f06a96013e5e24c495c198",
+      "size_bytes": 14487
+    }
+  }
+}

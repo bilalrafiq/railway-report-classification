@@ -1,0 +1,83 @@
+{
+  "artifacts": {
+    "actual_predictions": {
+      "path": "gate_audit/v1_seed_69/755de5d2738f_actual_predictions.csv",
+      "sha256": "8366a8ecc88a10ccd31ab07c6f7e1fd9def510ec892db6107613315b1c816252"
+    },
+    "correction_disabled_predictions": {
+      "path": "gate_audit/v1_seed_69/755de5d2738f_correction_disabled_predictions.csv",
+      "sha256": "93817a3e442a59ff82e7c0241f520270a1b43784176d8944c67d6ba781fcbe26"
+    },
+    "diagnostic_summary": {
+      "path": "gate_audit/v1_seed_69/755de5d2738f_diagnostics.json",
+      "sha256": "53867f3b6ebb7c87fb461c9e46b6e1e678c2276537da4b53fed5e5d18c502a39"
+    },
+    "row_diagnostics": {
+      "path": "gate_audit/v1_seed_69/755de5d2738f_gate_rows.csv",
+      "sha256": "ceb7e871af1d8cc596b3d92bb7cbb5407b1a3e2d8c8fc9dbd71abb7593d6af4b"
+    }
+  },
+  "checkpoint": {
+    "path": "seed_69/gated/checkpoints/epoch_004_8a22e52c09c2.pt",
+    "scope": "parent",
+    "sha256": "0a1ccde33e56fe6d13b4f05809538674ac738d3c3595e75caab6cd3d29aadb1e"
+  },
+  "gate_mean": 0.10645287289120775,
+  "label": "v1_seed_69",
+  "median_relative_correction_l2": 0.7254492893168323,
+  "metrics": {
+    "actual": {
+      "accuracy": 0.824983839689722,
+      "confusion_matrix": [
+        [
+          2261,
+          274,
+          21
+        ],
+        [
+          473,
+          1959,
+          79
+        ],
+        [
+          49,
+          187,
+          885
+        ]
+      ],
+      "macro_f1": 0.8273319754606109
+    },
+    "actual_minus_disabled_macro_f1": 0.002744387895026845,
+    "correction_disabled": {
+      "accuracy": 0.8206205559146735,
+      "confusion_matrix": [
+        [
+          2139,
+          388,
+          29
+        ],
+        [
+          387,
+          2056,
+          68
+        ],
+        [
+          39,
+          199,
+          883
+        ]
+      ],
+      "macro_f1": 0.824587587565584
+    },
+    "predictions_changed_when_correction_disabled": 256
+  },
+  "replay_changed_classes": 0,
+  "replay_maximum_probability_error": 0.0,
+  "run_protocol_sha256": "8946772695ca8fe5c68ec24172b144620871f045887db7609826b662b2392fc4",
+  "seed": 69,
+  "selected_epoch": 4,
+  "selected_predictions_sha256": "8366a8ecc88a10ccd31ab07c6f7e1fd9def510ec892db6107613315b1c816252",
+  "status": "GATE_AUDIT_COMPLETE",
+  "test_evaluated": false,
+  "training_performed": false
+}

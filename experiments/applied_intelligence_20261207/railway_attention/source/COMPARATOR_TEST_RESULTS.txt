@@ -1,0 +1,15 @@
+test_aggregate_keeps_five_designated_seeds (__main__.PolicyTests.test_aggregate_keeps_five_designated_seeds) ... ok
+test_fixed_twenty_cap_has_no_extension (__main__.PolicyTests.test_fixed_twenty_cap_has_no_extension) ... ok
+test_minimum_five_ties_and_preserved_earliest_best (__main__.PolicyTests.test_minimum_five_ties_and_preserved_earliest_best) ... ok
+test_snapshot_cannot_change_seed_cap_or_control (__main__.PolicyTests.test_snapshot_cannot_change_seed_cap_or_control) ... ok
+test_complete_record_recomputes_metrics_and_protected_checkpoints (__main__.RecordAndExportTests.test_complete_record_recomputes_metrics_and_protected_checkpoints) ... ok
+test_five_fit_export_checks_twenty_five_epochs_and_excludes_tensors (__main__.RecordAndExportTests.test_five_fit_export_checks_twenty_five_epochs_and_excludes_tensors) ... ok
+test_rehashed_false_epoch_metrics_are_rejected (__main__.RecordAndExportTests.test_rehashed_false_epoch_metrics_are_rejected) ... ok
+test_rehashed_false_replay_error_is_rejected (__main__.RecordAndExportTests.test_rehashed_false_replay_error_is_rejected) ... ok
+test_sample_orders_must_match_recorded_reference (__main__.RecordAndExportTests.test_sample_orders_must_match_recorded_reference) ... ok
+test_unexplained_missing_checkpoint_is_rejected (__main__.RecordAndExportTests.test_unexplained_missing_checkpoint_is_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 3.191s
+
+OK

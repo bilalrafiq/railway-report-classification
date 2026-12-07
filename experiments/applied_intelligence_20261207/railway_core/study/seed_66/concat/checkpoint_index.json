@@ -1,0 +1,55 @@
+{
+  "created": [
+    {
+      "path": "seed_66/concat/checkpoints/epoch_000_edd3069c93f0.pt",
+      "sha256": "5ccb1549d8fd9db3b0a9811d7968d5102822d1ba4428a0f780db1711a6eb98b0",
+      "size_bytes": 501342127
+    },
+    {
+      "path": "seed_66/concat/checkpoints/epoch_001_00f9b268e0e2.pt",
+      "sha256": "0debaedc164fe702d94aab09dd3cfcee901dd392aea3d20d4f51d9d1a72ffc5d",
+      "size_bytes": 618769847
+    },
+    {
+      "path": "seed_66/concat/checkpoints/epoch_002_9ac3657eeedd.pt",
+      "sha256": "2eb5b83a870487043aa60d6c0dece4eb02e0d76e5b88f03fa7220b32b5a67cc1",
+      "size_bytes": 618770295
+    },
+    {
+      "path": "seed_66/concat/checkpoints/epoch_003_a8f4ecb6ab40.pt",
+      "sha256": "4a06ed30b9611e49396075a5fc7584d4e296766016a073437848cd84a0186ddf",
+      "size_bytes": 618770743
+    },
+    {
+      "path": "seed_66/concat/checkpoints/epoch_004_1067708e98db.pt",
+      "sha256": "bf87d690dfd320f4ec6c8c0549a471c0d55d979b311bcf490224876ad7f0c8a4",
+      "size_bytes": 618771191
+    },
+    {
+      "path": "seed_66/concat/checkpoints/epoch_005_86526ccee98f.pt",
+      "sha256": "75990959ea7c7061970ea6616374b498eb8fa2f84c83b1f76e50edb17d22f9a5",
+      "size_bytes": 618771639
+    },
+    {
+      "path": "seed_66/concat/checkpoints/epoch_006_0ae9ef90bbbf.pt",
+      "sha256": "ee8ea6f7b91c527b011611876d8fc9fe5546917d06537ebfc098ead8b5996002",
+      "size_bytes": 618772087
+    },
+    {
+      "path": "seed_66/concat/checkpoints/epoch_007_0ff6bb6b4d58.pt",
+      "sha256": "a0e4e7e1ae97565b7b3bdd4f8b4a6a7c28d67bb7785a5aab10b3b05fa7091365",
+      "size_bytes": 618772535
+    },
+    {
+      "path": "seed_66/concat/checkpoints/epoch_008_bc8fdb7cac46.pt",
+      "sha256": "908f8682d8af5761885db56c60d67781291bd46d2a98ca343a6a7836b3b2c672",
+      "size_bytes": 618772983
+    },
+    {
+      "path": "seed_66/concat/checkpoints/epoch_009_75205c35c49e.pt",
+      "sha256": "fd2162bc1f8034eda7ee4444bb16d21c4fb5c44774c4b3aaaf1b98bad57c6119",
+      "size_bytes": 618773431
+    }
+  ],
+  "format_version": 1
+}

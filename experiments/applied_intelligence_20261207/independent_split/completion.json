@@ -1,0 +1,32 @@
+{
+  "inputs_unchanged": true,
+  "model_inference_performed": false,
+  "private_artifacts": {
+    "private_data/processor.json": {
+      "sha256": "7c414eb3f0be0c9659524735f3d733d9f542cb77996abcb0daba34c2faae2fca",
+      "size_bytes": 1750
+    },
+    "private_data/split_manifest.csv": {
+      "sha256": "7e22a4502c3892b8be1a700c3ccd32924f79332527fbba725c5f32fd077d7177",
+      "size_bytes": 1939420
+    },
+    "private_data/test.jsonl": {
+      "sha256": "3f6f4c85a37801ec5a82fdaedc466e0e9196c8c72e55f0f68b394a107bae9f00",
+      "size_bytes": 1695073
+    },
+    "private_data/train.jsonl": {
+      "sha256": "605db8e8a2a53d848e32ea1d51da96ebf80a99c291f0aa82ce664c2c37f49252",
+      "size_bytes": 7934902
+    },
+    "private_data/validation.jsonl": {
+      "sha256": "c1802c20260dd416cb5286449364845ffc82ee02eef3cbbd0a656147d675d901",
+      "size_bytes": 1719669
+    }
+  },
+  "run_protocol_sha256": "c0b3b3afb4823f54f184094e52f4bb9af1c563348d32f794729d993a00e1f407",
+  "source_unchanged": true,
+  "split_summary_sha256": "7d45a96f704165b5828144909ef82f54266c33180f55627f34dc485597e9df66",
+  "status": "INDEPENDENT_GROUPED_SPLIT_PREPARED_NO_MODELS",
+  "test_metrics_examined": false,
+  "training_performed": false
+}

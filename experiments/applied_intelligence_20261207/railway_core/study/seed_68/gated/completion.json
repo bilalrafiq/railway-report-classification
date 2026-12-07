@@ -1,0 +1,83 @@
+{
+  "best_checkpoint": {
+    "path": "seed_68/gated/checkpoints/epoch_014_6b731aff891e.pt",
+    "sha256": "a095982c72471cb749d0f128921f47da7b86661778aae99a7a242e375d9d6307"
+  },
+  "best_checkpoint_replay": {
+    "path": "seed_68/gated/verification/best_replay_6e7b59228523.json",
+    "sha256": "2d282d9326a9aa2abff3f7ac31ae502a5b77e0bca306edce95824007c8771671"
+  },
+  "best_epoch": 14,
+  "best_validation_accuracy": 0.8282159017453136,
+  "best_validation_macro_f1": 0.8307168090032131,
+  "best_validation_predictions": {
+    "path": "seed_68/gated/epochs/epoch_014_3dd6950c08ba_predictions.csv",
+    "sha256": "b14236df1c97d97c8b7c5db1e73bd4f352a0a4c9217230272ebd0e8d9775d123"
+  },
+  "classwise": [
+    {
+      "f1": 0.8484963117079629,
+      "label": 0,
+      "precision": 0.8213108751373124,
+      "recall": 0.8775430359937402,
+      "support": 2556
+    },
+    {
+      "f1": 0.8006392329204954,
+      "label": 1,
+      "precision": 0.8032064128256513,
+      "recall": 0.7980884109916367,
+      "support": 2511
+    },
+    {
+      "f1": 0.8430148823811809,
+      "label": 2,
+      "precision": 0.9126819126819127,
+      "recall": 0.7832292595896521,
+      "support": 1121
+    }
+  ],
+  "completed_at_utc": "2026-12-04T10:12:38.147500+00:00",
+  "confusion_matrix": [
+    [
+      2243,
+      296,
+      17
+    ],
+    [
+      440,
+      2004,
+      67
+    ],
+    [
+      48,
+      195,
+      878
+    ]
+  ],
+  "history": {
+    "path": "seed_68/gated/history.json",
+    "sha256": "d8b53a7cc4235f4a78d9f8b12ddc2ed309b9d825773f8d6e4fda2f01bc37ab4d"
+  },
+  "initialization": {
+    "path": "seed_68/initialization.json",
+    "sha256": "d2eb9704120fb55627b75021ab6be026bba94dfb526d24362eb3f31cb8278620"
+  },
+  "last_checkpoint": {
+    "path": "seed_68/gated/checkpoints/epoch_015_1f2dc4ca5a41.pt",
+    "sha256": "402ba6f04d63ccdfe7331af729b17b70049c011390b051359e9be2b952d96cad"
+  },
+  "last_epoch": 15,
+  "mode": "gated",
+  "parameter_audit": {
+    "path": "seed_68/gated/parameter_audit.json",
+    "sha256": "96f16137db0b62cd11969d9e22abb2b7281b36f3dc4463f014d8914e2b1e964c"
+  },
+  "run_protocol_sha256": "14bc43f482e3e23cd92f1b3be49001711d9c93bd6259b009ce83c8f91803da14",
+  "seed": 68,
+  "status": "CORE_FIT_COMPLETE",
+  "stop_reason": "CAP_REACHED",
+  "test_evaluated": false,
+  "training_seconds": 3708.9767778117675,
+  "validation_seconds": 132.67616523080505
+}

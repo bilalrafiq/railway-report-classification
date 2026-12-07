@@ -1,0 +1,26 @@
+{
+  "keep": [
+    "seed_68/concat/checkpoints/epoch_002_5fe255c35fb7.pt",
+    "seed_68/concat/checkpoints/epoch_004_2d8bd7a6ae8d.pt",
+    "seed_68/concat/checkpoints/epoch_005_58a18ca383bb.pt"
+  ],
+  "run_protocol_sha256": "d4a1ab2b37d2ace89888469f1ae8645758a071eeec371358a04efaafb6ab05d5",
+  "status": "COMPLETE",
+  "targets": [
+    {
+      "path": "seed_68/concat/checkpoints/epoch_000_2c511451ffd4.pt",
+      "sha256": "605839090b83e15a23c3598ee874414b63b2164b5d5553d9b12aff7439e6d586",
+      "size_bytes": 501308417
+    },
+    {
+      "path": "seed_68/concat/checkpoints/epoch_001_4ca781474df1.pt",
+      "sha256": "f567b3c207d325753f83ece7d51c12ca50044b629039c918e609d383d05c06e0",
+      "size_bytes": 618657349
+    },
+    {
+      "path": "seed_68/concat/checkpoints/epoch_003_2691e2608061.pt",
+      "sha256": "3828e38c7077743898438cec3f3483448175a2cab849d80b5565aa0f1a9f8a99",
+      "size_bytes": 618658373
+    }
+  ]
+}

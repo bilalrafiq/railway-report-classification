@@ -1,0 +1,8 @@
+{
+  "raw_narratives_included": false,
+  "dataset_csv_included": false,
+  "model_files_included": false,
+  "audit_sha256": "b8152f942ac5e90a447483ef558b013cb2f46813ab30722e82a9444876088e33",
+  "source_sha256": "4a1a9ef678416c1454421a8d943507f53ced4f5fc4cabcb459e6531209adbfe5",
+  "status": "INDEPENDENT_DATA_AUDIT_REVIEW_EXPORTED"
+}

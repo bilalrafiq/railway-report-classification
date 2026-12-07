@@ -1,0 +1,223 @@
+{
+  "source": "archived validation histories; no new training",
+  "runs": [
+    {
+      "seed": 62,
+      "mode": "text",
+      "validation_f1": [
+        0.7989660213217307,
+        0.8106762176312824,
+        0.809339593563133,
+        0.8231474332588151,
+        0.8265988170876888
+      ],
+      "training_loss": [
+        0.6848829210358266,
+        0.614490653531787,
+        0.595602575178234,
+        0.5868052683895649,
+        0.5800511119765526
+      ],
+      "best_epoch": 5,
+      "last_step_difference_pp": 0.34513838288736665,
+      "source_file": "github_audit_20261124/repository/results/neural_seed62/text_history.json",
+      "source_sha256": "e72565ea48dac91127588ed17a3e27e159d23b48479508f824a4dfa300d03b7c"
+    },
+    {
+      "seed": 62,
+      "mode": "concat",
+      "validation_f1": [
+        0.8123738039602499,
+        0.8207344010635955,
+        0.8188330967338034,
+        0.8194981236946846,
+        0.8244592085896113
+      ],
+      "training_loss": [
+        0.6586117582421209,
+        0.5956564410567609,
+        0.5789872451326146,
+        0.5669848910083172,
+        0.5611178424429774
+      ],
+      "best_epoch": 5,
+      "last_step_difference_pp": 0.49610848949267483,
+      "source_file": "github_audit_20261124/repository/results/neural_seed62/concat_history.json",
+      "source_sha256": "cd02d66073d5c3ff42b339c5bbbd93ce9c399586a1a6a099fadc0f1523cd40b6"
+    },
+    {
+      "seed": 62,
+      "mode": "gated",
+      "validation_f1": [
+        0.8074855645814778,
+        0.8174875420361024,
+        0.8195969870423977,
+        0.8216504279764645,
+        0.8235470465801518
+      ],
+      "training_loss": [
+        0.6577968109014695,
+        0.5962551193537156,
+        0.5768703955302479,
+        0.5671942743803455,
+        0.5578825076971647
+      ],
+      "best_epoch": 5,
+      "last_step_difference_pp": 0.18966186036872834,
+      "source_file": "github_audit_20261124/repository/results/neural_seed62/gated_history.json",
+      "source_sha256": "d338d236657f52a6c4abf074afeb584e33629677931875174087a1a60fd91d80"
+    },
+    {
+      "seed": 63,
+      "mode": "text",
+      "validation_f1": [
+        0.8051063617433174,
+        0.7984443622437586,
+        0.8123413785000085,
+        0.8172205280464789,
+        0.8209543382409326
+      ],
+      "training_loss": [
+        0.6870625267237016,
+        0.6186574601981862,
+        0.6042465452641813,
+        0.5994248827929071,
+        0.5874975553025233
+      ],
+      "best_epoch": 5,
+      "last_step_difference_pp": 0.3733810194453624,
+      "source_file": "github_audit_20261124/repository/results/neural_repeats/neural_repeat_v10_20261115_170240/seed_63/text_history.json",
+      "source_sha256": "82aa0447fedcf794d10268f42953df5fed3d5a138e1121fbe190d3a98f111603"
+    },
+    {
+      "seed": 63,
+      "mode": "concat",
+      "validation_f1": [
+        0.7998527061493214,
+        0.8125841710938965,
+        0.8016986949624104,
+        0.817252944154422,
+        0.8218792686249742
+      ],
+      "training_loss": [
+        0.6655987423628026,
+        0.6041974712539233,
+        0.5904020785671338,
+        0.5797593205531655,
+        0.5737371860523155
+      ],
+      "best_epoch": 5,
+      "last_step_difference_pp": 0.46263244705522233,
+      "source_file": "github_audit_20261124/repository/results/neural_repeats/neural_repeat_v10_20261115_170240/seed_63/concat_history.json",
+      "source_sha256": "c55d4a315c359ef2954e7ea2747699aa410586f4749398119ee7502fb3107566"
+    },
+    {
+      "seed": 63,
+      "mode": "gated",
+      "validation_f1": [
+        0.7972948211796845,
+        0.8071165491565274,
+        0.8117363572367656,
+        0.8193735004686528,
+        0.8208914703058787
+      ],
+      "training_loss": [
+        0.665210036308369,
+        0.6034417690291546,
+        0.5841835670148976,
+        0.5735226387453269,
+        0.5646443520432565
+      ],
+      "best_epoch": 5,
+      "last_step_difference_pp": 0.1517969837225963,
+      "source_file": "github_audit_20261124/repository/results/neural_repeats/neural_repeat_v10_20261115_170240/seed_63/gated_history.json",
+      "source_sha256": "3598785b345af7ecb1219311920c548a268454baaf1f10e64f66921a6035c754"
+    },
+    {
+      "seed": 64,
+      "mode": "text",
+      "validation_f1": [
+        0.7978738356150337,
+        0.8001838674221317,
+        0.8189653976340573,
+        0.8177050944454493,
+        0.8219310362187988
+      ],
+      "training_loss": [
+        0.6828017318094874,
+        0.616421027886386,
+        0.5975461188913739,
+        0.5850448014626349,
+        0.5800854682411342
+      ],
+      "best_epoch": 5,
+      "last_step_difference_pp": 0.4225941773349562,
+      "source_file": "github_audit_20261124/repository/results/neural_repeats/neural_repeat_v10_20261115_170240/seed_64/text_history.json",
+      "source_sha256": "b2c5cba6e68c6a807d032f8ffde26520dd2dc7a46d3c1df62776a7127211c52c"
+    },
+    {
+      "seed": 64,
+      "mode": "concat",
+      "validation_f1": [
+        0.8120822777024089,
+        0.8039188980607096,
+        0.8161382576615489,
+        0.8186067391386125,
+        0.8155730095539978
+      ],
+      "training_loss": [
+        0.6637234660886198,
+        0.5983629061405987,
+        0.583690289841187,
+        0.5750192979824523,
+        0.5683220266899505
+      ],
+      "best_epoch": 4,
+      "last_step_difference_pp": -0.3033729584614675,
+      "source_file": "github_audit_20261124/repository/results/neural_repeats/neural_repeat_v10_20261115_170240/seed_64/concat_history.json",
+      "source_sha256": "f07a60a24096117faa5dcc5e7dd4d8bfc74d99cc3242dadee29cada70476cb3a"
+    },
+    {
+      "seed": 64,
+      "mode": "gated",
+      "validation_f1": [
+        0.8043984961354994,
+        0.8074568722639371,
+        0.8167419099812053,
+        0.8231075350024333,
+        0.8194269086500053
+      ],
+      "training_loss": [
+        0.6644734307779523,
+        0.5972173051728067,
+        0.5798261417149912,
+        0.569145631867785,
+        0.5615581553395765
+      ],
+      "best_epoch": 4,
+      "last_step_difference_pp": -0.36806263524279403,
+      "source_file": "github_audit_20261124/repository/results/neural_repeats/neural_repeat_v10_20261115_170240/seed_64/gated_history.json",
+      "source_sha256": "9420e8e137981c011906dfd87e011cda429266d0a8c467731e5adaa0b96c6e37"
+    }
+  ],
+  "means": {
+    "text": {
+      "mean_epoch4_f1": 0.8193576852502478,
+      "mean_epoch5_f1": 0.8231613971824734,
+      "mean_selected_checkpoint_f1": 0.8231613971824734,
+      "epoch4_to5_difference_pp": 0.38037119322256174
+    },
+    "concat": {
+      "mean_epoch4_f1": 0.8184526023292397,
+      "mean_epoch5_f1": 0.8206371622561944,
+      "mean_selected_checkpoint_f1": 0.8216484054510659,
+      "epoch4_to5_difference_pp": 0.21845599269547655
+    },
+    "gated": {
+      "mean_epoch4_f1": 0.8213771544825169,
+      "mean_epoch5_f1": 0.8212884751786786,
+      "mean_selected_checkpoint_f1": 0.8225153506294879,
+      "epoch4_to5_difference_pp": -0.008867930383823127
+    }
+  }
+}

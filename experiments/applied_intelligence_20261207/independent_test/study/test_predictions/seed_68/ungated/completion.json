@@ -1,0 +1,51 @@
+{
+  "completed_at_utc": "2026-12-07T07:21:34.784086+00:00",
+  "frozen_model": {
+    "path": "seed_68/ungated/checkpoints/epoch_001_6a06c58d8314.pt",
+    "sha256": "ceb45b26439bd0a3b80e94dc541864f00dea0fa4c6c9ac904490062cb0805f0d"
+  },
+  "inference_seconds": 3.7266457959776744,
+  "metrics": {
+    "accuracy": 0.9308009422850412,
+    "classwise": [
+      {
+        "f1": 0.8090982940698619,
+        "label": 0,
+        "precision": 0.8084415584415584,
+        "recall": 0.8097560975609757,
+        "support": 615
+      },
+      {
+        "f1": 0.9577414134148534,
+        "label": 1,
+        "precision": 0.9579136690647482,
+        "recall": 0.9575692197051421,
+        "support": 2781
+      }
+    ],
+    "confusion_matrix": [
+      [
+        498,
+        117
+      ],
+      [
+        118,
+        2663
+      ]
+    ],
+    "macro_f1": 0.8834198537423577
+  },
+  "metrics_artifact": {
+    "path": "test_predictions/seed_68/ungated/generation_3a73fe4c8f1e_metrics.json",
+    "sha256": "3a4b8eb6f06b5708fac0c4c8fbe4f0bba3b8d0eb07d8ea374acb671d6ec3c232"
+  },
+  "model_key": "seed_68/ungated",
+  "predictions": {
+    "path": "test_predictions/seed_68/ungated/generation_3a73fe4c8f1e_predictions.csv",
+    "sha256": "d7d7db5398b988c03ec7d21a7c59f68a0897c0b3dc28d38b4962a2e7184b5797"
+  },
+  "run_protocol_sha256": "668cb6a802e5ab5ee67a7db47537823c0222f2968c9e391f4d9a7d02c99172bc",
+  "status": "FROZEN_TEST_PREDICTIONS_COMPLETE",
+  "test_evaluated": true,
+  "training_performed": false
+}

@@ -1,0 +1,83 @@
+{
+  "best_checkpoint": {
+    "path": "seed_66/text/checkpoints/epoch_006_d70a6e1d49c4.pt",
+    "sha256": "3155af31f1f1104ae5068e7731a1f5ae0dcc814f0e2025837b81f3337a4836b4"
+  },
+  "best_checkpoint_replay": {
+    "path": "seed_66/text/verification/best_replay_9538e868501e.json",
+    "sha256": "5637a99c587f52e73f8c41b8edd2d99458338c9fb99d7c1565aa434d15d83f8e"
+  },
+  "best_epoch": 6,
+  "best_validation_accuracy": 0.8199741435035552,
+  "best_validation_macro_f1": 0.8226134169972389,
+  "best_validation_predictions": {
+    "path": "seed_66/text/epochs/epoch_006_5c01bfb6b87d_predictions.csv",
+    "sha256": "7e7c77db8e5f2c55bcf61ddfc6163a6150146f292cb278af77e45f49e2623f11"
+  },
+  "classwise": [
+    {
+      "f1": 0.8400148478099481,
+      "label": 0,
+      "precision": 0.7990819209039548,
+      "recall": 0.8853677621283255,
+      "support": 2556
+    },
+    {
+      "f1": 0.7901538461538462,
+      "label": 1,
+      "precision": 0.8147208121827412,
+      "recall": 0.7670250896057348,
+      "support": 2511
+    },
+    {
+      "f1": 0.8376715570279224,
+      "label": 2,
+      "precision": 0.8921370967741935,
+      "recall": 0.7894736842105263,
+      "support": 1121
+    }
+  ],
+  "completed_at_utc": "2026-12-04T04:22:52.309794+00:00",
+  "confusion_matrix": [
+    [
+      2263,
+      270,
+      23
+    ],
+    [
+      501,
+      1926,
+      84
+    ],
+    [
+      68,
+      168,
+      885
+    ]
+  ],
+  "history": {
+    "path": "seed_66/text/history.json",
+    "sha256": "873731f4b0f5ece01735931e482f922703474fde2bcc37ab79f7cf720ab07363"
+  },
+  "initialization": {
+    "path": "seed_66/initialization.json",
+    "sha256": "d77b7328d5c83c732186fa9ee5bdc2d35a56656214ff36d0c28dc379ed9d6393"
+  },
+  "last_checkpoint": {
+    "path": "seed_66/text/checkpoints/epoch_009_d7fed801b054.pt",
+    "sha256": "fb17e15290f44ccf6929a8e87e920df12355814de4f3bf94aa6df5625584ca93"
+  },
+  "last_epoch": 9,
+  "mode": "text",
+  "parameter_audit": {
+    "path": "seed_66/text/parameter_audit.json",
+    "sha256": "55b692c2e53d34d0cd768da8eebbe7bd554b6125e754f290cef6d05c88bb84f6"
+  },
+  "run_protocol_sha256": "14bc43f482e3e23cd92f1b3be49001711d9c93bd6259b009ce83c8f91803da14",
+  "seed": 66,
+  "status": "CORE_FIT_COMPLETE",
+  "stop_reason": "EARLY_STOPPED",
+  "test_evaluated": false,
+  "training_seconds": 1847.7734577141237,
+  "validation_seconds": 79.90314200613648
+}

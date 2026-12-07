@@ -1,0 +1,71 @@
+{
+  "best_checkpoint": {
+    "path": "seed_67/gated/checkpoints/epoch_003_9c320d8521c6.pt",
+    "sha256": "1586a2487d76c3eb6bf25b802399265605962598c599157f1efa7edb043a1d28"
+  },
+  "best_checkpoint_replay": {
+    "path": "seed_67/gated/verification/best_replay_6da5338c1a17.json",
+    "sha256": "ee9763899b07be0432805850216fcd8df46c83e45d420c18684c7b2b62c09e34"
+  },
+  "best_epoch": 3,
+  "best_validation_accuracy": 0.9260895170789164,
+  "best_validation_macro_f1": 0.8810979934843515,
+  "best_validation_predictions": {
+    "path": "seed_67/gated/epochs/epoch_003_84790d546cc2_predictions.csv",
+    "sha256": "d82fcbd91d92518549b2bea3290f73130ec4592d156df95735cfd7659abc743e"
+  },
+  "classwise": [
+    {
+      "f1": 0.8079571537872992,
+      "label": 0,
+      "precision": 0.7630057803468208,
+      "recall": 0.8585365853658536,
+      "support": 615
+    },
+    {
+      "f1": 0.9542388331814038,
+      "label": 1,
+      "precision": 0.9678254437869822,
+      "recall": 0.9410284070478245,
+      "support": 2781
+    }
+  ],
+  "clothing_test_evaluated": false,
+  "completed_at_utc": "2026-12-07T04:29:03.039465+00:00",
+  "confusion_matrix": [
+    [
+      528,
+      87
+    ],
+    [
+      164,
+      2617
+    ]
+  ],
+  "history": {
+    "path": "seed_67/gated/history.json",
+    "sha256": "ee2add85804769d605522fd829026f541053ef7805946e89165c103de9c22444"
+  },
+  "initialization": {
+    "path": "seed_67/gated/initialization.json",
+    "sha256": "0527c2c8e1069d6772eb40e63d1fa20f50f5ac6cbe61de701a441e038de73fa7"
+  },
+  "last_checkpoint": {
+    "path": "seed_67/gated/checkpoints/epoch_006_1352779bf2be.pt",
+    "sha256": "364bc612397c717c5c2163581dc8e54d98caa07d0485e02e4b0d7614b8847b03"
+  },
+  "last_epoch": 6,
+  "mode": "gated",
+  "parameter_audit": {
+    "path": "seed_67/gated/parameter_audit.json",
+    "sha256": "a5540f7ae3c3b9792009d154d2e7a4d91b35c23be1172526768595724abace4d"
+  },
+  "prior_historical_railway_test_access": true,
+  "run_protocol_sha256": "d4a1ab2b37d2ace89888469f1ae8645758a071eeec371358a04efaafb6ab05d5",
+  "seed": 67,
+  "status": "CLOTHING_FIT_COMPLETE",
+  "stop_reason": "EARLY_STOPPED",
+  "test_evaluated": false,
+  "training_seconds": 233.0912424659764,
+  "validation_seconds": 22.593143082980532
+}

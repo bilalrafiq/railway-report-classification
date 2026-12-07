@@ -1,0 +1,76 @@
+{
+  "architecture_superiority_established": false,
+  "completed_at_utc": "2026-12-06T13:28:24.526028+00:00",
+  "fit_receipts": {
+    "65": {
+      "scalar": {
+        "path": "seed_65/scalar/completion.json",
+        "sha256": "78590637b1a9503600fb972a5347981838fd04a55b2568fa3502dec0879d3a5e"
+      },
+      "ungated": {
+        "path": "seed_65/ungated/completion.json",
+        "sha256": "657299e2a3d6a7530ead843e87932367136ccf08091a50edc1a77f6df03b7c77"
+      }
+    },
+    "66": {
+      "scalar": {
+        "path": "seed_66/scalar/completion.json",
+        "sha256": "cd47039e24880251a440fa0b77b355cfb8f1639f4b4e8c1173e7466720c6a658"
+      },
+      "ungated": {
+        "path": "seed_66/ungated/completion.json",
+        "sha256": "fc3e569d2c44b58c32932ff394f3ddd026d1293f849a765e75818bd7e6349c57"
+      }
+    },
+    "67": {
+      "scalar": {
+        "path": "seed_67/scalar/completion.json",
+        "sha256": "7cc06d4157464b755b79e2e6f0d8e078081da2f550d307a36de926060692d4c6"
+      },
+      "ungated": {
+        "path": "seed_67/ungated/completion.json",
+        "sha256": "f470a3b9b2b73c0d39f6c59277558e386b3cf9bc705318e89969c2a174dc2ec8"
+      }
+    },
+    "68": {
+      "scalar": {
+        "path": "seed_68/scalar/completion.json",
+        "sha256": "e3f35ff3d53ae1f5bc919b5e95c009a550e355ef9882a4b419a9f4c5c85dc935"
+      },
+      "ungated": {
+        "path": "seed_68/ungated/completion.json",
+        "sha256": "003478fb97844f4f8be3b0039d4a5725be7290bf29108999e0559dd4d5d158d9"
+      }
+    },
+    "69": {
+      "scalar": {
+        "path": "seed_69/scalar/completion.json",
+        "sha256": "a4f94eb85a9dafc2f1b19c7f6a4fcaf8beaf442fe5f06e0b77e60e6fc72be29e"
+      },
+      "ungated": {
+        "path": "seed_69/ungated/completion.json",
+        "sha256": "e4fcaad749e8fa24867fd07b8cc1bf43396069d760100fde6faa6148f50caa8c"
+      }
+    }
+  },
+  "fits_completed": 10,
+  "modes": [
+    "ungated",
+    "scalar"
+  ],
+  "prior_historical_test_access": true,
+  "run_protocol_sha256": "caefa55c45444331e54c06d6c4b9ad8f63c4e26c34ebd5b5855c8657950fdd35",
+  "seeds": [
+    65,
+    66,
+    67,
+    68,
+    69
+  ],
+  "status": "ABLATIONS_COMPLETE",
+  "test_evaluated": false,
+  "validation_summary": {
+    "path": "validation_summary.json",
+    "sha256": "481e3f5c2e9dcf6adbfe1a29ee2e66cb7aefef363409699ab2ffc682cbdc2bb0"
+  }
+}

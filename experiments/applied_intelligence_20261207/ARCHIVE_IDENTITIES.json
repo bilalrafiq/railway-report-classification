@@ -1,0 +1,68 @@
+{
+  "publication_date": "2026-12-07",
+  "archives": [
+    {
+      "stage": "railway_pilot",
+      "original_archive": "convergence_pilot_ai_20261204_001246_045995052_review_20261204T000507Z_1c9d28d1.zip",
+      "sha256": "52ee9161bb99e06b4618b09518220dce8b5afda6c62a94cbc408aecc0871edb8",
+      "size_bytes": 8745639,
+      "files": 79
+    },
+    {
+      "stage": "railway_core",
+      "original_archive": "core_comparison_ai_20261204_092720_008870733_review_20261205T082919Z_e5d5a207(2).zip",
+      "sha256": "e9e3332af74f879e6a350e97aca8d70323c8cb467afe2cae9485fa3275b01795",
+      "size_bytes": 49976262,
+      "files": 483
+    },
+    {
+      "stage": "railway_sensitivity",
+      "original_archive": "next_stage_ai_20261205_230600_976643657_review_20261205T235409Z_ecaf1fe9.zip",
+      "sha256": "487b16c456a954fd42e57a9f06d63f6ace868c820c3e4b78b8aea26e0f267ad6",
+      "size_bytes": 12640657,
+      "files": 92
+    },
+    {
+      "stage": "railway_gate_ablations",
+      "original_archive": "ablation20_ai_20261206_083013_232076590_review_20261206T142733Z_5dedf119.zip",
+      "sha256": "2aedac457cd5b3d706e6549395b4a98728b7f8f02432fb8d4049bc049e2c7b59",
+      "size_bytes": 39073887,
+      "files": 395
+    },
+    {
+      "stage": "railway_attention",
+      "original_archive": "published_attention_ai_20261206_233501_180426214_review_20261207T004430Z_e0c7042a.zip",
+      "sha256": "c937ba602c3135d16ee470da7667265534e103f19df000863f1be19ba44f0e02",
+      "size_bytes": 21097861,
+      "files": 239
+    },
+    {
+      "stage": "independent_data_audit",
+      "original_archive": "independent_data_audit_ai_20261206_234851_669672222_review_dacad7f6055a.zip",
+      "sha256": "c35d10fa15304a6360046a951634932e5048603147ede68256ef3d1dcf8ab267",
+      "size_bytes": 8666,
+      "files": 3
+    },
+    {
+      "stage": "independent_split",
+      "original_archive": "independent_split_ai_20261207_103556_241488226_review_3e72f09b5db4.zip",
+      "sha256": "0ed58eec79d19360dab05cf376236cb338a439d37e9f43e37b2d52e1bdff8b88",
+      "size_bytes": 35705,
+      "files": 14
+    },
+    {
+      "stage": "independent_training",
+      "original_archive": "independent_task_ai_20261207_112138_585357212_review_20261207T062801Z_cce339bc.zip",
+      "sha256": "7c350b7aca87bb168a766ca33b3c109b53a133252a8620c9aa9b6a02762ffe04",
+      "size_bytes": 20751887,
+      "files": 777
+    },
+    {
+      "stage": "independent_test",
+      "original_archive": "independent_test_ai_20261207_151232_652092027_review_20261207T073836Z_a881cc03.zip",
+      "sha256": "994aaec3a097e30740bc5d742bd4d05ea61e4c705ce0025394d67699c184d6bd",
+      "size_bytes": 6012353,
+      "files": 263
+    }
+  ]
+}

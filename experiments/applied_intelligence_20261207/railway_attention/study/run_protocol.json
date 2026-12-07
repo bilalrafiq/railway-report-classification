@@ -1,0 +1,214 @@
+{
+  "accepted_ablations_proof_sha256": "2522a4ed1f59cc3a8ed84b1c2151059f8429d6b00a26b9dd6bd8b3a942709267",
+  "accepted_core_proof_sha256": "e8519fa5346f718c7adb14a2708dc618583f6b0566ef250d19e0ac438f928e20",
+  "accepted_sensitivity_proof_sha256": "059c3b061a8728b9bc525936f07664bc0d7359c94d389aab6e1372437b364f70",
+  "backend": {
+    "cuda_device_count": 1,
+    "cuda_matmul_allow_tf32": false,
+    "cudnn_allow_tf32": true,
+    "cudnn_benchmark": false,
+    "cudnn_deterministic": false,
+    "device_name": "NVIDIA GeForce RTX 4090"
+  },
+  "code_sha256": {
+    "ACCEPTED_ABLATIONS.json": "2522a4ed1f59cc3a8ed84b1c2151059f8429d6b00a26b9dd6bd8b3a942709267",
+    "ACCEPTED_CORE.json": "e8519fa5346f718c7adb14a2708dc618583f6b0566ef250d19e0ac438f928e20",
+    "ACCEPTED_SENSITIVITY.json": "059c3b061a8728b9bc525936f07664bc0d7359c94d389aab6e1372437b364f70",
+    "COMPARATOR_GUIDE.md": "4918c7e057865fd8296b47c58c62bb3e795441da2c1b97a0e14e9376360f5f84",
+    "COMPARATOR_PROTOCOL.json": "1b5faeb71c3a086eb6d8168a25ac5bfa4d8d1ea26b26a104193c1ea33daf6561",
+    "COMPARATOR_TEST_RESULTS.txt": "1ac3b91fff01083ba297953d4f72db226fc3ffe5483d7fdb2779fa9a2c9a73ec",
+    "DATASET_SOURCE_REVIEW_20261206.md": "4e3abe09819ec42f9be22aac023108f31354294f1da414d1ebdcbab30be07471",
+    "DATA_AUDIT_TEST_RESULTS.txt": "939587ff6c7788495803f7a38b7b6939f55be02d83536e876b092cc51a53e97c",
+    "INDEPENDENT_TASK_PLAN.json": "f3a216a6ec3e0c3e6cf241435e12dcc1c13531f7c3de17472fe59a1a72a1a526",
+    "LOCAL_CHECKS.json": "fb45bb20e54afae389e94bc6cf5500a3c82b50a993f205ddca1283e574705606",
+    "NEXT_STAGE_PROTOCOL.json": "14ac4da5a83c21439bc852f2a4f5710998a3e97bb9b0281503d834a9ddf53cc8",
+    "REVIEW_NOTES.md": "4fe827c3a1d430787a4bdfd20124c21d2c379d7d4e2fd7cf2c1bdbb276a09679",
+    "ablation_model.py": "86ab7a32975a57d1edfa9857cb9079553d02bbde95397e9fcc2049b918789965",
+    "comparator_fit.py": "85b147d0edf66cb7e98461127359a3ec36bc3a30208c9eb83343fa3789132842",
+    "comparator_support.py": "6fb83cbf7dcbbbf0e296a10e0f312f9b0b3d3eb9b1b82cf1ecb180dd479129d3",
+    "dependencies/CORE_COMPARISON_DESIGN_20261204.json": "3b7a4f31b93496530812765de8ae3dbfb127baf0e3f9938a425ec9f488903960",
+    "dependencies/PILOT_ACCEPTANCE.json": "d73a763af1a263db34a1f20c61f568aff2c24a9d7f3163a7a1b916a1335b7a7d",
+    "dependencies/PILOT_PROTOCOL.json": "f20febf4ed485343ad91aaebc98f8ef751923e91047b2738aed3818b51bc07a2",
+    "dependencies/core_support.py": "faee18f7f0f4093338cd22cdb2a23a98cae66a485226e5bc6cf908034bc31c1a",
+    "dependencies/pilot_support.py": "86bb2c72a6b7b1079a07bb31fc8bd21134ddb66e31d4b3f447b7d2df503be853",
+    "dependencies/railway_convergence_pilot_20261203.py": "c5bd172265fff14dd85d13e01ed014db7e93f661ca4d7bcbf2fb6404a46a2f64",
+    "dependencies/railway_core_comparison_20261204.py": "131fb0939106f5b3177da6bd4578a3a11d588e50cfcda5f78da0544c92eaf948",
+    "dependencies/railway_training_profile_20261203_v2.py": "e08691bc2cc13813d32a9f911b4069cdfeaf5f00d0a1db8eebab76a40598aeb3",
+    "next_common.py": "f7d6b802ffe91ffdd47ed4e31c9747dfe596fb6bd505dacb4e3e1a4beff59486",
+    "next_support.py": "269d39524afe371b9b4f4040c20a3e2af43ede1aaea05213fb21b76d0925bb83",
+    "published_attention.py": "4a6a9992a389213c7a672fb1e054e34746050b8dd3169d5fb092b5af7e8a5c5d",
+    "railway_export_comparator_20261206.py": "41de7b9ed1e14f951fbea3136553db74b45596a0f4dbdfc5acefc5bc6ea5f09f",
+    "railway_independent_data_audit_20261206.py": "4a1a9ef678416c1454421a8d943507f53ced4f5fc4cabcb459e6531209adbfe5",
+    "railway_train_comparator_20261206.py": "8c758bbd62c10f1d90a9bff7f956c6fa3e12836e4db254be0bcbe7d3bf449f78",
+    "research_gu_budhkar/COMPARATOR_SOURCE_REVIEW.md": "59e2e17d4875174b646b88809865a01f68a873fe0c6ad7976c894dff988d5612",
+    "research_gu_budhkar/SOURCE_METADATA.json": "9626dd28ec361c2ed312084329200bdec1f4528539e0137af280596eb5309d03",
+    "research_gu_budhkar/upstream/LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+    "research_gu_budhkar/upstream/tabular_combiner.py": "3047eb24d1860661bd2e7245288547401023e21af316f1be14ac00abc90d3cd8",
+    "research_gu_budhkar/upstream/tabular_config.py": "5cc82e6269119716558721848c0389de9afb6ffdb24ff6c786181cc2465e70a4",
+    "test_comparator_support.py": "5f33162f989692977ba4eabbe570a47693b456c6bfe923afe46b465a7e109ce8",
+    "test_independent_data_audit.py": "493d6d1396ef1e2182e4b0bb823ffa9c589efa97d614b72b99eabaf8ec32720a",
+    "test_published_attention_runtime.py": "f71f9b20e819dcea95e77a930b995d0d31e6e3a0528817d66b19da91ee3329f7"
+  },
+  "design": {
+    "analysis_role": "Post-test development; ablations do not create new untouched-test evidence",
+    "backbone_dropout": "Training mode including frozen backbone layers, exactly as recorded core policy",
+    "backbone_trainable_layers": [
+      10,
+      11
+    ],
+    "batch_size": 8,
+    "checkpoint_retention": "During a fit keep all full states. After complete selected-checkpoint replay, journaled owned pruning retains best,last,previous recovery and its best. Preserve every epoch prediction and metric.",
+    "common_initialization": "Construct entire legacy model first; per-seed fullfresh fingerprint matches accepted core; retain common encoder/classifier/LayerNorm parameters; new fusion head initialized using isolated RNG.",
+    "comparator": {
+      "adaptation": "Two shared learned encoder representations replace the official separate text,categorical,numerical inputs; output256 and existing LayerNorm/classifier retained. Not an unmodified full-toolkit reproduction.",
+      "classification": "Controlled published-equation adaptation; encoder/output-normalization adaptations must be reported",
+      "formula": "q=vt Wt; h=vs Ws; e_t=LeakyReLU(a[q||q]); e_s=LeakyReLU(a[q||h]); alpha=softmax(e_t,e_s); m=alpha_t*q+alpha_s*h; logits=classifier(LayerNorm(m))",
+      "initialization": "Wt,Ws,a Glorot uniform as inspected implementation, isolated seed2000000+fit_seed; allglobal RNG restored; all legacy fusion exceptnorm frozen andinactive",
+      "inputs": [
+        "text CLS adapter128",
+        "structured expert128"
+      ],
+      "leaky_relu_negative_slope": 0.02,
+      "official_source_blob": "5582f2f2194839e4ead23a78b56be77dd268e097",
+      "projected_dimension": 256,
+      "source": "Gu and Budhkar 2021, Table1 attention rule; official Multimodal-Toolkit code inspected",
+      "sources": 2,
+      "upstream_commit": "a9df7291491b9fbcfd2c578eab73390a15868f75",
+      "upstream_repository": "georgian-io/Multimodal-Toolkit"
+    },
+    "data_order": "Private DataLoader generator seed equals fit seed, batch8,num_workers0; compare overlapping epochs with accepted core/sensitivity and across both modes.",
+    "fits": 5,
+    "gradient_clip_l2": 1.0,
+    "inputs": "Hash-verified v1 train/validation, processor, backbone and current reviewed dataset helper; no test inputs",
+    "loss": "unweighted cross entropy",
+    "maximum_tokens": 256,
+    "modes": [
+      "published_attention"
+    ],
+    "optimizer": {
+      "amsgrad": false,
+      "betas": [
+        0.9,
+        0.999
+      ],
+      "eps": 1e-08,
+      "learning_rate": 0.0001,
+      "name": "AdamW",
+      "weight_decay": 0.01
+    },
+    "precision": "FP32; recorded TF32 backend settings retained",
+    "prior_historical_test_access": true,
+    "recorded_date_china": "2026-12-06",
+    "reference_results": "Keep all completed cap15/cap20 and gate ablation results fixed; comparator is post-test development; no poolingversions as independent seeds.",
+    "resources": {
+      "fresh_free_disk_gib": 80,
+      "gpu_free_at_launch_gib": 3,
+      "resume_and_write_reserve_gib": 20
+    },
+    "scheduler": null,
+    "seeds": [
+      65,
+      66,
+      67,
+      68,
+      69
+    ],
+    "selection": {
+      "budget_extension": false,
+      "maximum_epochs": 20,
+      "minimum_epochs": 5,
+      "patience_epochs": 3,
+      "strict_improvement": true,
+      "ties": "earliest selected checkpoint"
+    },
+    "study_version": "railway_published_attention_comparator_20261206_v1",
+    "test_read_by_this_run": false
+  },
+  "design_sha256": "1b5faeb71c3a086eb6d8168a25ac5bfa4d8d1ea26b26a104193c1ea33daf6561",
+  "fits": 5,
+  "fresh_training": true,
+  "historical_trained_weights_loaded": false,
+  "input_sha256": {
+    "/home/lab2439/Work/bilal/railway_revision/pretrained_models/roberta-base-v10/SHA256SUMS.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "/home/lab2439/Work/bilal/railway_revision/pretrained_models/roberta-base-v10/config.json": "ef0185e2aae6e06c5f105a285006952c340e20c7dbf43c86ec82601b13fc45e9",
+    "/home/lab2439/Work/bilal/railway_revision/pretrained_models/roberta-base-v10/download_provenance.json": "108dfbffcfba7f057e3739b5488b27d39f7018126dcc0801ca4715eb917d4975",
+    "/home/lab2439/Work/bilal/railway_revision/pretrained_models/roberta-base-v10/merges.txt": "1ce1664773c50f3e0cc8842619a93edc4624525b728b188a9e0be33b7726adc5",
+    "/home/lab2439/Work/bilal/railway_revision/pretrained_models/roberta-base-v10/model.safetensors": "5bde1d28afb363d0103324efeb5afc8b2b397fe5e04beabb9b1ef355255ade81",
+    "/home/lab2439/Work/bilal/railway_revision/pretrained_models/roberta-base-v10/tokenizer.json": "847bbeab6174d66a88898f729d52fa8d355fafe1bea101cf960dd404581df70e",
+    "/home/lab2439/Work/bilal/railway_revision/pretrained_models/roberta-base-v10/tokenizer_config.json": "994f46754c5bf4014f1aa92d34b1374319c3a6b3f702105cd5b742beaecd18ce",
+    "/home/lab2439/Work/bilal/railway_revision/pretrained_models/roberta-base-v10/vocab.json": "9e7f63c2d15d666b52e21d250d2e513b87c9b713cfa6987a82ed89e5e6e50655",
+    "/home/lab2439/Work/bilal/railway_revision/results/development_v10_20261115_132741_435856/protocol.json": "b304cdaa631a66317968d81beca44d779a3607301eb148f7b95bd16ce562df71",
+    "/home/lab2439/Work/bilal/railway_revision/results/development_v10_20261115_132741_435856/split_manifest.csv": "85a49bafbbbc80d7cab3b78a4752bfe14cca103d1a029086a9e4b69a694e853d",
+    "/home/lab2439/Work/bilal/railway_revision/results/development_v10_20261115_132741_435856/train.jsonl": "3801f441b28fc6495668ed0f531ff8305b8bbea461388508907b4b3a9f08f4ad",
+    "/home/lab2439/Work/bilal/railway_revision/results/development_v10_20261115_132741_435856/validation.jsonl": "92fbdefb6083e61975f0ac3c4c6ec9a230fad78db17fa95441cba85e65b06f20",
+    "/home/lab2439/Work/bilal/railway_revision/results/neural_development_v10_seed62_20261115_143518/completion.json": "5fbc77ac3783264e2dab83386628baeba6b11d0170585453ee185e62e4cdd38d",
+    "/home/lab2439/Work/bilal/railway_revision/results/neural_development_v10_seed62_20261115_143518/processor.json": "0029154bf50c12e0b6b218b548a35a09f8b7eeabe70dbfd1d5d48a5b87509a51",
+    "/home/lab2439/Work/bilal/railway_revision/results/neural_development_v10_seed62_20261115_143518/protocol.json": "62597537e14b00d01305f205ee22a4574133b050cb21feab3e591add265d9ddb",
+    "/home/lab2439/railway-upload-VOJogJ/results/neural_seed62/completion.json": "5fbc77ac3783264e2dab83386628baeba6b11d0170585453ee185e62e4cdd38d",
+    "/home/lab2439/railway-upload-VOJogJ/results/neural_seed62/processor.json": "0029154bf50c12e0b6b218b548a35a09f8b7eeabe70dbfd1d5d48a5b87509a51",
+    "/home/lab2439/railway-upload-VOJogJ/results/neural_seed62/protocol.json": "62597537e14b00d01305f205ee22a4574133b050cb21feab3e591add265d9ddb",
+    "/home/lab2439/railway-upload-VOJogJ/src/neural_run.py": "cc6a32385c3be0099bd062c5b6dbc1c0387da8882ffca56c9117040f671ca027",
+    "/home/lab2439/railway-upload-VOJogJ/src/original_model/model.py": "b894b25efdcde3df7367be18298f3da4b90103d767273fdc08ddb62bf8f4ce98",
+    "/home/lab2439/railway-upload-VOJogJ/src/original_model/model_zoo.py": "f808d521d08d5b2919b2bdff2f5141598ad23b3049a70f22880b180ee9ccdcba"
+  },
+  "modes": [
+    "published_attention"
+  ],
+  "packages": {
+    "numpy": "1.24.4",
+    "scikit-learn": "1.3.2",
+    "tokenizers": "0.20.3",
+    "torch": "2.0.0+cu118",
+    "transformers": "4.46.3"
+  },
+  "parent_initialization": {
+    "65": {
+      "fresh_initialization_includes_inactive_branches": true,
+      "full_fresh_model_state_sha256": "d1e0b963d838620abd610f464932b748c934e5b29ab58abee49e459af1bba82d",
+      "run_protocol_sha256": "14bc43f482e3e23cd92f1b3be49001711d9c93bd6259b009ce83c8f91803da14",
+      "seed": 65
+    },
+    "66": {
+      "fresh_initialization_includes_inactive_branches": true,
+      "full_fresh_model_state_sha256": "d694673bfe181703ccc996210b3a5039a08d9c56da4c81ca450373abcad71940",
+      "run_protocol_sha256": "14bc43f482e3e23cd92f1b3be49001711d9c93bd6259b009ce83c8f91803da14",
+      "seed": 66
+    },
+    "67": {
+      "fresh_initialization_includes_inactive_branches": true,
+      "full_fresh_model_state_sha256": "757aa72a6585eef2c279f65fa3fd7a8b3b8fe28e6fc45071ed8644979edd421f",
+      "run_protocol_sha256": "14bc43f482e3e23cd92f1b3be49001711d9c93bd6259b009ce83c8f91803da14",
+      "seed": 67
+    },
+    "68": {
+      "fresh_initialization_includes_inactive_branches": true,
+      "full_fresh_model_state_sha256": "592298a861cafc91cfdaffcc63ef5ea510214cb98dd389a3efad10f896ee125c",
+      "run_protocol_sha256": "14bc43f482e3e23cd92f1b3be49001711d9c93bd6259b009ce83c8f91803da14",
+      "seed": 68
+    },
+    "69": {
+      "fresh_initialization_includes_inactive_branches": true,
+      "full_fresh_model_state_sha256": "8ceca67d3935df829c748b2e53d2cf82379b0f4760bdaa6b9f3408ad43446fe2",
+      "run_protocol_sha256": "14bc43f482e3e23cd92f1b3be49001711d9c93bd6259b009ce83c8f91803da14",
+      "seed": 69
+    }
+  },
+  "prior_historical_test_access": true,
+  "python": "3.8.20 (default, Oct  3 2024, 15:24:27) \n[GCC 11.2.0]",
+  "reference_ablations_folder": "/home/lab2439/Work/bilal/railway_revision/results/ablation20_ai_20261206_083013_232076590",
+  "reference_core_folder": "/home/lab2439/Work/bilal/railway_revision/results/core_comparison_ai_20261204_092720_008870733",
+  "reference_sensitivity_folder": "/home/lab2439/Work/bilal/railway_revision/results/next_stage_ai_20261205_230600_976643657",
+  "seeds": [
+    65,
+    66,
+    67,
+    68,
+    69
+  ],
+  "source_manifest_sha256": "215d9187d65bf6e266f5cc135e02878688b2d6e1393c5eb69ae8d5b26d031283",
+  "study_version": "railway_published_attention_comparator_20261206_v1",
+  "test_read_by_this_run": false,
+  "torch_threads": 2,
+  "train_records": 99784,
+  "validation_records": 6188
+}

@@ -1,0 +1,31 @@
+{
+  "keep": [
+    "seed_69/scalar/checkpoints/epoch_003_70237dde436e.pt",
+    "seed_69/scalar/checkpoints/epoch_005_8e93cc7ee711.pt",
+    "seed_69/scalar/checkpoints/epoch_006_2da032c07290.pt"
+  ],
+  "run_protocol_sha256": "d4a1ab2b37d2ace89888469f1ae8645758a071eeec371358a04efaafb6ab05d5",
+  "status": "COMPLETE",
+  "targets": [
+    {
+      "path": "seed_69/scalar/checkpoints/epoch_000_eb858931aa31.pt",
+      "sha256": "41b7279567966051478ea94e064086d84745f3357fe056eadfb648427dff4be9",
+      "size_bytes": 501441977
+    },
+    {
+      "path": "seed_69/scalar/checkpoints/epoch_001_e15d3e83322e.pt",
+      "sha256": "e1c50ed3bce04ef61f729af9f3115a657b0c18270dfac93c48face0c45ca474d",
+      "size_bytes": 619856001
+    },
+    {
+      "path": "seed_69/scalar/checkpoints/epoch_002_cbb6231a5223.pt",
+      "sha256": "d058d8f3c2ea7cfb6bfd28325feb31608e32f51ff068cde456be69b715e90354",
+      "size_bytes": 619856513
+    },
+    {
+      "path": "seed_69/scalar/checkpoints/epoch_004_1a7fc4246319.pt",
+      "sha256": "58ffa545d266cffd27cae4c213b3697b33cd977ac6af46b211014082567718e2",
+      "size_bytes": 619857601
+    }
+  ]
+}

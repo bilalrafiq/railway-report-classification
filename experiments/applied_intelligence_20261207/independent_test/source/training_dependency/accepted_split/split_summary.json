@@ -1,0 +1,141 @@
+{
+  "age_missing_by_split": {
+    "test": 0,
+    "train": 0,
+    "validation": 0
+  },
+  "allocation": {
+    "test": {
+      "class_allocation_fraction": {
+        "0": 0.14996342355523043,
+        "1": 0.14999190982147673
+      },
+      "class_support": {
+        "0": 615,
+        "1": 2781
+      },
+      "components": 176,
+      "row_fraction": 0.14998675028707711,
+      "rows": 3396,
+      "target_fraction": 0.15
+    },
+    "train": {
+      "class_allocation_fraction": {
+        "0": 0.7000731528895391,
+        "1": 0.7000161803570465
+      },
+      "class_support": {
+        "0": 2871,
+        "1": 12979
+      },
+      "components": 823,
+      "row_fraction": 0.7000264994258458,
+      "rows": 15850,
+      "target_fraction": 0.7
+    },
+    "validation": {
+      "class_allocation_fraction": {
+        "0": 0.14996342355523043,
+        "1": 0.14999190982147673
+      },
+      "class_support": {
+        "0": 615,
+        "1": 2781
+      },
+      "components": 175,
+      "row_fraction": 0.14998675028707711,
+      "rows": 3396,
+      "target_fraction": 0.15
+    }
+  },
+  "categorical_missing_by_split": {
+    "test": {
+      "Class Name": 1,
+      "Department Name": 1,
+      "Division Name": 1
+    },
+    "train": {
+      "Class Name": 10,
+      "Department Name": 10,
+      "Division Name": 10
+    },
+    "validation": {
+      "Class Name": 2,
+      "Department Name": 2,
+      "Division Name": 2
+    }
+  },
+  "class_support": {
+    "0": 4101,
+    "1": 18541
+  },
+  "component_membership_complete": true,
+  "connected_components": 1174,
+  "eligible_categorical_missing": {
+    "Class Name": 13,
+    "Department Name": 13,
+    "Division Name": 13
+  },
+  "eligible_rows": 22642,
+  "excluded_both_text_blank_rows": 844,
+  "input_identities_rechecked": true,
+  "largest_component_rows": 987,
+  "limitations": [
+    "Exact normalized body grouping does not detect near duplicates or paraphrases",
+    "No timestamps; product-grouped classification is not a temporal evaluation",
+    "Split metadata are not model performance or methodological novelty evidence"
+  ],
+  "model_inference_performed": false,
+  "one_fixed_allocation_no_restarts": true,
+  "private_artifacts": {
+    "private_data/processor.json": {
+      "sha256": "7c414eb3f0be0c9659524735f3d733d9f542cb77996abcb0daba34c2faae2fca",
+      "size_bytes": 1750
+    },
+    "private_data/split_manifest.csv": {
+      "sha256": "7e22a4502c3892b8be1a700c3ccd32924f79332527fbba725c5f32fd077d7177",
+      "size_bytes": 1939420
+    },
+    "private_data/test.jsonl": {
+      "sha256": "3f6f4c85a37801ec5a82fdaedc466e0e9196c8c72e55f0f68b394a107bae9f00",
+      "size_bytes": 1695073
+    },
+    "private_data/train.jsonl": {
+      "sha256": "605db8e8a2a53d848e32ea1d51da96ebf80a99c291f0aa82ce664c2c37f49252",
+      "size_bytes": 7934902
+    },
+    "private_data/validation.jsonl": {
+      "sha256": "c1802c20260dd416cb5286449364845ffc82ee02eef3cbbd0a656147d675d901",
+      "size_bytes": 1719669
+    }
+  },
+  "status": "INDEPENDENT_GROUPED_SPLIT_PREPARED_NO_MODELS",
+  "test_labels_used_for_grouped_stratification_only": true,
+  "test_metrics_examined": false,
+  "train_only_processor_fit_rows": 15850,
+  "training_category_cardinality": {
+    "Class Name": 19,
+    "Department Name": 6,
+    "Division Name": 3
+  },
+  "training_performed": false,
+  "unknown_nonmissing_categories_by_split": {
+    "test": {
+      "Class Name": 0,
+      "Department Name": 0,
+      "Division Name": 0
+    },
+    "train": {
+      "Class Name": 0,
+      "Department Name": 0,
+      "Division Name": 0
+    },
+    "validation": {
+      "Class Name": 1,
+      "Department Name": 0,
+      "Division Name": 0
+    }
+  },
+  "zero_nonblank_normalized_body_overlap": true,
+  "zero_product_overlap": true
+}

@@ -1,0 +1,30 @@
+{
+  "checks": {
+    "legacy_gate_frozen": true,
+    "same_legacy_initialization": true,
+    "same_shared_initialization": true,
+    "same_training_rng_after_factory": true,
+    "scalar_active_gradient_presence": true,
+    "scalar_correction_learns_from_zero": true,
+    "scalar_customization_preserves_rng": true,
+    "scalar_equation": true,
+    "scalar_gate_is_one_value_per_case": true,
+    "scalar_gate_receives_nonzero_gradient_after_delta_update": true,
+    "scalar_inactive_gate_absent_from_optimizer": true,
+    "scalar_inactive_gate_has_no_gradient": true,
+    "scalar_nonzero_correction_test_is_identifiable": true,
+    "ungated_active_gradient_presence": true,
+    "ungated_correction_learns_from_zero": true,
+    "ungated_equation": true,
+    "ungated_inactive_gate_absent_from_optimizer": true,
+    "ungated_inactive_gate_has_no_gradient": true,
+    "ungated_nonzero_correction_test_is_identifiable": true,
+    "zero_delta_matches_legacy_gated_formula": true,
+    "zero_delta_same_initial_function": true,
+    "zero_delta_scalar_gradients_present_but_zero": true
+  },
+  "device": "cuda:0",
+  "passed": true,
+  "scope": "Tiny synthetic architecture only; no backbone weights, real narratives, validation scoring or full training.",
+  "status": "ABLATION_MODEL_RUNTIME_SELF_TEST_PASSED"
+}

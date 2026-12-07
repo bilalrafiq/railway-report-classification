@@ -1,0 +1,42 @@
+{
+  "status": "LOCAL_PREPARATION_CHECKS_PASSED",
+  "recorded_date_china": "2026-12-06",
+  "python_syntax_target": "3.8",
+  "pure_tests_passed": 24,
+  "comparator_tests": 10,
+  "data_audit_tests": 14,
+  "synthetic_comparator_export": {
+    "fits": 5,
+    "epochs": 25,
+    "placeholder_checkpoint_receipts": 15,
+    "crc_and_weight_exclusion_verified": true
+  },
+  "reference_artifacts_verified": {
+    "core": 473,
+    "sensitivity": 83,
+    "ablations": 369,
+    "total": 925
+  },
+  "reference_initializers_verified": 5,
+  "reference_seed_epoch_orders_verified": 78,
+  "upstream_source_config_license_blobs_verified": 3,
+  "upstream_notice_file_present": false,
+  "torch_available_locally": false,
+  "new_neural_training_or_inference_locally": false,
+  "actual_independent_csv_downloaded_locally": false,
+  "dataset_snapshot_pin": {
+    "size_bytes": 8483448,
+    "git_blob_sha1": "fbc03e5353458fd51f9eae90a2d0eb6ec8d2418f"
+  },
+  "server_mandatory_checks": [
+    "Recorded scientific inputs/backbone/software/backend",
+    "Tiny full-state resume test",
+    "Tiny published-attention equations/gradient/RNG test",
+    "Accepted per-seed fresh legacy initializer",
+    "Epoch-zero checkpoint round-trip",
+    "Active optimizer gradient audit",
+    "Selected-checkpoint replay and record/inventory verification"
+  ],
+  "independent_task_stage": "Acquisition and metadata/grouping audit only; no splits/training/test scores",
+  "comparator_label": "Controlled two-stream shared-encoder adaptation of Gu&Budhkar2021 modality attention; not full toolkit reproduction"
+}

@@ -1,0 +1,8 @@
+{
+  "binary_base_sha256": "81f5c512091506f389b8c7d05841c066eb7f76ae6d91af1941dd7faa70dd4b6f",
+  "legacy_sha256": "b03a20dc0e1867884c2117cb4282de2e89d4b542a0449bd81d33e67f740c0ab6",
+  "rng_after_gate_customization_sha256": "b63918915ba5e58458396ae76cdbdb99da6b4e950642fedaa88e1f346f384366",
+  "run_protocol_sha256": "d4a1ab2b37d2ace89888469f1ae8645758a071eeec371358a04efaafb6ab05d5",
+  "seed": 66,
+  "shared_parameters_sha256": "bcc4c743bacb2990c158751aa11d7f4e65d1297e8072457921f938df1b47b1b4"
+}

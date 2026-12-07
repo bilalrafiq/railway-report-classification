@@ -1,0 +1,67 @@
+{
+  "budget_sensitivity": {
+    "additional_extension_after_20": false,
+    "carry_forward": "All parent EARLY_STOPPED fits remain terminal under the same patience rule",
+    "common_maximum_epochs": 20,
+    "eligibility": "Every parent CAP_REACHED fit at epoch 15; no condition or score filtering",
+    "eligible_fits": [
+      {
+        "mode": "gated",
+        "seed": 68
+      }
+    ],
+    "improvement": "strict validation macro-F1 maximum; earliest tie retained",
+    "maximum_additional_epochs_per_eligible_fit": 5,
+    "minimum_epochs": 5,
+    "optimizer_and_data": "Exactly the verified v1 settings; constant learning rate; no changes",
+    "patience": 3,
+    "reporting": "Retain primary v1; report v2 separately; do not pool as independent seeds",
+    "resume_from": "Last epoch-15 full model/optimizer/RNG/data-loader state, not best epoch"
+  },
+  "gate_audit": {
+    "also_audit_changed_v2_selection": true,
+    "interpretation": "Fitted-model diagnostics only; correction-disabled predictions are not a retrained concatenation baseline. No causal explanation or architecture-superiority claim.",
+    "norm_ratio_epsilon": 1e-12,
+    "quantiles": [
+      0.01,
+      0.05,
+      0.25,
+      0.5,
+      0.75,
+      0.95,
+      0.99
+    ],
+    "required_selected_checkpoint_replay": {
+      "changed_classes": 0,
+      "probability_atol": 1e-06,
+      "probability_rtol": 1e-05
+    },
+    "split": "2018-2020 validation only",
+    "statistics": [
+      "Gate values and per-dimension mean/SD",
+      "Anchor, raw correction, and gated correction L2 norms",
+      "L2(g*delta)/(L2(anchor)+1e-12)",
+      "Prediction and metric change when the fitted correction is disabled"
+    ],
+    "training": false,
+    "v1_selected_gated_seeds": [
+      65,
+      66,
+      67,
+      68,
+      69
+    ]
+  },
+  "inputs": "Hash-verified original v1 data, processor, model sources, backbone, environment and backend; no test inputs or labels",
+  "parent_primary_results_preserved": true,
+  "parent_study": "core_comparison_ai_20261204_092720_008870733",
+  "prior_historical_test_access": true,
+  "recorded_date_china": "2026-12-05",
+  "resources": {
+    "checkpoint_write_reserve_gib": 8,
+    "fresh_launch_free_gib": 16,
+    "retain_new_full_states": "Keep the new boundary and up to five committed continuation epochs. Failed attempts can leave preserved unreferenced generations. No checkpoint pruning in this stage."
+  },
+  "study_version": "railway_budget_sensitivity_and_gate_audit_20261205_v1",
+  "test_data_access": false
+}

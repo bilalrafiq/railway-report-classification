@@ -1,0 +1,21 @@
+{
+  "atol": 1e-06,
+  "changed_classes": 0,
+  "checkpoint": {
+    "path": "seed_66/gated/checkpoints/epoch_006_b7bbd6503e64.pt",
+    "sha256": "0db58c5642c443e7bcb09ee9ee36299a3cbb762be0fde306728552de6cfc112e"
+  },
+  "maximum_probability_absolute_error": 0.0,
+  "replayed_predictions": {
+    "path": "seed_66/gated/verification/best_replay_c121b8407db6_predictions.csv",
+    "sha256": "4fb1c0c7c8dc57dfa4c9fd009bf3b8210e5125d61d95e11a3d6f57106e41a00c"
+  },
+  "rtol": 1e-05,
+  "saved_selected_predictions": {
+    "path": "seed_66/gated/epochs/epoch_006_72e1393904a7_predictions.csv",
+    "sha256": "4fb1c0c7c8dc57dfa4c9fd009bf3b8210e5125d61d95e11a3d6f57106e41a00c"
+  },
+  "status": "BEST_CHECKPOINT_VALIDATION_REPLAY_PASSED",
+  "test_evaluated": false,
+  "validation_seconds": 9.21307910210453
+}

@@ -1,0 +1,77 @@
+{
+  "study_version": "railway_ungated_scalar_ablations_20261206_v1",
+  "recorded_date_china": "2026-12-06",
+  "seeds": [
+    65,
+    66,
+    67,
+    68,
+    69
+  ],
+  "modes": [
+    "ungated",
+    "scalar"
+  ],
+  "fits": 10,
+  "selection": {
+    "maximum_epochs": 20,
+    "minimum_epochs": 5,
+    "patience_epochs": 3,
+    "strict_improvement": true,
+    "ties": "earliest selected checkpoint",
+    "budget_extension": false
+  },
+  "batch_size": 8,
+  "maximum_tokens": 256,
+  "optimizer": {
+    "name": "AdamW",
+    "learning_rate": 0.0001,
+    "weight_decay": 0.01,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "amsgrad": false
+  },
+  "loss": "unweighted cross entropy",
+  "gradient_clip_l2": 1.0,
+  "backbone_trainable_layers": [
+    10,
+    11
+  ],
+  "scheduler": null,
+  "precision": "FP32; recorded TF32 backend settings retained",
+  "ungated": {
+    "fusion": "LayerNorm(anchor + delta)",
+    "gate": 1.0,
+    "legacy_vector_gate": "retained in state, frozen and inactive"
+  },
+  "scalar": {
+    "fusion": "LayerNorm(anchor + scalar_gate(anchor) * delta)",
+    "gate_mlp_dimensions": [
+      256,
+      128,
+      1
+    ],
+    "activation": "GELU then sigmoid",
+    "output_bias": -3.0,
+    "first_layer_initialization": "copy legacy vector gate first layer",
+    "output_layer_initialization": "isolated recorded derived seed; restore all global RNG streams",
+    "legacy_vector_gate": "retained in state, frozen and inactive"
+  },
+  "common_initialization": "Construct legacy model first; exact per-seed fingerprint must equal accepted parent. Common-state fingerprint shared across modes; only scalar head differs. Do not load trained model weights.",
+  "data_order": "Private DataLoader generator seed equals fit seed, batch8,num_workers0; compare overlapping epochs with accepted core/sensitivity and across both modes.",
+  "backbone_dropout": "Training mode including frozen backbone layers, exactly as recorded core policy",
+  "inputs": "Hash-verified v1 train/validation, processor, backbone and current reviewed dataset helper; no test inputs",
+  "test_read_by_this_run": false,
+  "prior_historical_test_access": true,
+  "analysis_role": "Post-test development; ablations do not create new untouched-test evidence",
+  "reference_results": "Keep original cap15 comparison primary; use separately recorded cap20 sensitivity as reference; do not pool versions as independent seeds",
+  "checkpoint_retention": "During a fit keep all full states. After complete selected-checkpoint replay, journaled owned pruning retains best,last,previous recovery and its best. Preserve every epoch prediction and metric.",
+  "resources": {
+    "fresh_free_disk_gib": 80,
+    "resume_and_write_reserve_gib": 20,
+    "gpu_free_at_launch_gib": 3
+  }
+}

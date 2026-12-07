@@ -1,0 +1,27 @@
+{
+  "best_checkpoint": {
+    "path": "seed_69/text/checkpoints/epoch_003_bc1ad1319002.pt",
+    "sha256": "fb07e4b34d88270a867f75caeb327f020fa202ae12be98d61597ba3df695bd71"
+  },
+  "cap_when_saved": 20,
+  "checkpoint": {
+    "path": "seed_69/text/checkpoints/epoch_005_bd63a7c636cc.pt",
+    "sha256": "10b6f27b2f1ee2a1f23684aeb2b6ba90b6a21432b231ffc06a4727e6ea0aa3a2"
+  },
+  "committed_at_utc": "2026-12-07T05:16:00.965532+00:00",
+  "control": {
+    "best_epoch": 3,
+    "best_f1": 0.8847556348065377,
+    "improved": false,
+    "last_epoch": 5,
+    "stale": 2,
+    "stop_reason": null
+  },
+  "latest_validation_predictions": {
+    "path": "seed_69/text/epochs/epoch_005_98d51e0d5155_predictions.csv",
+    "sha256": "88d347b02f1df9cb0f70f68e909b306093e4536ed0f97bd4166b1b853a21bdda"
+  },
+  "mode": "text",
+  "run_protocol_sha256": "d4a1ab2b37d2ace89888469f1ae8645758a071eeec371358a04efaafb6ab05d5",
+  "seed": 69
+}

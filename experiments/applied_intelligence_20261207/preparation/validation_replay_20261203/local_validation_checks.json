@@ -1,0 +1,16 @@
+{
+  "python38_syntax": true,
+  "archived_csv_metrics_consistent": [
+    "62/text",
+    "62/concat",
+    "62/gated",
+    "63/text",
+    "63/concat",
+    "63/gated",
+    "64/text",
+    "64/concat",
+    "64/gated"
+  ],
+  "comparison_guard_tests_passed": true,
+  "pytorch_transformers_end_to_end_tested": false
+}

@@ -1,0 +1,175 @@
+{
+  "created_at_utc": "2026-12-07T02:36:04.265631+00:00",
+  "design": {
+    "accepted_audit_script_sha256": "4a1a9ef678416c1454421a8d943507f53ced4f5fc4cabcb459e6531209adbfe5",
+    "accepted_audit_sha256": "b8152f942ac5e90a447483ef558b013cb2f46813ab30722e82a9444876088e33",
+    "additional_cpu_baseline_plan": {
+      "C": 1.0,
+      "class_weight": null,
+      "max_iter": 2000,
+      "model": "L2 logistic regression on structured fields only",
+      "penalty": "l2",
+      "predictors": "The same train-fitted standardized Age and train-only categorical one-hot encoding, retaining unknown and missing IDs",
+      "random_state": 173,
+      "selection": "One prespecified fit, no hyperparameter search; require convergence",
+      "solver": "lbfgs",
+      "status": "FROZEN_PLAN_NOT_IMPLEMENTED_OR_RUN_IN_THIS_PACKAGE",
+      "test_policy": "The same deferred single recorded all-model evaluation stage; no scoring during preparation"
+    },
+    "cohort": "Include rows with a nonblank NFKC-normalized title or review body; retain duplicate rows within connected groups",
+    "dataset": "Women's E-Commerce Clothing Reviews",
+    "expected_components": 1174,
+    "expected_eligible_rows": 22642,
+    "expected_label_support": {
+      "0": 4101,
+      "1": 18541
+    },
+    "grouping": "Connect eligible rows sharing nonmissing Clothing ID OR identical nonblank review body after NFKC, casefold and whitespace collapse; take connected components. Title-only rows use product edges only.",
+    "planned_model_study": {
+      "backbone": "Same verified RoBERTa-base initialization; separate binary task version and train-fitted structured processor required",
+      "claim_limit": "Independent product-grouped recommendation classification, no timestamps. It does not establish temporal railway performance, causal effects or methodological novelty. Historical railway test performance was already examined.",
+      "conditions": [
+        "text_only",
+        "concatenation",
+        "VCF",
+        "ungated_correction",
+        "scalar_gated_correction",
+        "published_attention_adaptation"
+      ],
+      "early_stopping_patience": 3,
+      "epoch_cap": 20,
+      "minimum_epochs": 5,
+      "output_classes": 2,
+      "railway_trained_checkpoints_reused": false,
+      "seeds": [
+        65,
+        66,
+        67,
+        68,
+        69
+      ],
+      "selection": "Strict maximum validation macro-F1, earliest exact tie",
+      "status": "PLAN_ONLY_TRAINING_IMPLEMENTATION_AND_RESOURCE_CHECK_STILL_REQUIRED",
+      "test_policy": "No test scoring during preparation, profiling, training, checkpoint selection or model/hyperparameter decisions. After all predeclared fits, selection and replay pass, record one evaluation stage for every predeclared selected checkpoint. Do not select a seed or architecture from test outcomes."
+    },
+    "predictors": {
+      "categorical": [
+        "Division Name",
+        "Department Name",
+        "Class Name"
+      ],
+      "excluded": [
+        "Rating",
+        "Positive Feedback Count",
+        "Clothing ID",
+        "source_index"
+      ],
+      "numeric": [
+        "Age"
+      ],
+      "text": [
+        "Title",
+        "Review Text"
+      ]
+    },
+    "processor": "Fit age median imputation, population mean and SD, and category vocabularies only on allocated training rows. Unknown category=0, missing=1, sorted observed nonmissing training categories start at 2. NFKC and whitespace normalize text while preserving case; join nonblank title/body with newline.",
+    "required_runtime": {
+      "python": "3.8.20",
+      "unicode_database_version": "12.1.0"
+    },
+    "snapshot_sha256": "bd93cc515747ad1f87b8bc863c9e40da758509e6db6506a96d06976e61e36ee0",
+    "snapshot_size_bytes": 8483448,
+    "split": {
+      "allocation_seed": 173,
+      "allocator": "One greedy pass; evaluate assigning each next component to each split; choose minimum global objective, exact ties resolved train, validation, test",
+      "failure_policy": "Stop and preserve new output; no search or resplitting based on model scores",
+      "group_identity": "SHA256 of canonical JSON newline-terminated sorted original source-index strings, sorting by integer then string",
+      "maximum_absolute_deviation_from_target_for_rows_and_each_class": 0.03,
+      "objective": "Sum over splits of (row_share-target_fraction)^2/target_fraction plus separate identical terms for class-0 allocation share and class-1 allocation share",
+      "order": "Descending component rows; ties by SHA256 of ASCII '173:' + group_id, then group_id",
+      "require_each_split_nonempty_and_both_classes": true,
+      "require_zero_product_or_nonblank_normalized_body_overlap": true,
+      "restarts_or_alternative_seeds": 0,
+      "targets": {
+        "test": 0.15,
+        "train": 0.7,
+        "validation": 0.15
+      }
+    },
+    "status": "FROZEN_PREPARATION_PROTOCOL_NO_MODELS_RUN",
+    "study_version": "clothing_product_body_split_v1_20261207",
+    "target": "Recommended IND: 0 not recommended, 1 recommended",
+    "this_package_does_not_run": [
+      "model imports",
+      "GPU work",
+      "inference",
+      "training",
+      "model performance scoring",
+      "network requests"
+    ],
+    "this_package_runs": [
+      "input identity checks",
+      "metadata audit replay",
+      "one grouped split",
+      "training-only preprocessing",
+      "private prepared data and metadata-only review export"
+    ]
+  },
+  "design_sha256": "4f40258301494a050a969edadb99245fd9770095bd4956d602daecb60689cd68",
+  "inputs": {
+    "accepted_audit_report": {
+      "sha256": "b8152f942ac5e90a447483ef558b013cb2f46813ab30722e82a9444876088e33",
+      "size_bytes": 6679
+    },
+    "pinned_csv": {
+      "sha256": "bd93cc515747ad1f87b8bc863c9e40da758509e6db6506a96d06976e61e36ee0",
+      "size_bytes": 8483448
+    }
+  },
+  "model_inference_performed": false,
+  "python": "3.8.20 (default, Oct  3 2024, 15:24:27) \n[GCC 11.2.0]",
+  "source_files": {
+    "ACCEPTED_DATA_AUDIT.json": {
+      "sha256": "b8152f942ac5e90a447483ef558b013cb2f46813ab30722e82a9444876088e33",
+      "size_bytes": 6679
+    },
+    "LOCAL_CHECKS.json": {
+      "sha256": "b751911db13c12625fc1ecd84507370d59fcbf5b6766e538dfa860f79944d843",
+      "size_bytes": 1151
+    },
+    "PURE_TEST_RESULTS.txt": {
+      "sha256": "7434bd5504918d02a64e0ed196bce18068b96a40296395d32f1f51e0cebf99d2",
+      "size_bytes": 893
+    },
+    "SPLIT_GUIDE.md": {
+      "sha256": "450528236729e77940937ca2da0592bf17c07b5e56d606cbd043dda08a499e41",
+      "size_bytes": 6944
+    },
+    "SPLIT_PROTOCOL.json": {
+      "sha256": "4f40258301494a050a969edadb99245fd9770095bd4956d602daecb60689cd68",
+      "size_bytes": 4886
+    },
+    "dependencies/railway_independent_data_audit_20261206.py": {
+      "sha256": "4a1a9ef678416c1454421a8d943507f53ced4f5fc4cabcb459e6531209adbfe5",
+      "size_bytes": 16972
+    },
+    "railway_prepare_independent_split_20261207.py": {
+      "sha256": "1be692eeb6fc0c489baeecfa46a020a59187c7d62f13ef9091df4c4d8b7e112c",
+      "size_bytes": 16154
+    },
+    "split_support.py": {
+      "sha256": "e866c8cefe48b083e6d6e93606300f35b94ac1576e801dc3bad623b5d83fac86",
+      "size_bytes": 10037
+    },
+    "test_independent_split.py": {
+      "sha256": "310a04137d619c2fc48563f4f4a2a503ac99279951f06a96013e5e24c495c198",
+      "size_bytes": 14487
+    }
+  },
+  "source_manifest_sha256": "1a93b12ed17ec718cb71979da753c52449c992fe41c6b3e0448ab407d33e9087",
+  "study_version": "clothing_product_body_split_v1_20261207",
+  "test_labels_used_for_grouped_stratification_only": true,
+  "test_metrics_examined": false,
+  "training_performed": false,
+  "unicode_database_version": "12.1.0"
+}
